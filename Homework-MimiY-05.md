@@ -1,0 +1,23 @@
+# Week 1
+* RESOURCES FROM CLASS:
+
+* SET UP:
+   - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
+   - Log into [a p5.js web editor account](http://alpha.editor.p5js.org) with your github account.
+
+* DO:
+   - [Complete this worksheet](https://docs.google.com/document/d/1E71nEoauMOMjbGd6DRgbpebIpihuB1q9Cm7RSPQV1gk/edit?usp=sharing). Our weekly worksheet become the basis for the next class. You must be logged in with your NYU account to access the worksheet.
+   - Create a "self" portrait using 2D primitive shapes – `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()` – and basic color functions – `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`. Remember to use `createCanvas()` to specify the dimensions of your window and wrap all of your code inside a `setup()` function. Here's an example: [Zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS)
+   - Write a blog post about how computation applies to *your* interests.  This could be a subject you've studied, a job you've worked, a personal hobby, or a cause you care about.  What projects do you imagine making this term?  What projects do you love? (You can review and contribute to the [ICM Inspiration Wiki page](https://github.com/ITPNYU/ICM-2020-Code/wiki/Inspiration)). In the same post (or a new one), document the process of creating your sketch. What pitfalls did you run into? What could you not figure out how to do? How was the experience of using the web editor?  Did you post any issues to github?
+
+* READ AND WATCH:
+   - *Watch before homework:* [Videos 1.1 - 1.6](https://thecodingtrain.com/beginners/p5js/index.html)(~1h 15m) | *Watch after homework:* [Videos 2.1 - 2.3](https://thecodingtrain.com/beginners/p5js/index.html)(~30m) Follow the "TO THE LESSON" Link.
+   - If you prefer books, Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728).
+
+* ASK
+   - Post at least 1 question on [Discourse](https://discourse.itp.io/c/icm/5/) with the tag _icm003_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+
+
+### Add Your Homework
+   - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
+
