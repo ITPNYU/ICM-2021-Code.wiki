@@ -2,7 +2,7 @@ ICM Section 07 • Meeting Mondays 12:20PM - 2:50PM ET in Room 410
 
 - [Contact Ellen]()
 - [About Our Course]()
-- [Week 1 • Sept 13 • Introduction and Drawing in p5.js (p5)]()
+- [Week 1 • Sept 13 • Introduction and Drawing in p5.js (p5)](https://github.com/ITPNYU/ICM-2021-Code/wiki/Homework-Ellen-07#week-1--sept-13--introduction-and-drawing-in-p5js-p5)
 - Week 2 • Sept 20 • Animation with Variables and Objects
 - Week 3 • Sept 27 • Interaction with Conditionals
 - Week 4 • Oct 4 • Arrays and Repetition with Loops
