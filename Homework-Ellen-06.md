@@ -89,7 +89,7 @@ A big part of learning at ITP is learning from each other. Share your work and i
 - p5 web editor
 - p5 functions
 - Coding strategies
-- Syllabus / schedule walkthrough
+- Syllabus / schedule
 
 **Examples:**
 - [Week 1 syllabus resources](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/01_intro.md)
