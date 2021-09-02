@@ -2,6 +2,7 @@
 * RESOURCES FROM CLASS:
    * [One Perfect Cube](http://florianjenett.de/one-perfect-cube-making-of/)
    * [setup() and draw()](https://editor.p5js.org/mimi/sketches/fgSOs3P49)
+   * [Diagram of a function](https://drive.google.com/file/d/1AJ6-gtTGf0iQmlOsEnUruvwo4wcp0rur/view?usp=sharing)
 
 * SET UP:
    - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
