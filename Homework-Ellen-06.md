@@ -94,6 +94,7 @@ A big part of learning at ITP is learning from each other. Share your work and i
 **Examples:**
 - [Week 1 syllabus resources](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/01_intro.md)
 - HTML, CSS, JavaScript / p5.js [Website Demos](https://ellennickles.github.io/demos/) | [Code](https://github.com/ellennickles/demos)
+- [p5 first sketch](https://editor.p5js.org/enickles/sketches/i_YwWFAE8)
 
 **Homework assignment due Wednesday, Sept 8, at 11:59pm:**
 - DO
