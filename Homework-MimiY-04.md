@@ -1,5 +1,7 @@
 # Week 1
 * RESOURCES FROM CLASS:
+   * [One Perfect Cube](http://florianjenett.de/one-perfect-cube-making-of/)
+   * [setup() and draw()](https://editor.p5js.org/mimi/sketches/fgSOs3P49)
 
 * SET UP:
    - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
