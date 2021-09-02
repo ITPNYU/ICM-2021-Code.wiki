@@ -66,12 +66,13 @@ A big part of learning at ITP is learning from each other. Share your work and i
     - p5 creative coding library: [Reference](https://p5js.org/reference/) | [Web Editor](https://editor.p5js.org/)
     - Video tutorials
         - [The Coding Train's Introduction to p5](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
-         - [xin xin's Intro to Programming in p5](https://www.youtube.com/playlist?list=PLT233rQkMw761t_nQ_6GkejNT1g3Ew4PU)
+        - [xin xin's Intro to Programming in p5](https://www.youtube.com/playlist?list=PLT233rQkMw761t_nQ_6GkejNT1g3Ew4PU)
     - Written tutorials 
         - Allison Parrish’s [Creative Coding Notes](https://creative-coding.decontextualize.com/)
         - Lauren Lee McCarthy's _Getting Started with p5.js_ [online at NYU Library](https://bobcat.library.nyu.edu/permalink/f/1c17uag/nyu_aleph004490802) | [Amazon](https://www.amazon.com/Getting-Started-p5-js-Interactive-JavaScript/dp/1457186772/ref=as_li_ss_tl?ie=UTF8&qid=1472840406&sr=8-1&keywords=getting+started+with+p5.js&linkCode=sl1&tag=natureofcode-20&linkId=e1804640b0769d9cce7f1af4eed997de)
         - [HappyCoding.io](https://happycoding.io/)
         - Digital Harbor's [Creative Programming Course](https://learn.digitalharbor.org/courses/creative-programming/lessons/working-with-p5-js-the-basics/)
+        - [Coding for Designers Demystifying Code and Learning JavaScript](https://codingfordesignersbook.com/)
     - Processing Foundation Discourse: [A forum for asking / answering Processing and p5 questions](https://discourse.processing.org/)
 - If you find yourself struggling, there are many forms of support at ITP: 
     - Look out for the residents' [office hours](https://itp.nyu.edu/help/in-person-help/office-hours/) and help sessions.
