@@ -107,5 +107,5 @@ A big part of learning at ITP is learning from each other. Share your work and i
     - Add comments to your code to describe the different parts, e.g. eyes, nose, mouth, etc. 
     - Write a blog post that includes a link to your sketch.
     - In the same post, describe how computation applies to your interests. This could be a subject you've studied, a job you've worked, a personal hobby, or a cause you care about. What projects do you imagine making this term? Are there projects that you love? Here are some [examples](https://github.com/ITPNYU/ICM-2021-Code/wiki/Inspiration) to explore for inspiration if you need them.
-    - Submit your post in [Week 1 Exercises](https://drive.google.com/drive/u/0/folders/1wGaH-vVyCOb7g1at6EEAXJnE08uL0jIQ).
+    - Submit your post in [Week 1 Exercises](https://drive.google.com/drive/u/1/folders/1A9KlQlTVqH39NA6-7CAQOZaS0xMKnuAF).
 - WATCH (AFTER EXERCISES) • [Coding Train Videos 2.1-2.5](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) about variables, `random()`, and `map()` ~1hr
