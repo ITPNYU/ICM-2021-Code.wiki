@@ -101,7 +101,7 @@ A big part of learning at ITP is learning from each other. Share your work and i
 - DO
     - Create a [p5 web editor](https://editor.p5js.org/) account.
     - Have a place online to post your homework with the ability for me to provide support and feedback comments. This could be a website / blog or even a Google document. If you’re not sure what to use, please reach out to me so I can help. I will comment directly on your website / blog / Google document only, instead of email or another means, so please ensure to enable a commenting feature.
-- WATCH (BEFORE EXERCISES) • [Coding Train Videos 1.1-1.6](https://thecodingtrain.com/beginners/p5js/) about p5, the web editor, drawing with p5, errors in the console, and code comments ~1hr 20 min
+- WATCH (BEFORE EXERCISES) • [Coding Train Videos 1.1-1.6](https://thecodingtrain.com/beginners/p5js/) about p5, the web editor, drawing with p5, errors in the console, and code comments ~1hr 20min
 - TEST YOURSELF • Complete the practice questions in [Week 1 Exercises](https://drive.google.com/drive/u/0/folders/1wGaH-vVyCOb7g1at6EEAXJnE08uL0jIQ).
 - CREATE • What are ways that we can draw on the HTML Canvas element with p5?
     - Use [2D primitive shapes](https://p5js.org/reference/#group-Shape) and [basic color setting functions](https://p5js.org/reference/#group-Color) to create your own p5 screen drawing: a [self-portrait](https://editor.p5js.org/enickles/sketches/Ttd4nMD9j), [alien](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS), animal, etc. Be sure to consult the [p5 Reference](https://p5js.org/reference/)! 
