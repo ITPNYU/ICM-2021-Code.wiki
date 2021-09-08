@@ -24,11 +24,14 @@
    - Persia -- Question: How do I efficiently figure out the positions of control points needed for a certain curve? Doesn't it take the direction of control point into consideration?
    - Sammy -- Similar to Persia's question, is coding a "grid" prefab or some kind of axis out of lines to help place commands a convention? Or does it start to click where the axis is for most coders?
    - Sarah -- Can you show an example of using colorMode(HSB) and HSL? 
+   - Tuan -- Also following up the curve questions, is bezier() the only way to draw a curve with a fixed start and end point? Because I tried curve() and curveVertex(), which both would be affected by the movement of the other vertexes in the middle.
+   - Tuan -- How do I draw an ellipse filled with gradient color?
    - Name (optional) -- Question: Why is it that this is like this and that is like that?
 
 ### Add Your Homework
    - Persia Wu -- [09-02-2021-ICM](https://peixian-wu.com/09-02-2021-ICM), [Persia's selfportrait](https://editor.p5js.org/1375625397/sketches/Lew_Bj2Qm)
    - Sammy Ray -- [CompMedia 9/9](https://sammy-ray-blog1.tumblr.com/post/661772264442822656/compmedia-99), [Borble](https://editor.p5js.org/swankynels/sketches/wegn_94VJ) -- let's call this a representational self portrait.
    - Sarah Elix - [Computation and my interests](https://wp.nyu.edu/tischschoolofthearts-sarahelix/icm-week-1-computation-and-my-interests/), [the process of sketching in p5](https://wp.nyu.edu/tischschoolofthearts-sarahelix/icm-week-1-process-of-creating-a-sketch-in-p5/), [picassofaceme](https://editor.p5js.org/sarahelix/sketches/25KovRznA) 
+   - Tuan Huang -- [Computation Interests](https://wp.nyu.edu/tuan/kicking-off/),[Self Portrait](https://wp.nyu.edu/tuan/w1-self-protrait/), [A Cute Face in the Sky](https://editor.p5js.org/tuantinghuang/sketches/p8jJfhUwn)
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
 
