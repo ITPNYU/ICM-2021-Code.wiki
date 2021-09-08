@@ -26,6 +26,7 @@
    - Sarah -- Can you show an example of using colorMode(HSB) and HSL? 
    - Tuan -- Also following up the curve questions, is bezier() the only way to draw a curve with a fixed start and end point? Because I tried curve() and curveVertex(), which both would be affected by the movement of the other vertexes in the middle.
    - Tuan -- How do I draw an ellipse filled with gradient color?
+   - Doris --How to flip the pattern according to the axis of symmetry? Similar to flipping a pattern horizontally.
    - Name (optional) -- Question: Why is it that this is like this and that is like that?
 
 ### Add Your Homework
@@ -33,5 +34,6 @@
    - Sammy Ray -- [CompMedia 9/9](https://sammy-ray-blog1.tumblr.com/post/661772264442822656/compmedia-99), [Borble](https://editor.p5js.org/swankynels/sketches/wegn_94VJ) -- let's call this a representational self portrait.
    - Sarah Elix - [Computation and my interests](https://wp.nyu.edu/tischschoolofthearts-sarahelix/icm-week-1-computation-and-my-interests/), [the process of sketching in p5](https://wp.nyu.edu/tischschoolofthearts-sarahelix/icm-week-1-process-of-creating-a-sketch-in-p5/), [picassofaceme](https://editor.p5js.org/sarahelix/sketches/25KovRznA) 
    - Tuan Huang -- [Computation Interests](https://wp.nyu.edu/tuan/kicking-off/), [Self Portrait](https://wp.nyu.edu/tuan/w1-self-protrait/),  [A Cute Face in the Sky](https://editor.p5js.org/tuantinghuang/sketches/p8jJfhUwn)
+  - Doris Dong-- [Computation Interests](https://yunqidong819.cargo.site/09-02-ICM),[Self portrait](https://editor.p5js.org/ddong819/sketches/tHP3Jw0Pq)
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
 
