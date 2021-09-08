@@ -29,5 +29,6 @@
 ### Add Your Homework
    - Persia Wu -- [09-02-2021-ICM](https://peixian-wu.com/09-02-2021-ICM), [Persia's selfportrait](https://editor.p5js.org/1375625397/sketches/Lew_Bj2Qm)
    - Sammy Ray -- [CompMedia 9/9](https://sammy-ray-blog1.tumblr.com/post/661772264442822656/compmedia-99), [Borble](https://editor.p5js.org/swankynels/sketches/wegn_94VJ) -- let's call this a representational self portrait.
+   - Sarah Elix - [Computation and my interests](https://wp.nyu.edu/tischschoolofthearts-sarahelix/icm-week-1-computation-and-my-interests/), [the process of sketching in p5](https://wp.nyu.edu/tischschoolofthearts-sarahelix/icm-week-1-process-of-creating-a-sketch-in-p5/), [picassofaceme](https://editor.p5js.org/sarahelix/sketches/25KovRznA) 
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
 
