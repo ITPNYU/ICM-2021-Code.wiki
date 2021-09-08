@@ -22,6 +22,7 @@
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
    - Persia -- Question: How do I efficiently figure out the positions of control points needed for a certain curve? Doesn't it take the direction of control point into consideration?
+   - Sammy -- Similar to Persia's question, is coding a "grid" prefab or some kind of axis out of lines to help place commands a convention? Or does it start to click where the axis is for most coders?
    - Name (optional) -- Question: Why is it that this is like this and that is like that?
 
 ### Add Your Homework
