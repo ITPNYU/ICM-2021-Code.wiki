@@ -3,12 +3,6 @@
 - [Getting Support](#support)
 - Class Outlines and Assignments
   - [Week 1. Introduction and Drawing](#Week-1-Introduction-and-Drawing)
-  - [Week 2. Animation: Variables](#Week-2-Animation-Variables)
-  - [Week 3. Interaction: Conditionals](#Week-3-Interaction-Conditionals) 
-  - [Week 4. Repetition: Loops](#Week-4-Repetition-Loops) 
-  - [Week 5. Organization: Functions](#Week-5-Organization-Functions)
-  - [Week 6. More Repetition: Objects and Arrays](#Week-6-More-Repetition-Objects-and-Arrays) 
-  - [Week 7. The DOM](#Week-7-The-DOM) 
 
 ## Guidelines
 
