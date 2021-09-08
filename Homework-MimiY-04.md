@@ -35,6 +35,6 @@
    - Sarah Elix - [Computation and my interests](https://wp.nyu.edu/tischschoolofthearts-sarahelix/icm-week-1-computation-and-my-interests/), [the process of sketching in p5](https://wp.nyu.edu/tischschoolofthearts-sarahelix/icm-week-1-process-of-creating-a-sketch-in-p5/), [picassofaceme](https://editor.p5js.org/sarahelix/sketches/25KovRznA) 
    - Tuan Huang -- [Computation Interests](https://wp.nyu.edu/tuan/kicking-off/), [Self Portrait](https://wp.nyu.edu/tuan/w1-self-protrait/),  [A Cute Face in the Sky](https://editor.p5js.org/tuantinghuang/sketches/p8jJfhUwn)
   - Doris Dong-- [Computation Media](https://yunqidong819.cargo.site/09-02-ICM),[Self portrait](https://editor.p5js.org/ddong819/sketches/tHP3Jw0Pq)
-  - Yiting Zeng -- [ICM Blog Post](https://yz7720.wixsite.com/website/icm-fall-2021), [Self-Portrait)(https://editor.p5js.org/yz7720/sketches/c9CSfq4wI)
+  - Yiting Zeng -- [ICM Blog Post](https://yz7720.wixsite.com/website/icm-fall-2021), [Self-Portrait](https://editor.p5js.org/yz7720/sketches/c9CSfq4wI)
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
 
