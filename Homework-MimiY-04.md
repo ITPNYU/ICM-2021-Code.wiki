@@ -28,6 +28,7 @@
    - Tuan -- How do I draw an ellipse filled with gradient color?
    - Doris --How to flip the pattern according to the axis of symmetry? Similar to flipping a pattern horizontally.
    - Yiting -- Still for the arc(), if the perimeter of the circle is relevant to the start and stop point for the arc(), then why do we need to use HALF_PI, PI or QUARTER_PI? stroke() is only for lines? And strokeWeight() is for everything else? 
+   - Lifei -- If you wrote rect(X, A, B, C), is there any rule for the value you put into X? I've tried using a specific number and a variable like "mouseX" or "mouseX + a number", but it comes into a problem when I type in something like "mouseX > 10".
    - Name (optional) -- Question: Why is it that this is like this and that is like that?
 
 ### Add Your Homework
@@ -37,5 +38,6 @@
    - Tuan Huang -- [Computation Interests](https://wp.nyu.edu/tuan/kicking-off/), [Self Portrait](https://wp.nyu.edu/tuan/w1-self-protrait/),  [A Cute Face in the Sky](https://editor.p5js.org/tuantinghuang/sketches/p8jJfhUwn)
   - Doris Dong-- [Computation Media](https://yunqidong819.cargo.site/09-02-ICM),[Self portrait](https://editor.p5js.org/ddong819/sketches/tHP3Jw0Pq)
   - Yiting Zeng -- [ICM Blog Post](https://yz7720.wixsite.com/website/icm-fall-2021), [Self-Portrait](https://editor.p5js.org/yz7720/sketches/c9CSfq4wI)
+   - Lifei Wang -- [Computation Interests & Self-portrait process](https://lifeiwang.com/blog/icm-blog-post-icm20210907), [Self Portrait](https://editor.p5js.org/lifeiwww/sketches/mFY_HUqrH)
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
 
