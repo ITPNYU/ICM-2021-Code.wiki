@@ -27,6 +27,7 @@
    - Tuan -- Also following up the curve questions, is bezier() the only way to draw a curve with a fixed start and end point? Because I tried curve() and curveVertex(), which both would be affected by the movement of the other vertexes in the middle.
    - Tuan -- How do I draw an ellipse filled with gradient color?
    - Doris --How to flip the pattern according to the axis of symmetry? Similar to flipping a pattern horizontally.
+   - Yiting -- Still for the arc(), if the perimeter of the circle is relevant to the start and stop point for the arc(), then why do we need to use HALF_PI, PI or QUARTER_PI? stroke() is only for lines? And strokeWeight() is for everything else? 
    - Name (optional) -- Question: Why is it that this is like this and that is like that?
 
 ### Add Your Homework
