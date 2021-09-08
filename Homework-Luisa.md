@@ -15,7 +15,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## How to Submit
 
-Assignments are due the **day before** class each week. Tentative work is preferred over work that is turned in late. 
+Assignments are due the **day before** class each week. I want you to succeed. The material can sometimes be challenging. I'd still prefer that you turn in work that is unambitious or incomplete, rather than turn in work late. 
 
 #### Weekly Worksheet
 
@@ -26,6 +26,7 @@ There are worksheets (linked below) to practice the concepts introduced in this 
 To submit all other assignments (i.e. your blog posts or other documentation), use [this homework form](https://forms.gle/Xnff55JyArBkdfac6).
 
 Here is the spreadsheet with [everyone's responses](https://docs.google.com/spreadsheets/d/1TEZH7MG7quGHYrKjWAiZd9tF1DNe2Q9E4BW4U9Jb2a8/edit?resourcekey#gid=30832199).
+If you have work you want to turn in that you don't want to share with everyone, let me know, and we can make alternative arrangements.
 
 ## Support
 
@@ -45,13 +46,7 @@ If you find yourself struggling, there are many forms of support at ITP:
 * CLASS OUTLINE:
   - Activity 1: Introductions. In a few minutes, [create a slide](https://docs.google.com/presentation/d/1hC4e_s-YVa8olk2WU99yb4M59aIseR0w49ikCJtzJRM/edit?usp=sharing) to introduce yourself.
 
-  - Discussion: What is computational media?
-    * What is programming?
-    * How can I apply programming to _____________?
-    * As a ____________, why would I want or need to write software?
-    * [Example projects for Inspiration](https://github.com/ITPNYU/ICM-2019-Code/wiki/Inspiration)
-    * Can programming be an expressive medium?
-    * Why are we introducing programming through drawing?
+  - What is computational media? (see [Week 1 outline](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/01_intro.md) )
   - Intro to the p5.js editor, invoking functions, using parameters
   - Activity 2: Program a drawing. [Shared slides](https://docs.google.com/presentation/d/19aSlDg6wUO3qmxfEO9YraE1KlbKLOBnPZlgTVqnKwLQ/edit?usp=sharing)
 * DO:
