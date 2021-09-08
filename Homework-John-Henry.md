@@ -1,51 +1,109 @@
-Welcome to ICM Section 2's Wiki Page!
+ICM Section 02 • Meeting Wednesday 6:40pm - 9:10pm ET in Room 410
 
-## ☆ Contents
+## Contents
 
 - [Contacting John Henry](#-contacting-john-henry)
-- [Guidelines](#-guidelines)
-- [Submitting Homework Assignments](#-submitting-homework-assignments)
-- [Support](#-support)
+- [About Our Course](#-about-our-course)
 - [Week 1 Introduction and Drawing](#-week-1-introduction--drawing)
+<!-- - [Week 2 Animation: Variables](#-week-2-animation-variables)
+- [Week 3 Interaction: Conditionals](#-week-3-interaction-conditionals)
+- [Week 4 Repetition: Loops](#-week-4-repetition-loops)
+- [Week 5 Functions Objects Arrays](#-week-5-functions-objects-arrays)
+- [Week 6 More Functions Objects and Arrays](#-week-6-more-functions-objects-and-arrays)
+- [Week 7 The DOM](#-week-7-the-dom) -->
 
-## ☆ Contacting John Henry
+<!-- https://github.com/ITPNYU/ICM-2021-Code/wiki/Homework-John-Henry#week-1--sept-8--introduction-and-drawing-in-p5js-p5 -->
+
+---
+
+## Contacting John Henry
 
 Here is my calendar to sign up for
-[office hours](https://calendar.google.com/calendar/u/0/selfsched?sstoken=UU9jUThoemdoTVY1fGRlZmF1bHR8ODQ5NDZhM2JjY2ZmMDMzMmI3Nzc3MTk1Yjk2NTY2M2Y),
-and my email is john.henry.thompson@nyu.edu.
+[office hours](https://calendar.google.com/calendar/u/0/selfsched?sstoken=UU9jUThoemdoTVY1fGRlZmF1bHR8ODQ5NDZhM2JjY2ZmMDMzMmI3Nzc3MTk1Yjk2NTY2M2Y)
 
-## ☆ Guidelines
+My email is john.henry.thompson@nyu.edu.
 
-A big part of learning at ITP is learning from each other. So share your work and in exchange you'll get to see everyone else's!
+---
 
-- Do the assignment each week.
-- Share your documentation. For ITP students this is usually, but not always, in the form of a blog post. Ideally include something visual (inspirational images, screenshots, videos of the interaction), some written thoughts, and code. If you are struggling with your sketch, put your energy into writing about what didn't work and how you tried to solve it. It's okay to vent your frustrations! Writing a blog post helps you remember what you did and tried to do. Think of it as telling yourself a story or writing a reference guide for your future self so that you don't have to relearn everything from scratch.
+## About Our Course
 
-## ☆ Submitting Homework Assignments
+### Course Description and Our Goals
+Here is the [description for ICM](https://itp.nyu.edu/registration/CourseInfo.php?course_id=30) from the ITP Schedule. 
 
-Assignments are due the **day before** class each week. I will not give credit for assignments that are turned in late. Keeping in mind that I want you to succeed, and that the material can sometimes be challenging, I absolutely prefer tentative work to work that is turned in late.
+Upon completion of the first half of the ICM course, Code, we will be able to:
+- describe possibilities of computational thinking and coding for creative applications;
+- recognize p5.js as a Javascript framework for drawing graphics and working with media on the HTML Canvas element of a web page;
+- identify fundamental coding concepts, such as variables, conditionals, iteration (loops), arrays, functions, and objects;
+- identify approaches to debug errors in our code, including how to interpret error messages and print messages to the Console of the p5.js web editor;
+- practice and apply these coding concepts and debugging approaches in our creative work using p5.js.
 
-### 👉 Weekly Worksheet
+### Format
+ICM Code is a seven-week course that meets once a week in person at the scheduled time. (After Code, ICM Media meets for another seven weeks at the same time and place.) We will have assignments to do before each Code class, and these assignments will build towards a final exercise to share at the end of the seven weeks.
 
-There are worksheets (linked below) to practice the concepts introduced in this course. You are expected to add links to your p5 sketches directly in these documents. Log in to your NYU account to access them.
+This course embraces an active-learning approach with the belief that programming is best understood by doing. In keeping with this approach, class time will be structured as a workshop and seminar instead of a lecture, relying heavily on group discussion and participation. Weekly video tutorials to watch before class sessions will introduce fundamental coding concepts. During class, supplemental code examples will be presented and discussed before hands-on work together. Time will also be allotted to share our weekly assignments. Examples and assignments will iteratively build upon lessons learned in preceding classes.  
 
-### 👉 Weekly Blog Post
+Your are encouraged to reach out to me outside of class to ask questions, share ideas/feedback, and discuss topics in detail.
 
-To submit all other assignments (i.e. your blog posts or other documentation), use
-[this homework form](https://docs.google.com/forms/d/1BSL4FSMtIlsRzz6Gs6nO5ioPYzT0RXhBjw9SKtkH-jA).
 
-Here is the spreadsheet with
-[everyone's responses](https://docs.google.com/spreadsheets/d/1ok96W7jiPLmKrFzXoknoUt6YzPEZbnNLM_W6In7lDBM).
+### Homework Guidelines
+Before class, watch the video tutorials about the fundamental coding concepts that we will practice together when we meet.
 
-## ☆ Support
+There are also weekly programming assignments that are relevant to the material from previous classes. Assignments are **due on Tuesday at 11:59pm the day before our class** so that I have a chance to review your questions before we meet. 
 
-If you find yourself struggling, there are many forms of support at ITP:
+All assignments are expected to be submitted by the stated deadline, and you should be prepared to show and talk about them in class. If you anticipate any challenges meeting the deadline, please reach out to me so that we can consider your options together.
 
-- Make an appointment with me - [my office hours](https://calendar.google.com/calendar/u/0/selfsched?sstoken=UU9jUThoemdoTVY1fGRlZmF1bHR8ODQ5NDZhM2JjY2ZmMDMzMmI3Nzc3MTk1Yjk2NTY2M2Y)
-- Look out for the residents' [office hours](https://itp.nyu.edu/help/in-person-help/office-hours/) and help sessions.
-- Visit [The Coding Lab](https://itp.nyu.edu/help/in-person-help/coding-lab/), a walk-up (and virtual) help desk for NYU students to get help with their code from ITP student mentors.
-- Post a question to the [Discourse](https://discourse.itp.io/) in the **icm category, tagged with our section icm001**. Think of Discourse as an asynchronous Q&A forum for peer support for solving technical issues and trouble-shooting, as well as for archiving discussions long-term. As more questions accumulate over time, it will become a useful technical support resource for everyone. Feel free to answer other students' questions, too!
-- Post a question to the **Discord HELP-ITP #icm channel**. Think of Discord as chat. It’s a platform designed for synchronous connections and community messaging. If you need a question answered in real-time, consider posting here to chat with another student or resident who is currently online.
-- [Need help asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+A big part of learning at ITP is learning from each other. Share your work and in return you'll see everyone else's!
+
+- **Weekly Practice Questions.** There are questions (linked below) to practice the concepts introduced in this course. You are expected to add links to your p5 sketches directly to our weekly exercise documents*. 
+- <strong>Weekly Creative Exercise and Blog Post.**</strong> Each week there is an open-ended, freestyle creative exercise to apply the concepts that we practice. You are expected to add links to your blog posts directly to our weekly exercise documents* (linked below). **Include a link to your p5 sketch in your blog post and answer these questions:**
+    - What did you do?
+    - What worked?
+    - What didn’t work, and what steps did you take to try to solve the issue?
+    - Did any code-related questions come up for you?
+
+\*Log in to your NYU account to access the documents.
+
+\**If you are struggling with your weekly exercise sketches, put your energy into writing about what didn't work and how you tried to solve it. It is totally okay to vent your frustrations. Writing a blog post helps to remember and synthesize what you did and tried to do. Think of it as writing a reference guide for your future self.
+
+### Resources and Support
+- [ICM Code syllabus](https://github.com/ITPNYU/ICM-2021-Code) (overview, grading and attendance policies, and statements)
+- p5 Resources
+    - p5 creative coding library: [Reference](https://p5js.org/reference/) | [Web Editor](https://editor.p5js.org/)
+    - Video tutorials
+        - [The Coding Train's Introduction to p5](https://thecodingtrain.com/beginners/p5js/)
+         - [xin xin's Intro to Programming in p5](https://www.youtube.com/playlist?list=PLT233rQkMw761t_nQ_6GkejNT1g3Ew4PU)
+    - Written tutorials 
+        - Allison Parrish’s [Creative Coding Notes](https://creative-coding.decontextualize.com/)
+        - Lauren Lee McCarthy's _Getting Started with p5.js_ [online at NYU Library](https://bobcat.library.nyu.edu/permalink/f/1c17uag/nyu_aleph004490802) | [Amazon](https://www.amazon.com/Getting-Started-p5-js-Interactive-JavaScript/dp/1457186772/ref=as_li_ss_tl?ie=UTF8&qid=1472840406&sr=8-1&keywords=getting+started+with+p5.js&linkCode=sl1&tag=natureofcode-20&linkId=e1804640b0769d9cce7f1af4eed997de)
+        - [HappyCoding.io](https://happycoding.io/)
+        - Digital Harbor's [Creative Programming Course](https://learn.digitalharbor.org/courses/creative-programming/lessons/working-with-p5-js-the-basics/)
+        - [Coding for Designers Demystifying Code and Learning JavaScript](https://codingfordesignersbook.com/)
+- If you find yourself struggling, there are many forms of support at ITP: 
+    - Look out for the residents' [office hours](https://itp.nyu.edu/help/in-person-help/office-hours/) and help sessions.
+    - Visit [The Coding Lab](https://itp.nyu.edu/help/in-person-help/coding-lab/) to ask ITP student mentors about your code.
+    - Here are some [examples](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions) of how to ask code-related questions.
+---
 
 ## ☆ Week 1 Introduction & Drawing
+
+Meeting Wednesday, September 8
+
+**In class:**
+- Welcome! and introductions
+- Safety precautions and communicating in class
+- Course overview
+- What is p5?
+- p5 web editor
+- Syllabus / schedule
+
+[Week 1 Slides](https://docs.google.com/presentation/d/1quuQ_l0tnbzZs2yy0oc8gfiyqKkkj_7nx33r8w51lu4/edit#slide=id.p)
+
+**Homework assignment due Tuesday, Sept 14, at 11:59pm:**
+
+- WATCH (BEFORE EXERCISES) • [Coding Train Videos 1.1-1.6](https://thecodingtrain.com/beginners/p5js/) about p5, the web editor, drawing with p5, errors in the console, and code comments ~1hr 20min
+
+- [Complete the practice questions and Creative exercise in Week 1 Exercises](https://docs.google.com/document/d/1eDo05QVrLirFmwAi6hE33VgwpMbjptzGj-DAghK5Alk).
+
+- [Submit links to post and sketches in this form](https://forms.gle/rWdzzzH67NoGWAmm8).
+
+- WATCH (AFTER EXERCISES) • [Coding Train Videos 2.1-2.5](https://thecodingtrain.com/beginners/p5js/) about variables, `random()`, and `map()` ~1hr
