@@ -38,6 +38,7 @@
    - Addison: How can we create or import assets like text or 3D objects (severely jumping the gun, but interested).
    - Erin: Will the codes perform specific functions when the some numbers in the coordinates are negative?
    - Chengbo: How to set different lines and borders around one shape to different colors?
+   - Sophia: How to duplicate shapes in size and location without writing them all out individually?
    - Name (optional) -- Question: Why is it that this is like this and that is like that?
 
 ### Add Your Homework
@@ -56,6 +57,7 @@
    - Addison Worthington -- [ICM week 1 post Addison W.](https://itpandmeaddisonworthington.wordpress.com/2021/09/09/icm-week-one-in-review/)
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
    - Chengbo Xing -- [Week 1 Blog](https://github.com/Cb2116/Fall-2021-ICM-Sec.4/wiki/Week-1-Blog), [Self Portrait](https://editor.p5js.org/chengboxing/sketches/oy-JAFS2O)
+   - Sophia -- https://virtualsophia.cargo.site/ICM-Week-1 , https://editor.p5js.org/sophiambaker/sketches/fuzcXXH0o
 
 *****
 
