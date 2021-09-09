@@ -47,6 +47,6 @@
   - Jiaxuan Huang -- [ICM BLOG](https://jh7679.wixsite.com/my-site/week-1-blog), [Self Portrait](https://editor.p5js.org/jh7679/sketches/H-te-5wtY) 
   - Gabe: [BLOG] https://wp.nyu.edu/gw_itp/category/fall-21/icm-yin-2233/ [PORTRAIT] https://editor.p5js.org/gwarshaw/sketches/XOoywWS1R
    - Siyang Bai -- [ICM-week1](https://siyangbai.wixsite.com/website/week-1), [Lynn's Portrait](https://editor.p5js.org/siyangBai/sketches/6GORex7aY)
-   - Sharan Mohanadoss -- [ICM BLOG 1] https://sharanmohanadoss.wordpress.com/blog/, Sharan https://editor.p5js.org/sharandoss/full/guFaggVEg 
+   - Sharan Mohanadoss -- [ICM BLOG 1] https://sharanmohanadoss.wordpress.com/blog/, Sharan https://editor.p5js.org/sharandoss/sketches/guFaggVEg
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
 
