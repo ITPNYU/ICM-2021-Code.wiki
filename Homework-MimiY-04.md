@@ -1,5 +1,6 @@
 # Week 1
 * RESOURCES FROM CLASS:
+   * [Introduction and Drawing](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/01_intro.md)
    * [One Perfect Cube](http://www.florianjenett.de/one-perfect-cube/)
    * [setup() and draw()](https://editor.p5js.org/mimi/sketches/fgSOs3P49)
    * [Diagram of a function](https://drive.google.com/file/d/1AJ6-gtTGf0iQmlOsEnUruvwo4wcp0rur/view?usp=sharing)
@@ -56,3 +57,35 @@
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
    - Chengbo Xing -- [Week 1 Blog](https://github.com/Cb2116/Fall-2021-ICM-Sec.4/wiki/Week-1-Blog), [Self Portrait](https://editor.p5js.org/chengboxing/sketches/oy-JAFS2O)
 
+*****
+
+## Week 2
+
+* RESOURCES FROM CLASS:
+   * [Variables](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/02_animation.md)
+   * [Miro Board](https://miro.com/app/board/o9J_lyu076Q=/)
+
+* TEST YOURSELF: 
+[Worksheet](https://docs.google.com/document/d/1pON1ysYsAR0Nrxt8bn4PkysAt1UqcZ9ibjdSmRsNeio/edit?usp=sharing) Post a url to your answers on the Google Doc.
+
+* DO: 
+   * Create a sketch that includes (all of these):
+      * 1 element controlled by the mouse.
+      * 1 element that changes over time, independent of the mouse.
+      * 1 element that is different every time you run the sketch.
+   * e.g. Try refactoring your Week 1 HW by removing all the hard-coded numbers except for createCanvas(). Have some of the elements follow the mouse. Have some move independently. Have some move at random. 
+   * e.g. Do the above but change color, alpha, and/or strokeWeight instead of position. 
+   * Or make something new!
+
+* WATCH, READ, RUN CODE:
+   * Watch Conditionals [3.1 - 3.4](https://thecodingtrain.com/beginners/p5js/index.html) ~1hr | [Get Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+   * Getting Started with p5: Chapter 5 (Response). | [Get Code](https://github.com/lmccart/gswp5.js-code)
+   * Go further with Transformations (Optional)
+      * [Video Tutorials 9.1-9.3](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/02_animation.md#tutorials-transformations)
+      * Getting Started with p5: Chapters 6 (Transformations) and 8.10-8.15 (More complex motion)
+
+* ASK
+   - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+
+#### Homework Links
+   * Boaty McBoatface -- [blog post](url to blog), [zoog]
