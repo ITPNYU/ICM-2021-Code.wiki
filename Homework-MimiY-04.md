@@ -44,6 +44,6 @@
    - Lifei Wang -- [Computation Interests & Self-portrait process](https://lifeiwang.com/blog/icm-blog-post-icm20210907), [Self Portrait](https://editor.p5js.org/lifeiwww/sketches/mFY_HUqrH)
   - Jiaxuan Huang -- [ICM BLOG](https://jh7679.wixsite.com/my-site/week-1-blog), [Self Portrait](https://editor.p5js.org/jh7679/sketches/H-te-5wtY) 
   - Gabe: [BLOG] https://wp.nyu.edu/gw_itp/category/fall-21/icm-yin-2233/ [PORTRAIT] https://editor.p5js.org/gwarshaw/sketches/XOoywWS1R
-
+   - Siyang Bai -- [ICM-week1](https://siyangbai.wixsite.com/website/week-1), [Lynn's Portrait](https://editor.p5js.org/siyangBai/sketches/6GORex7aY)
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
 
