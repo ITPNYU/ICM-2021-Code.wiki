@@ -49,5 +49,6 @@
   - Gabe: [BLOG] https://wp.nyu.edu/gw_itp/category/fall-21/icm-yin-2233/ [PORTRAIT] https://editor.p5js.org/gwarshaw/sketches/XOoywWS1R
    - Siyang Bai -- [ICM-week1](https://siyangbai.wixsite.com/website/week-1), [Lynn's Portrait](https://editor.p5js.org/siyangBai/sketches/6GORex7aY)
    - Sharan Mohanadoss -- [ICM BLOG 1] https://sharanmohanadoss.wordpress.com/blog/, Sharan https://editor.p5js.org/sharandoss/sketches/guFaggVEg
+   - Erin Tao -- [ICM Week 1 Post](https://wp.nyu.edu/tischschoolofthearts-erintao/icm-week1-post/), [Erin's Self-portrait](https://editor.p5js.org/Erintao/sketches/lBJrUW3Or)
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
 
