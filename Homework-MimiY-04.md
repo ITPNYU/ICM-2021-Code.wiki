@@ -29,6 +29,8 @@
    - Doris --How to flip the pattern according to the axis of symmetry? Similar to flipping a pattern horizontally.
    - Yiting -- Still for the arc(), if the perimeter of the circle is relevant to the start and stop point for the arc(), then why do we need to use HALF_PI, PI or QUARTER_PI? stroke() is only for lines? And strokeWeight() is for everything else? 
    - Lifei -- If you wrote rect(X, A, B, C), is there any rule for the value you put into X? I've tried using a specific number and a variable like "mouseX" or "mouseX + a number", but it comes into a problem when I type in something like "mouseX > 10".
+   - Gabe.1: In video 2.1, Dan added an alpha of 50 to the fill() function in order to create a time-dependent variable that decreased the opacity of the drawing the longer the mouse was held in a certain position. Why does the alpha value in the fill() function change opacity over time?
+   - Gabe.2: In the self-portrait HW assignment, I tried to create a semi-circle to use as a hat. I had trouble getting it to rotate in the right orientation and locate properly. The reference documentation mentioned that rotation needed to be specified in radians, but I was unable to get it to locate properly. Can we review this?
    - Name (optional) -- Question: Why is it that this is like this and that is like that?
 
 ### Add Your Homework
@@ -40,5 +42,7 @@
   - Yiting Zeng -- [ICM Blog Post](https://yz7720.wixsite.com/website/icm-fall-2021), [Self-Portrait](https://editor.p5js.org/yz7720/sketches/c9CSfq4wI)
    - Lifei Wang -- [Computation Interests & Self-portrait process](https://lifeiwang.com/blog/icm-blog-post-icm20210907), [Self Portrait](https://editor.p5js.org/lifeiwww/sketches/mFY_HUqrH)
   - Jiaxuan Huang -- [ICM BLOG](https://jh7679.wixsite.com/my-site/week-1-blog), [Self Portrait](https://editor.p5js.org/jh7679/sketches/H-te-5wtY) 
+  - Gabe: [BLOG] https://wp.nyu.edu/gw_itp/category/fall-21/icm-yin-2233/ [PORTRAIT] https://editor.p5js.org/gwarshaw/sketches/XOoywWS1R
+
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
 
