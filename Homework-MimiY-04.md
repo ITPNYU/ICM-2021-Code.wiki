@@ -53,4 +53,5 @@
    - Erin Tao -- [ICM Week 1 Post](https://wp.nyu.edu/tischschoolofthearts-erintao/icm-week1-post/), [Erin's Self-portrait](https://editor.p5js.org/Erintao/sketches/lBJrUW3Or)
    - Addison Worthington -- [ICM week 1 post Addison W.](https://itpandmeaddisonworthington.wordpress.com/2021/09/09/icm-week-one-in-review/)
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
+   - Chengbo Xing -- [Week 1 Blog](https://github.com/Cb2116/Fall-2021-ICM-Sec.4/wiki/Week-1-Blog), [Self Portrait](https://editor.p5js.org/chengboxing/sketches/oy-JAFS2O)
 
