@@ -66,6 +66,8 @@
 * RESOURCES FROM CLASS:
    * [Variables](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/02_animation.md)
    * [Miro Board](https://miro.com/app/board/o9J_lyu076Q=/)
+   * [Moving to the Corner](https://editor.p5js.org/icm4.0/sketches/337OVug3_)
+   * [Responsive Rectangle - Phase 1](https://editor.p5js.org/icm4.0/sketches/lqoOsJwL6)
 
 * TEST YOURSELF: 
 [Worksheet](https://docs.google.com/document/d/1pON1ysYsAR0Nrxt8bn4PkysAt1UqcZ9ibjdSmRsNeio/edit?usp=sharing) Post a url to your answers on the Google Doc.
