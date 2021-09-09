@@ -39,5 +39,6 @@
   - Doris Dong-- [Computation Media](https://yunqidong819.cargo.site/09-02-ICM),[Self portrait](https://editor.p5js.org/ddong819/sketches/tHP3Jw0Pq)
   - Yiting Zeng -- [ICM Blog Post](https://yz7720.wixsite.com/website/icm-fall-2021), [Self-Portrait](https://editor.p5js.org/yz7720/sketches/c9CSfq4wI)
    - Lifei Wang -- [Computation Interests & Self-portrait process](https://lifeiwang.com/blog/icm-blog-post-icm20210907), [Self Portrait](https://editor.p5js.org/lifeiwww/sketches/mFY_HUqrH)
+  - Jiaxuan Huang -- [ICM BLOG](https://jh7679.wixsite.com/my-site/week-1-blog), [Self Portrait](https://editor.p5js.org/jh7679/sketches/H-te-5wtY) 
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
 
