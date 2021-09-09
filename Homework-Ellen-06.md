@@ -122,7 +122,12 @@ A big part of learning at ITP is learning from each other. Share your work and i
 
 **Examples:**
 - [Week 2 syllabus resources](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/02_animation.md)
-- TBA
+- [Allison's interactive Bézier curves (scroll down)](http://comptypo.decontextualize.com/fonts-as-data/)
+- [Scope: global and local variables](https://editor.p5js.org/enickles/sketches/5fwm7sgvZ)
+- [Object literal](https://editor.p5js.org/enickles/sketches/ANfj8SGBd)
+- [Moving circle objects with direction and speed variables](https://editor.p5js.org/enickles/sketches/jjqUJ2pjf)
+- [Responsive rect](https://editor.p5js.org/enickles/sketches/Jg66rEDyK)
+- [Ellen's portrait animated using `random()` and `map()`](https://editor.p5js.org/enickles/sketches/QakAzdCpv)
 
 **Homework assignment due Wednesday, Sept 15, at 11:59pm:**
 - TEST YOURSELF • Complete the practice questions in [Week 2 Exercises](https://drive.google.com/drive/u/0/folders/1wGaH-vVyCOb7g1at6EEAXJnE08uL0jIQ)
