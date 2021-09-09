@@ -34,6 +34,7 @@
    - Xuan: How to make the sketch as accurate as expected?
    - Siyang: How to create gradient color?
    - Sharan: Since the X and Y coordinates are based off a graph scale to accurately place an object say a rectangle, how do we accurately place these objects as intended instead of guessing the position of the objects? Is there a reference marker that can use to do this?
+   -Addison: How can we create or import assets like text or 3D objects (severely jumping the gun, but interested).
    - Name (optional) -- Question: Why is it that this is like this and that is like that?
 
 ### Add Your Homework
