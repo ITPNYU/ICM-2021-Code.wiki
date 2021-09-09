@@ -33,6 +33,7 @@
    - Gabe.2: In the self-portrait HW assignment, I tried to create a semi-circle to use as a hat. I had trouble getting it to rotate in the right orientation and locate properly. The reference documentation mentioned that rotation needed to be specified in radians, but I was unable to get it to locate properly. Can we review this?
    - Xuan: How to make the sketch as accurate as expected?
    - Siyang: How to create gradient color?
+   - Sharan: Since the X and Y coordinates are based off a graph scale to accurately place an object say a rectangle, how do we accurately place these objects as intended instead of guessing the position of the objects? Is there a reference marker that can use to do this?
    - Name (optional) -- Question: Why is it that this is like this and that is like that?
 
 ### Add Your Homework
@@ -46,5 +47,6 @@
   - Jiaxuan Huang -- [ICM BLOG](https://jh7679.wixsite.com/my-site/week-1-blog), [Self Portrait](https://editor.p5js.org/jh7679/sketches/H-te-5wtY) 
   - Gabe: [BLOG] https://wp.nyu.edu/gw_itp/category/fall-21/icm-yin-2233/ [PORTRAIT] https://editor.p5js.org/gwarshaw/sketches/XOoywWS1R
    - Siyang Bai -- [ICM-week1](https://siyangbai.wixsite.com/website/week-1), [Lynn's Portrait](https://editor.p5js.org/siyangBai/sketches/6GORex7aY)
+   - Sharan Mohanadoss -- [ICM BLOG 1] https://sharanmohanadoss.wordpress.com/blog/, Sharan https://editor.p5js.org/sharandoss/full/guFaggVEg 
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
 
