@@ -34,7 +34,7 @@
    - Xuan: How to make the sketch as accurate as expected?
    - Siyang: How to create gradient color?
    - Sharan: Since the X and Y coordinates are based off a graph scale to accurately place an object say a rectangle, how do we accurately place these objects as intended instead of guessing the position of the objects? Is there a reference marker that can use to do this?
-   -Addison: How can we create or import assets like text or 3D objects (severely jumping the gun, but interested).
+   - Addison: How can we create or import assets like text or 3D objects (severely jumping the gun, but interested).
    - Erin: Will the codes perform specific functions when the some numbers in the coordinates are negative?
    - Name (optional) -- Question: Why is it that this is like this and that is like that?
 
@@ -51,5 +51,6 @@
    - Siyang Bai -- [ICM-week1](https://siyangbai.wixsite.com/website/week-1), [Lynn's Portrait](https://editor.p5js.org/siyangBai/sketches/6GORex7aY)
    - Sharan Mohanadoss -- [ICM BLOG 1] https://sharanmohanadoss.wordpress.com/blog/, Sharan https://editor.p5js.org/sharandoss/sketches/guFaggVEg
    - Erin Tao -- [ICM Week 1 Post](https://wp.nyu.edu/tischschoolofthearts-erintao/icm-week1-post/), [Erin's Self-portrait](https://editor.p5js.org/Erintao/sketches/lBJrUW3Or)
+   - Addison Worthington -- [ICM week 1 post Addison W.](https://itpandmeaddisonworthington.wordpress.com/2021/09/09/icm-week-one-in-review/)
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
 
