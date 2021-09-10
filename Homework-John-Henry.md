@@ -28,7 +28,14 @@ My email is john.henry.thompson@nyu.edu.
 ## About Our Course
 
 ### Course Description and Our Goals
-Here is the [description for ICM](https://itp.nyu.edu/registration/CourseInfo.php?course_id=30) from the ITP Schedule. 
+Here is the [description for ICM](https://itp.nyu.edu/registration/CourseInfo.php?course_id=1612) from the ITP Schedule. 
+
+<!-- https://itp.nyu.edu/registration/CourseInfo.php?course_id=30 -->
+
+<!-- https://tisch.nyu.edu/itp/courses/itp-courses
+INTRODUCTION TO COMPUTATIONAL MEDIA
+Taught by: Liesje Hodgson, Daniel Rozin, Daniel O'Sullivan, Daniel Shiffman, Christopher Kairalla, Matt Parker, Mimi Yin, Roopa Vasudevan -->
+
 
 Upon completion of the first half of the ICM course, Code, we will be able to:
 - describe possibilities of computational thinking and coding for creative applications;
