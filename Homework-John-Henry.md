@@ -5,12 +5,12 @@ ICM Section 02 • Meeting Wednesday 6:40pm - 9:10pm ET in Room 410
 - [Contacting John Henry](#-contacting-john-henry)
 - [About Our Course](#-about-our-course)
 - [Week 1 Introduction and Drawing](#-week-1-introduction--drawing)
-<!-- - [Week 2 Animation: Variables](#-week-2-animation-variables)
-- [Week 3 Interaction: Conditionals](#-week-3-interaction-conditionals)
-- [Week 4 Repetition: Loops](#-week-4-repetition-loops)
-- [Week 5 Functions Objects Arrays](#-week-5-functions-objects-arrays)
-- [Week 6 More Functions Objects and Arrays](#-week-6-more-functions-objects-and-arrays)
-- [Week 7 The DOM](#-week-7-the-dom) -->
+<!-- - [Week 2 Animation: Variables](#-week-2-animation-variables) -->
+<!-- - [Week 3 Interaction: Conditionals](#-week-3-interaction-conditionals) -->
+<!-- - [Week 4 Repetition: Loops](#-week-4-repetition-loops) -->
+<!-- - [Week 5 Functions Objects Arrays](#-week-5-functions-objects-arrays) -->
+<!-- - [Week 6 More Functions Objects and Arrays](#-week-6-more-functions-objects-and-arrays) -->
+<!-- - [Week 7 The DOM](#-week-7-the-dom) -->
 
 <!-- https://github.com/ITPNYU/ICM-2021-Code/wiki/Homework-John-Henry#week-1--sept-8--introduction-and-drawing-in-p5js-p5 -->
 
@@ -54,16 +54,10 @@ All assignments are expected to be submitted by the stated deadline, and you sho
 
 A big part of learning at ITP is learning from each other. Share your work and in return you'll see everyone else's!
 
-- **Weekly Practice Questions.** There are questions (linked below) to practice the concepts introduced in this course. You are expected to add links to your p5 sketches directly to our weekly exercise documents*. 
-- <strong>Weekly Creative Exercise and Blog Post.**</strong> Each week there is an open-ended, freestyle creative exercise to apply the concepts that we practice. You are expected to add links to your blog posts directly to our weekly exercise documents* (linked below). **Include a link to your p5 sketch in your blog post and answer these questions:**
-    - What did you do?
-    - What worked?
-    - What didn’t work, and what steps did you take to try to solve the issue?
-    - Did any code-related questions come up for you?
+- **Weekly Practice Questions.** There are questions (linked below) to practice the concepts introduced in this course. You are expected to add links to your p5 sketches directly to our weekly exercise documents. Log in to your NYU account to access the documents.
+- **Weekly Creative Exercise and Blog Post.** Each week there is an open-ended, freestyle creative exercise to apply the concepts that we practice. You are expected to submit links to your blog posts and sketches [in this form](https://forms.gle/rWdzzzH67NoGWAmm8). 
 
-\*Log in to your NYU account to access the documents.
-
-\**If you are struggling with your weekly exercise sketches, put your energy into writing about what didn't work and how you tried to solve it. It is totally okay to vent your frustrations. Writing a blog post helps to remember and synthesize what you did and tried to do. Think of it as writing a reference guide for your future self.
+If you are struggling with your weekly exercise sketches, put your energy into writing about what didn't work and how you tried to solve it. It is totally okay to vent your frustrations. Writing a blog post helps to remember and synthesize what you did and tried to do. Think of it as writing a reference guide for your future self.
 
 ### Resources and Support
 - [ICM Code syllabus](https://github.com/ITPNYU/ICM-2021-Code) (overview, grading and attendance policies, and statements)
@@ -96,14 +90,29 @@ Meeting Wednesday, September 8
 - p5 web editor
 - Syllabus / schedule
 
-[Week 1 Slides](https://docs.google.com/presentation/d/1quuQ_l0tnbzZs2yy0oc8gfiyqKkkj_7nx33r8w51lu4/edit#slide=id.p)
+### [Week 1 Slides](https://docs.google.com/presentation/d/1quuQ_l0tnbzZs2yy0oc8gfiyqKkkj_7nx33r8w51lu4/edit#slide=id.p)
 
 **Homework assignment due Tuesday, Sept 14, at 11:59pm:**
 
-- WATCH (BEFORE EXERCISES) • [Coding Train Videos 1.1-1.6](https://thecodingtrain.com/beginners/p5js/) about p5, the web editor, drawing with p5, errors in the console, and code comments ~1hr 20min
+<!-- - WATCH (BEFORE EXERCISES) • [Coding Train Videos 1.1-1.6](https://thecodingtrain.com/beginners/p5js/) about p5, the web editor, drawing with p5, errors in the console, and code comments ~1hr 20min -->
 
-- [Complete the practice questions and Creative exercise in Week 1 Exercises](https://docs.google.com/document/d/1eDo05QVrLirFmwAi6hE33VgwpMbjptzGj-DAghK5Alk).
+### (before exercises) Watch video tutorials ( ~1hr 20min )
+  * [video 1.1 Introduction](https://thecodingtrain.com/beginners/p5js/1.1-introduction.html) (~13 min)
+  * [video 1.2 p5.js Web Editor](https://thecodingtrain.com/beginners/p5js/1.2-p5js-web-editor.html) (~8 min)
+  * [video 1.3 Shapes and Drawing](https://thecodingtrain.com/beginners/p5js/1.3-shapes-and-drawing.html) (~26 min)
+  * [video 1.4 Color](https://thecodingtrain.com/beginners/p5js/1.4-color.html) (~18 min)
+  * [video 1.5 Errors and Console](https://thecodingtrain.com/beginners/p5js/1.5-errors-and-console.html) (~7 min)
+  * [video 1.6 Code Comments](https://thecodingtrain.com/beginners/p5js/1.6-code-comments.html) (~7 min)
 
-- [Submit links to post and sketches in this form](https://forms.gle/rWdzzzH67NoGWAmm8).
+### Exercises
+- Complete the practice questions and Creative exercise [in this Week 1 Exercises document](https://docs.google.com/document/d/1eDo05QVrLirFmwAi6hE33VgwpMbjptzGj-DAghK5Alk).
 
-- WATCH (AFTER EXERCISES) • [Coding Train Videos 2.1-2.5](https://thecodingtrain.com/beginners/p5js/) about variables, `random()`, and `map()` ~1hr
+- Submit links to post and sketches [in this form](https://forms.gle/rWdzzzH67NoGWAmm8).
+### (after exercises) Watch video tutorials ( ~1hr )
+<!-- - WATCH (AFTER EXERCISES) • [Coding Train Videos 2.1-2.5](https://thecodingtrain.com/beginners/p5js/) about variables, `random()`, and `map()` ~1hr -->
+
+  * [video 2.1: Variables in p5.js (mouseX, mouseY)](https://thecodingtrain.com/beginners/p5js/2.1-mousex-mousey.html) (~11 min)
+  * [video 2.2: Variables in p5.js (Make your own)](https://thecodingtrain.com/beginners/p5js/2.2-make-your-own.html) (~11 min)
+  * [video 2.3: Incrementation Operations ](https://thecodingtrain.com/beginners/p5js/2.3-incrementation-operations.html) (~5 min)
+  * [video 2.4: random()](https://thecodingtrain.com/beginners/p5js/2.4-random.html) (~11 min)
+  * [video 2.5: map()](https://thecodingtrain.com/beginners/p5js/2.5-map.html) (~11 min)
