@@ -133,7 +133,9 @@ A big part of learning at ITP is learning from each other. Share your work and i
 - TEST YOURSELF • Complete the practice questions in [Week 2 Exercises](https://drive.google.com/drive/u/0/folders/1wGaH-vVyCOb7g1at6EEAXJnE08uL0jIQ)
 - WATCH (OPTIONAL)
     - [Coding Train Videos 16.1-16.2](https://thecodingtrain.com/Tutorials/) about keywords let, var, and const ~20 min
-    - [Coding Train Videos 9.1-9.3](https://thecodingtrain.com/Tutorials/) about more p5 drawing functions ~1hr 
+    - [Coding Train Videos 9.1-9.3](https://thecodingtrain.com/Tutorials/) about more p5 drawing 
+functions ~1hr 
+    - [Coding Train Coding Challenge #163](https://thecodingtrain.com/CodingChallenges/163-bezier.html) on Bézier curves ~23 min
 - CREATE • How can we start to make our sketches more expressive? Experiment with a sketch that includes all of these: 
     1. One element controlled by the mouse.
     2. One element that changes over time, independently of the mouse.
