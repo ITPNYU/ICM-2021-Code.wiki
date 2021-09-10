@@ -122,7 +122,7 @@ A big part of learning at ITP is learning from each other. Share your work and i
 
 **Examples:**
 - [Week 2 syllabus resources](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/02_animation.md)
-- [Allison's interactive Bézier curves (scroll down)](http://comptypo.decontextualize.com/fonts-as-data/)
+- [Allison's interactive curve demos (scroll down)](http://comptypo.decontextualize.com/fonts-as-data/)
 - [Scope: global and local variables](https://editor.p5js.org/enickles/sketches/5fwm7sgvZ)
 - [Object literal](https://editor.p5js.org/enickles/sketches/ANfj8SGBd)
 - [Moving circle objects with direction and speed variables](https://editor.p5js.org/enickles/sketches/jjqUJ2pjf)
