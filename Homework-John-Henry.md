@@ -19,7 +19,7 @@ ICM Section 02 • Meeting Wednesday 6:40pm - 9:10pm ET in Room 410
 ## Contacting John Henry
 
 Here is my calendar to sign up for
-[office hours](https://calendar.google.com/calendar/u/0/selfsched?sstoken=UU9jUThoemdoTVY1fGRlZmF1bHR8ODQ5NDZhM2JjY2ZmMDMzMmI3Nzc3MTk1Yjk2NTY2M2Y)
+[office hours](https://calendar.google.com/calendar/u/0/selfsched?sstoken=UUdFT1BmNTVfLW5BfGRlZmF1bHR8YmZmMzM3NDFjYjFmMGE4NDI1YTFlNWEzNGQwMGY3NTk)
 
 My email is john.henry.thompson@nyu.edu.
 
