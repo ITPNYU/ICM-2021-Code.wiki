@@ -22,4 +22,5 @@
 
 ### Add Your Homework
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
+   - Angel Mai -- [ICM - Week 1](https://angel-mai.com/2021/09/12/icm-week-1/), [tyra](https://editor.p5js.org/angelmai301/sketches/_1BDgyyJ0) 
 
