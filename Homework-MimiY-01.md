@@ -26,7 +26,7 @@
    - Angel Mai -- [ICM - Week 1](https://angel-mai.com/2021/09/12/icm-week-1/), [tyra](https://editor.p5js.org/angelmai301/sketches/_1BDgyyJ0)
    - Oscar Durand –– [[blog post](https://amazing-marimba-d5b.notion.site/Week-1-2cee599826e54ad7b93354b79553096b)] ([url to blog](https://amazing-marimba-d5b.notion.site/ICM-33ce37c3356842f2978a3f57d2f8788c)), [[oscar](https://editor.p5js.org/odurand13/sketches/tku9ADDZY)]
    - Josephine Wang -- [ICM Assignment Week 1](https://pw2257.wixsite.com/website/post/icm-assignment-week-1), [Morning Meeting, a self portrait](https://editor.p5js.org/josephinewang/sketches/ayTt16wjK) -- Q: how to see my curser's real-time coordinates on my canvas?
-   - Ruoxiao Sun -- [ICM Wk1 HW](),
+   - Ruoxiao Sun -- [ICM Wk1 HW](), [Process of Self Portrait](), [Self Portrait]() -- Q: how do I know the accurate position of control points for curve()? 
 
 
 
