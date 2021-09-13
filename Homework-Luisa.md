@@ -46,7 +46,7 @@ If you find yourself struggling, there are many forms of support at ITP:
 * CLASS OUTLINE:
   - Activity 1: Introductions. In a few minutes, [create a slide](https://docs.google.com/presentation/d/1hC4e_s-YVa8olk2WU99yb4M59aIseR0w49ikCJtzJRM/edit?usp=sharing) to introduce yourself.
 
-  - What is computational media? (see [Week 1 outline](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/01_intro.md) )
+  - What is computational media? 
   - Intro to the p5.js editor, invoking functions, using parameters
   - Activity 2: Program a drawing. [Shared slides](https://docs.google.com/presentation/d/19aSlDg6wUO3qmxfEO9YraE1KlbKLOBnPZlgTVqnKwLQ/edit?usp=sharing)
 * DO:
