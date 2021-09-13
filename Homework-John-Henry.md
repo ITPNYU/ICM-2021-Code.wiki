@@ -112,7 +112,7 @@ Meeting Wednesday, September 8
   * [video 1.6 Code Comments](https://thecodingtrain.com/beginners/p5js/1.6-code-comments.html) (~7 min)
 
 ### Re-mix
-  * [Optional re-mix exercises](https://github.com/jht1493/ICM-2021-Code-Remix/blob/master/weeks/01_intro.md#1-recap-explore-and-experiment---introduction)
+  * [Optional re-mix exercises](https://github.com/jht1493/ICM-2021-Code-Remix/blob/master/weeks/01_intro.md#your-coding-journey)
 
 ### Exercises
 - Complete the practice questions and Creative exercise [in this Week 1 Exercises document](https://docs.google.com/document/d/1eDo05QVrLirFmwAi6hE33VgwpMbjptzGj-DAghK5Alk).
