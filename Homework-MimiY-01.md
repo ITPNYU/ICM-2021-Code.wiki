@@ -28,6 +28,6 @@
    - Josephine Wang -- [ICM Assignment Week 1](https://pw2257.wixsite.com/website/post/icm-assignment-week-1), [Morning Meeting, a self portrait](https://editor.p5js.org/josephinewang/sketches/ayTt16wjK) -- Q: how to see my curser's real-time coordinates on my canvas?
    - Ruoxiao Sun -- [ICM Wk1 HW](https://www.notion.so/Week-1-How-computation-applies-to-my-interests-903a6421f385439e9eb2f60ab5ea3f0e), [Process of Self Portrait](https://www.notion.so/Week-1-Progress-of-Self-Portrait-c6c082e003f54c10a5b4133a4343904f), [Self Portrait](https://editor.p5js.org/Mollysun99/sketches/S0qPn43Ma) -- Q: how do I know the accurate position of control points for curve()? How can I show different thicknesses in one line？
    - Cat Dinh -- [Week 1](https://necessary-bedbug-b49.notion.site/Week-1-b66028aca45249a88f3c0bd147feadb9), [Self Portrait](https://editor.p5js.org/cdd8545/sketches/fhAz51Q2r)
-   - Honglin Cai -- [ICM-Week 1]( https://honglincaiicm.blogspot.com/2021/09/week-1-blog.html), [Self Portrait] (https://editor.p5js.org/HonglinCai/sketches/UW_x3JxlU)
+   - Honglin Cai -- [ICM-Week 1]( https://honglincaiicm.blogspot.com/2021/09/week-1-blog.html), [Self Portrait](https://editor.p5js.org/HonglinCai/sketches/UW_x3JxlU)
 
 
