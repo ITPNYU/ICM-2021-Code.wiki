@@ -47,8 +47,9 @@ If you find yourself struggling, there are many forms of support at ITP:
   - Activity 1: Introductions. In a few minutes, [create a slide](https://docs.google.com/presentation/d/1hC4e_s-YVa8olk2WU99yb4M59aIseR0w49ikCJtzJRM/edit?usp=sharing) to introduce yourself.
 
   - What is computational media? 
-  - Intro to the p5.js editor, invoking functions, using parameters
   - Activity 2: Program a drawing. [Shared slides](https://docs.google.com/presentation/d/19aSlDg6wUO3qmxfEO9YraE1KlbKLOBnPZlgTVqnKwLQ/edit?usp=sharing)
+  - Intro to the p5.js editor, invoking functions, using parameters
+
 * DO:
   - Test yourself: [Complete this worksheet](https://docs.google.com/document/d/1hi06ubajdsDpQGrfTiNrH3LBrtK6Qrsj7vkHshCcK5k/edit?usp=sharing). Tip: for the red line, look up `line()` and `strokeWeight()`. You must be logged in with your NYU account to access the worksheet.
   - Create your own screen drawing: self-portrait, alien, monster, etc. Use 2D primitive shapes – `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()` – and basic color functions – `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`. Remember to use `createCanvas()` to specify the dimensions of your window and wrap all of your code inside a `setup()` function. Here's a sample example: [Zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS)
