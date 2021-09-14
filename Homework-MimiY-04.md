@@ -30,6 +30,7 @@
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
+   * Persia Wu -- [09-13-2021-ICM](https://peixian-wu.com/09-13-2021-ICM), [week2 portrait redesign](https://editor.p5js.org/1375625397/sketches/XKe2Q1g4L)
 
 ***
 
@@ -128,4 +129,3 @@
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
-   * Persia Wu -- [09-13-2021-ICM](https://peixian-wu.com/09-13-2021-ICM), [week2 portrait redesign](https://editor.p5js.org/1375625397/sketches/XKe2Q1g4L)
