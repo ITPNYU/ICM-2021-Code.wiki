@@ -30,5 +30,5 @@
    - Cat Dinh -- [Week 1](https://necessary-bedbug-b49.notion.site/Week-1-b66028aca45249a88f3c0bd147feadb9), [Self Portrait](https://editor.p5js.org/cdd8545/sketches/fhAz51Q2r)
    - Honglin Cai -- [ICM-Week 1]( https://honglincaiicm.blogspot.com/2021/09/week-1-blog.html), [Self Portrait](https://editor.p5js.org/HonglinCai/sketches/UW_x3JxlU)
    - Coco Ma ---[Blog Post Week 1](https://wp.nyu.edu/tischschoolofthearts-cocom/2021/09/13/icm-week-1/), [Self Portrait](https://editor.p5js.org/MidnightCo1/sketches/Xld6Pa9Ea)
-
+   - Shuchen Xu ---[Blog Post Wk 1](https://confused-bronze-9f9.notion.site/Wk-1-9d4d137482944ae8858ee7b7ff9e1cdb), [Self Portrait](https://editor.p5js.org/sh00chen/sketches/vJ0f_LHE7)
 
