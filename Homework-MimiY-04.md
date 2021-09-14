@@ -126,6 +126,8 @@
 
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+   - Sammy - How would I add a delay to a shapes movement in following the mouse? An attractive drag where it's catching up to the coordinates. Could almost be like drawing? 
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
+
