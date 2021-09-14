@@ -32,7 +32,7 @@
    - Honglin Cai -- [ICM-Week 1]( https://honglincaiicm.blogspot.com/2021/09/week-1-blog.html), [Self Portrait](https://editor.p5js.org/HonglinCai/sketches/UW_x3JxlU)
    - Coco Ma ---[Blog Post Week 1](https://wp.nyu.edu/tischschoolofthearts-cocom/2021/09/13/icm-week-1/), [Self Portrait](https://editor.p5js.org/MidnightCo1/sketches/Xld6Pa9Ea)
    - Shuchen Xu ---[Blog Wk 1](https://confused-bronze-9f9.notion.site/Wk-1-9d4d137482944ae8858ee7b7ff9e1cdb), [Self Portrait](https://editor.p5js.org/sh00chen/sketches/vJ0f_LHE7)
-   - Yang Xu (Nunu) ---[ICM-Week 1]( https://fluttering-crane-aad.notion.site/ICM-Week1-39957ea4828f4a6bacb9434de4c8c737), [Self Portrait](https://editor.p5js.org/nunuyangxu/sketches/7oqE83IzA)
+   - Yang Xu (Nunu) ---[ICM-Week1]( https://fluttering-crane-aad.notion.site/ICM-Week1-39957ea4828f4a6bacb9434de4c8c737), [Self Portrait](https://editor.p5js.org/nunuyangxu/sketches/7oqE83IzA)
    - Chensu(Nana) Liao - [blog](https://wp.nyu.edu/tischschoolofthearts-itp_nanaliao/2021/09/13/icm_hw_1/), [portrait](https://editor.p5js.org/cl4304/sketches/kmugDCG_b)
    - Shanshan Bai ---[[self-portrait]](https://editor.p5js.org/baiss33/sketches/X9bXbKchN)，[Blog](https://baishanshan.blogspot.com)
  
