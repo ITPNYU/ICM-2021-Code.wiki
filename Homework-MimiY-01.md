@@ -35,6 +35,4 @@
    - Yang Xu (Nunu) ---[ICM-Week1]( https://fluttering-crane-aad.notion.site/ICM-Week1-39957ea4828f4a6bacb9434de4c8c737), [Self Portrait](https://editor.p5js.org/nunuyangxu/sketches/7oqE83IzA)
    - Chensu(Nana) Liao - [blog](https://wp.nyu.edu/tischschoolofthearts-itp_nanaliao/2021/09/13/icm_hw_1/), [portrait](https://editor.p5js.org/cl4304/sketches/kmugDCG_b)
    - Shanshan Bai ---[[self-portrait]](https://editor.p5js.org/baiss33/sketches/X9bXbKchN)，[Blog](https://baishanshan.blogspot.com)
- 
-
-
+   - Tony Li ---[Self-Portrait](https://editor.p5js.org/tonyli/sketches/px3fmYict), [Blog](https://www.notion.so/WK1-Self-Portrait-585b1afb0bf84b06b5ff7598900b2ca6)
