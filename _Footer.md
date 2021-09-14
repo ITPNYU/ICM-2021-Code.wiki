@@ -1,2 +1,2 @@
-vesper guo - [blog](http://vesper-guo.com/blog/), [portrait](https://editor.p5js.org/vesperguo/sketches/LiDiQLQ7x)
-- Q: When I created the same function twice (both are draw) with different arguments within, it only shows commands from the second function draw(), why not both?
+Chensu(Nana) Liao - [blog](https://wp.nyu.edu/tischschoolofthearts-itp_nanaliao/2021/09/13/icm_hw_1/), [portrait](https://editor.p5js.org/cl4304/sketches/kmugDCG_b)
+- Q: Can I use "reflective" function when I'm drawing a mirror image?
