@@ -20,12 +20,13 @@
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
    - Name (optional) -- Question: Why is it that this is like this and that is like that?
    - In what situations do you initialize a variable as you are declaring it, i.e., let circleX = 0; function setup() {?
+   - How to see my curser's real-time coordinates on my canvas?
 
 ### Add Your Homework
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
    - Angel Mai -- [ICM - Week 1](https://angel-mai.com/2021/09/12/icm-week-1/), [tyra](https://editor.p5js.org/angelmai301/sketches/_1BDgyyJ0)
    - Oscar Durand –– [[blog post](https://amazing-marimba-d5b.notion.site/Week-1-2cee599826e54ad7b93354b79553096b)] ([url to blog](https://amazing-marimba-d5b.notion.site/ICM-33ce37c3356842f2978a3f57d2f8788c)), [[oscar](https://editor.p5js.org/odurand13/sketches/tku9ADDZY)]
-   - Josephine Wang -- [ICM Assignment Week 1](https://pw2257.wixsite.com/website/post/icm-assignment-week-1), [Morning Meeting, a self portrait](https://editor.p5js.org/josephinewang/sketches/ayTt16wjK) -- Q: how to see my curser's real-time coordinates on my canvas?
+   - Josephine Wang -- [ICM Assignment Week 1](https://pw2257.wixsite.com/website/post/icm-assignment-week-1), [Morning Meeting, a self portrait](https://editor.p5js.org/josephinewang/sketches/ayTt16wjK)
    - vesper guo [ICM blog](http://vesper-guo.com/category/icm/), [self portrait](https://editor.p5js.org/vesperguo/sketches/LiDiQLQ7x) -- Q: When I created the same function twice (both are draw) with different arguments within, it only shows commands from the second function draw(), why not both?
    - Ruoxiao Sun -- [ICM Wk1 HW](https://mangrove-ptarmigan-adb.notion.site/Week-1-How-computation-applies-to-my-interests-903a6421f385439e9eb2f60ab5ea3f0e), [Process of Self Portrait](https://mangrove-ptarmigan-adb.notion.site/Week-1-Progress-of-Self-Portrait-c6c082e003f54c10a5b4133a4343904f), [Self Portrait](https://editor.p5js.org/Mollysun99/sketches/S0qPn43Ma) -- Q: how do I know the accurate position of control points for curve()? How can I show different thicknesses in one line？
    - Cat Dinh -- [Week 1](https://necessary-bedbug-b49.notion.site/Week-1-b66028aca45249a88f3c0bd147feadb9), [Self Portrait](https://editor.p5js.org/cdd8545/sketches/fhAz51Q2r)
