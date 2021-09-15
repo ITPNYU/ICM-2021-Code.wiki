@@ -151,6 +151,8 @@ Meeting Wednesday, September 8
 - [Responsive rect](https://editor.p5js.org/jht1493/sketches/laTHAOolo)
 - [Ellen's portrait animated using `random()` and `map()`](https://editor.p5js.org/jht1493/sketches/HYF86ea7R)
 
+### [Week 2 Slides](https://docs.google.com/presentation/d/14X6zEDm4WB35sOon03lxVfgJPc2M_32PNYOhRB7foIg/)
+
 **Homework assignment due Tuesday, Sept 21, at 11:59pm:**
 
 ### Optional re-mix exercises
@@ -173,9 +175,9 @@ Meeting Wednesday, September 8
 
 ### Optional video tutorials
 
-  - [video 16.1: about keywords let, var](https://thecodingtrain.com/Tutorials/16-javascript-es6/16.1-let-vs-var.html) ~13 min
+  - [video 16.1: about keywords let, var](https://thecodingtrain.com/Tutorials/16-javascript-es6/16.1-let-vs-var.html) (~13 min)
 
-  - [video 16.1: about keyword const](https://thecodingtrain.com/Tutorials/16-javascript-es6/16.2-const.html) ~8 min
+  - [video 16.1: about keyword const](https://thecodingtrain.com/Tutorials/16-javascript-es6/16.2-const.html) (~8 min)
     
   - [video 9.1: translate](https://thecodingtrain.com/Tutorials/9-additional-topics/9.1-transformations-part-1.html) (~ 22min)
 
