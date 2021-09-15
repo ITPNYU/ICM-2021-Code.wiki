@@ -144,7 +144,7 @@
    * [Conditionals](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/03_interaction.md)
    * [Miro](https://miro.com/app/board/o9J_lwwnLyE=/)
 
-* TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1up5t06GOCVNFslDxQTrotHqdD83HZ-CGRDFPUQ_eQzc/edit?usp=sharing)
+* TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1RRwAqwVYoXv216Dwjat3ahgky2D5RDfvr_kXoNDpZwA/edit?usp=sharing)
 
 * DO: In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  (e.g. One of you codes the input behaviors and the other one codes the output behaviors.) Can you swap sketches and riff off of your partner's work? You can post together or break off and complete the assignment individually. 
    * Can you tie your two ideas together with an interface control element? 
