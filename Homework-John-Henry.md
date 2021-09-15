@@ -5,7 +5,7 @@ ICM Section 02 • Meeting Wednesday 6:40pm - 9:10pm ET in Room 410
 - [Contacting John Henry](#-contacting-john-henry)
 - [About Our Course](#-about-our-course)
 - [Week 1 Introduction and Drawing](#-week-1-introduction--drawing)
-<!-- - [Week 2 Animation: Variables](#-week-2-animation-variables) -->
+- [Week 2 Animation: Variables](#-week-2-animation-variables)
 <!-- - [Week 3 Interaction: Conditionals](#-week-3-interaction-conditionals) -->
 <!-- - [Week 4 Repetition: Loops](#-week-4-repetition-loops) -->
 <!-- - [Week 5 Functions Objects Arrays](#-week-5-functions-objects-arrays) -->
@@ -126,3 +126,61 @@ Meeting Wednesday, September 8
   * [video 2.3: Incrementation Operations ](https://thecodingtrain.com/beginners/p5js/2.3-incrementation-operations.html) (~5 min)
   * [video 2.4: random()](https://thecodingtrain.com/beginners/p5js/2.4-random.html) (~11 min)
   * [video 2.5: map()](https://thecodingtrain.com/beginners/p5js/2.5-map.html) (~11 min)
+
+## ☆ Week 2 Animation Variables
+
+**In class:**
+- Why so many coding languages?
+- Questions
+- Homework review
+- Variables and Functions
+- p5 functions `setup()` and `draw()`
+- Introduction to variables
+- Create our own variables
+- Introduction to object literals
+- p5 system variables
+
+**Resources:**
+- [Week 2 syllabus resources](https://github.com/jht1493/ICM-2021-Code-Remix/blob/master/weeks/02_animation.md)
+- [Allison's interactive curve demos (scroll down)](http://comptypo.decontextualize.com/fonts-as-data/)
+
+**Examples:**
+- [Scope: global and local variables](https://editor.p5js.org/jht1493/sketches/Nnez1LMAE)
+- [Object literal](https://editor.p5js.org/jht1493/sketches/e190hgdMU)
+- [Moving circle objects with direction and speed variables](https://editor.p5js.org/jht1493/sketches/hdTctdqTA)
+- [Responsive rect](https://editor.p5js.org/jht1493/sketches/laTHAOolo)
+- [Ellen's portrait animated using `random()` and `map()`](https://editor.p5js.org/jht1493/sketches/HYF86ea7R)
+
+**Homework assignment due Tuesday, Sept 21, at 11:59pm:**
+
+### Optional re-mix exercises
+  * [Optional re-mix exercises: animation](https://github.com/jht1493/ICM-2021-Code-Remix/blob/master/weeks/02_animation.md#2-recap-explore-and-experiment---animation-variables)
+  * [Optional re-mix exercises: conditionals](https://github.com/jht1493/ICM-2021-Code-Remix/blob/master/weeks/03_interaction.md#3-recap-explore-and-experiment---interaction-conditionals)
+
+### Exercises
+
+- Complete the Practice questions and Creative exercise [in this Week 1 Exercises document](https://docs.google.com/document/d/1qa_V0TSJ_Ub8UgSuyel5kCkrACqKq2adVoVTzIRDSSU).
+
+- Submit links to post and sketches [in this form](https://forms.gle/rWdzzzH67NoGWAmm8).
+
+### (after exercises) Watch video tutorials ( ~1hr )
+
+  - [video 3.1: Introduction to Conditional Statements ](https://thecodingtrain.com/beginners/p5js/3.1-conditional-statements.html) (~12 min)
+
+  - [video 3.3: else, else if, and, or](https://thecodingtrain.com/beginners/p5js/3.3-else-elseif-and-or.html) (~17 min)
+
+  - [video 3.4: Boolean variables](https://thecodingtrain.com/beginners/p5js/3.4-boolean-variables.html) (~20 min)
+
+### Optional video tutorials
+
+  - [video 16.1: about keywords let, var](https://thecodingtrain.com/Tutorials/16-javascript-es6/16.1-let-vs-var.html) ~13 min
+
+  - [video 16.1: about keyword const](https://thecodingtrain.com/Tutorials/16-javascript-es6/16.2-const.html) ~8 min
+    
+  - [video 9.1: translate](https://thecodingtrain.com/Tutorials/9-additional-topics/9.1-transformations-part-1.html) (~ 22min)
+
+  - [video 9.2: scale](https://thecodingtrain.com/Tutorials/9-additional-topics/9.2-transformations-part-2.html) (~ 9 min)
+
+  - [video 9.3: More on transformations](https://thecodingtrain.com/Tutorials/9-additional-topics/9.3-transformations-art-3.html) (~ 9 min)
+
+  - [Coding Train Coding Challenge #163](https://thecodingtrain.com/CodingChallenges/163-bezier.html) on Bézier curves ~23 min
