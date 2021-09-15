@@ -147,9 +147,10 @@ Meeting Wednesday, September 8
 **Examples:**
 - [Scope: global and local variables](https://editor.p5js.org/jht1493/sketches/Nnez1LMAE)
 - [Object literal](https://editor.p5js.org/jht1493/sketches/e190hgdMU)
-- [Moving circle objects with direction and speed variables](https://editor.p5js.org/jht1493/sketches/hdTctdqTA)
 - [Responsive rect](https://editor.p5js.org/jht1493/sketches/laTHAOolo)
 - [Ellen's portrait animated using `random()` and `map()`](https://editor.p5js.org/jht1493/sketches/HYF86ea7R)
+
+<!-- - [Moving circle objects with direction and speed variables](https://editor.p5js.org/jht1493/sketches/hdTctdqTA) -->
 
 ### [Week 2 Slides](https://docs.google.com/presentation/d/14X6zEDm4WB35sOon03lxVfgJPc2M_32PNYOhRB7foIg/)
 
@@ -161,7 +162,7 @@ Meeting Wednesday, September 8
 
 ### Exercises
 
-- Complete the Practice questions and Creative exercise [in this Week 1 Exercises document](https://docs.google.com/document/d/1qa_V0TSJ_Ub8UgSuyel5kCkrACqKq2adVoVTzIRDSSU).
+- Complete the Practice questions and Creative exercise [in this Week 2 Exercises document](https://docs.google.com/document/d/1qa_V0TSJ_Ub8UgSuyel5kCkrACqKq2adVoVTzIRDSSU).
 
 - Submit links to post and sketches [in this form](https://forms.gle/rWdzzzH67NoGWAmm8).
 
