@@ -3,6 +3,7 @@
 * RESOURCES FROM CLASS:
    * [Variables](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/02_animation.md)
    * [Miro Board](https://miro.com/app/board/o9J_lyu076Q=/)
+   * [bezier()](https://editor.p5js.org/icm4.0/sketches/7a4me3mhA)
    * [Moving to the Corner](https://editor.p5js.org/icm4.0/sketches/337OVug3_)
    * [Responsive Rectangle - Phase 1](https://editor.p5js.org/icm4.0/sketches/lqoOsJwL6)
 
