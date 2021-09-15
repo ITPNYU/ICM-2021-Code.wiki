@@ -3,6 +3,7 @@
 * RESOURCES FROM CLASS:
    * [Variables](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/02_animation.md)
    * [Miro Board](hello-namespaces.glitch.me/input)
+   * [curve()](https://editor.p5js.org/icm4.0/sketches/r-J9BmWIi)
    * [Moving to the Corner](https://editor.p5js.org/icm4.0/sketches/337OVug3_)
    * [Responsive Rectangle](https://editor.p5js.org/mimi/sketches/MWSZ8xqOm)
 
