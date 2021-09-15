@@ -30,11 +30,13 @@
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
    - Sammy - How would I add a delay to a shapes movement in following the mouse? An attractive drag where it's catching up to the coordinates. Could almost be like drawing? 
    - Sammy again - Is it possible to slow down randomization? Maybe skip frames between each random call?
+   - Tuan - Is it possible to group several objects and control the group as a whole? (like controlling a layer in Photoshop, without needing to deal with the objects individually in the layer.)
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
    * Persia Wu -- [09-13-2021-ICM](https://peixian-wu.com/09-13-2021-ICM), [week2 portrait redesign](https://editor.p5js.org/1375625397/sketches/XKe2Q1g4L)
    * Sammy Ray -- [ICM Week 2](https://sammy-ray-blog1.tumblr.com/post/662339044237295616/icm-week-2), [Animated Borble](https://editor.p5js.org/swankynels/sketches/2Kabt8Wgr)
+   * Tuan Huang -- [ICM:W2](https://wp.nyu.edu/tuan/w2-self-portrait/), [Self Portrait W2](https://editor.p5js.org/tuantinghuang/sketches/qoB-eA08p)
 
 ***
 
