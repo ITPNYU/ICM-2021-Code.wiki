@@ -52,7 +52,7 @@
 * Yiting Zeng -- [Blog week 2](https://yz7720.wixsite.com/website/post/from-self-portrait-to-interactive-self-portrait), [Self Portrait v2](https://editor.p5js.org/yz7720/sketches/3VyBam5Hc)
 * Chengbo Xing -- [Blog week 2](https://github.com/Cb2116/Fall-2021-ICM-Sec.4/wiki/Week-2-Blog), [Self Portrait Week2](https://editor.p5js.org/chengboxing/sketches/AaFpT6QT1)
 * Jiaxuan Huang -- [Blog Week 2](https://jh7679.wixsite.com/my-site/week-2-blog), [moving self portrait](https://editor.p5js.org/jh7679/sketches/qm2rJWhvh)
-* Erin Tao -- [Blog Week 2],[Self-portrait Ver2](https://editor.p5js.org/Erintao/sketches/uLm78jsRu)
+* Erin Tao -- [Blog Week 2](https://wp.nyu.edu/tischschoolofthearts-erintao/icm/2/),[Self-portrait Ver2](https://editor.p5js.org/Erintao/sketches/uLm78jsRu)
 * Sharan Mohanadoss - [Blog 2 ](Please scroll down)(https://sharanmohanadoss.wordpress.com/blog/)                          ,https://editor.p5js.org/sharandoss/sketches/A9kM-PLFv  
 
 ***
