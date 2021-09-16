@@ -38,6 +38,7 @@
    * Sammy Ray -- [ICM Week 2](https://sammy-ray-blog1.tumblr.com/post/662339044237295616/icm-week-2), [Animated Borble](https://editor.p5js.org/swankynels/sketches/2Kabt8Wgr)
    * Tuan Huang -- [ICM:W2](https://wp.nyu.edu/tuan/w2-self-portrait/), [Self Portrait W2](https://editor.p5js.org/tuantinghuang/sketches/qoB-eA08p)
    * Lifei Wang -- [Blog post week 2](https://lifeiwang.com/introduction-to-computational-media/blog-post-title-two-4l6df), [Self Portrait move](https://editor.p5js.org/lifeiwww/sketches/g-I7NqZp0)
+   * Doris Dong -- [Blog week 2](https://yunqidong819.cargo.site/09-09-ICM), [Self Portrait move](https://editor.p5js.org/ddong819/sketches/tHP3Jw0Pq)
 
 ***
 
