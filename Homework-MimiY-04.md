@@ -44,7 +44,7 @@
    * Lifei Wang -- [Blog post week 2](https://lifeiwang.com/introduction-to-computational-media/blog-post-title-two-4l6df), [Self Portrait move](https://editor.p5js.org/lifeiwww/sketches/g-I7NqZp0)
    * Doris Dong -- [Blog week 2](https://yunqidong819.cargo.site/09-09-ICM), [Self Portrait move](https://editor.p5js.org/ddong819/sketches/tHP3Jw0Pq)
 * Gabe Warshaw -- [Blog week 2](https://wp.nyu.edu/gw_itp/icm-week-2-hw/), [Self Portrait v2](https://editor.p5js.org/gwarshaw/sketches/XrngRp_C4)
-* Sophia Baker -- [Blog week 2] https://virtualsophia.cargo.site/ICM-Week-2
+* Sophia Baker -- [Blog week 2](https://virtualsophia.cargo.site/ICM-Week-2), [Self Portrait v2]
 * Yiting Zeng -- [Blog week 2](https://yz7720.wixsite.com/website/post/from-self-portrait-to-interactive-self-portrait), [Self Portrait v2](https://editor.p5js.org/yz7720/sketches/3VyBam5Hc)
 
 ***
