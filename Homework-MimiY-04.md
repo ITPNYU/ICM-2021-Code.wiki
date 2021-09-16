@@ -46,6 +46,7 @@
 * Gabe Warshaw -- [Blog week 2](https://wp.nyu.edu/gw_itp/icm-week-2-hw/), [Self Portrait v2](https://editor.p5js.org/gwarshaw/sketches/XrngRp_C4)
 * Sophia Baker -- [Blog week 2](https://virtualsophia.cargo.site/ICM-Week-2), [Self Portrait v2]
 * Yiting Zeng -- [Blog week 2](https://yz7720.wixsite.com/website/post/from-self-portrait-to-interactive-self-portrait), [Self Portrait v2](https://editor.p5js.org/yz7720/sketches/3VyBam5Hc)
+* Chengbo Xing -- [Blog week 2](https://github.com/Cb2116/Fall-2021-ICM-Sec.4/wiki/Week-2-Blog), [Self Portrait Week2](https://editor.p5js.org/chengboxing/sketches/AaFpT6QT1)
 
 ***
 
