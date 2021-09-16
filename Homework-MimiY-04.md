@@ -41,7 +41,7 @@
    * Tuan Huang -- [ICM:W2](https://wp.nyu.edu/tuan/w2-self-portrait/), [Self Portrait W2](https://editor.p5js.org/tuantinghuang/sketches/qoB-eA08p)
    * Lifei Wang -- [Blog post week 2](https://lifeiwang.com/introduction-to-computational-media/blog-post-title-two-4l6df), [Self Portrait move](https://editor.p5js.org/lifeiwww/sketches/g-I7NqZp0)
    * Doris Dong -- [Blog week 2](https://yunqidong819.cargo.site/09-09-ICM), [Self Portrait move](https://editor.p5js.org/ddong819/sketches/tHP3Jw0Pq)
-* Gabe Warshaw -- [Blog week 2] (https://wp.nyu.edu/gw_itp/icm-week-2-hw/), [Self Portrait v2] (https://editor.p5js.org/gwarshaw/sketches/XrngRp_C4)
+* Gabe Warshaw -- [Blog week 2](https://wp.nyu.edu/gw_itp/icm-week-2-hw/), [Self Portrait v2] (https://editor.p5js.org/gwarshaw/sketches/XrngRp_C4)
 
 ***
 
