@@ -32,6 +32,7 @@
    - Sammy again - Is it possible to slow down randomization? Maybe skip frames between each random call?
    - Tuan - Is it possible to group several objects and control the group as a whole? (like controlling a layer in Photoshop, without needing to deal with the objects individually in the layer.)
    - Doris - How to frame the moving elements in a small area? In my self-portrait, the line of the nose always refreshes with the background. I don’t know why?
+- Gabe - I second Tuan's question - being able to group objects would be extremely useful. Also, is there a way to batch an operation? i.e. the same shape being generated repeatedly with one parameter incrementing at x times/frame?
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
@@ -40,6 +41,7 @@
    * Tuan Huang -- [ICM:W2](https://wp.nyu.edu/tuan/w2-self-portrait/), [Self Portrait W2](https://editor.p5js.org/tuantinghuang/sketches/qoB-eA08p)
    * Lifei Wang -- [Blog post week 2](https://lifeiwang.com/introduction-to-computational-media/blog-post-title-two-4l6df), [Self Portrait move](https://editor.p5js.org/lifeiwww/sketches/g-I7NqZp0)
    * Doris Dong -- [Blog week 2](https://yunqidong819.cargo.site/09-09-ICM), [Self Portrait move](https://editor.p5js.org/ddong819/sketches/tHP3Jw0Pq)
+* Gabe Warshaw -- [Blog week 2] (https://wp.nyu.edu/gw_itp/icm-week-2-hw/), [Self Portrait v2] (https://editor.p5js.org/gwarshaw/sketches/XrngRp_C4)
 
 ***
 
