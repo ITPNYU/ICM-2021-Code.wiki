@@ -28,9 +28,12 @@
 
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+   - How to use conditionals to see if my mouse is off canvas?
+   - How to change the refresh rate of draw()?
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
+   * Josephine Wang -- [Morning Meeting, a self portrait_v2.0](https://editor.p5js.org/josephinewang/sketches/MipFu1WVR)
 
 ***
 # Week 1
