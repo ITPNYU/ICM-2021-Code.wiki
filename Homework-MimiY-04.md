@@ -34,6 +34,7 @@
    - Doris - How to frame the moving elements in a small area? In my self-portrait, the line of the nose always refreshes with the background. I don’t know why?
 - Gabe - I second Tuan's question - being able to group objects would be extremely useful. Also, is there a way to batch an operation? i.e. the same shape being generated repeatedly with one parameter incrementing at x times/frame?
 -Sophia - How can I calculate the center point and assign it to ( x, y ) for each one of the differently placed circles, and use it to have them move in different directions at the same time.
+-Yiting - When I use random(r,g,b), how do I avoid to have flashing color? Give a speed to the random speed? 
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
@@ -44,6 +45,7 @@
    * Doris Dong -- [Blog week 2](https://yunqidong819.cargo.site/09-09-ICM), [Self Portrait move](https://editor.p5js.org/ddong819/sketches/tHP3Jw0Pq)
 * Gabe Warshaw -- [Blog week 2](https://wp.nyu.edu/gw_itp/icm-week-2-hw/), [Self Portrait v2](https://editor.p5js.org/gwarshaw/sketches/XrngRp_C4)
 * Sophia Baker -- [Blog week 2] https://virtualsophia.cargo.site/ICM-Week-2
+* Yiting Zeng -- [Blog week 2](https://yz7720.wixsite.com/website/post/from-self-portrait-to-interactive-self-portrait), [Self Portrait v2](https://editor.p5js.org/yz7720/sketches/3VyBam5Hc)
 
 ***
 
