@@ -135,7 +135,7 @@
 
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
-   - Sarah - 
+   - Sarah - Why can't I move a rectangle towards a mouse based on the x2,y2 coordinates?
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
