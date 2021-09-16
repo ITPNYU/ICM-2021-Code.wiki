@@ -53,6 +53,7 @@
 * Chengbo Xing -- [Blog week 2](https://github.com/Cb2116/Fall-2021-ICM-Sec.4/wiki/Week-2-Blog), [Self Portrait Week2](https://editor.p5js.org/chengboxing/sketches/AaFpT6QT1)
 * Jiaxuan Huang -- [Blog Week 2](https://jh7679.wixsite.com/my-site/week-2-blog), [moving self portrait](https://editor.p5js.org/jh7679/sketches/qm2rJWhvh)
 * Erin Tao -- [Blog Week 2],[Self-portrait Ver2](https://editor.p5js.org/Erintao/sketches/uLm78jsRu)
+* Sharan Mohanadoss - [Blog 2 ](Please scroll down)(https://sharanmohanadoss.wordpress.com/blog/)                          ,https://editor.p5js.org/sharandoss/sketches/A9kM-PLFv  
 
 ***
 
@@ -116,6 +117,7 @@
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
    - Chengbo Xing -- [Week 1 Blog](https://github.com/Cb2116/Fall-2021-ICM-Sec.4/wiki/Week-1-Blog), [Self Portrait](https://editor.p5js.org/chengboxing/sketches/oy-JAFS2O)
    - Sophia -- https://virtualsophia.cargo.site/ICM-Week-1 , https://editor.p5js.org/sophiambaker/sketches/fuzcXXH0o
+   
 
 *****
 
