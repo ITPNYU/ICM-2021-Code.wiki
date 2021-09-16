@@ -155,7 +155,11 @@ functions ~1hr
 
 **Examples:**
 - [Week 3 syllabus resources](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/03_interaction.md)
-- TBA
+- [Introduction to conditionals](https://editor.p5js.org/enickles/sketches/GYzrx1FZGh)
+- [Hover over 3 columns](https://editor.p5js.org/enickles/sketches/kvzErDLeG)
+- [Boolean variables with if statements](https://editor.p5js.org/enickles/sketches/BIyU7a7ar)
+- [Toggle the switch](https://editor.p5js.org/enickles/sketches/t73Mg9BUp)
+- [Bouncing ball object](https://editor.p5js.org/enickles/sketches/ED7gbSKf8)
 
 **Homework assignment due Wednesday, Sept 22, at 11:59pm:**
 - TEST YOURSELF • Complete the practice questions in [Week 3 Exercises](https://drive.google.com/drive/u/0/folders/1wGaH-vVyCOb7g1at6EEAXJnE08uL0jIQ)
