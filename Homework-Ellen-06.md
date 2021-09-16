@@ -165,6 +165,6 @@ functions ~1hr
     - Can you divide an idea into two parts and combine those parts? For example, one of you codes the input behaviors and the other one codes the output behaviors.
     - You can swap sketches and riff off of your partner's work. 
     - Or you can start and complete the assignment together or break off and finish individually. 
-    - Everyone should write their own blog post describing their work and code contribution with link to a sketch.
+    - Everyone should write their own blog post describing their work and code contribution with a link to a sketch.
     - Submit your post in [Week 3 Exercises](https://drive.google.com/drive/u/0/folders/1wGaH-vVyCOb7g1at6EEAXJnE08uL0jIQ).
 - WATCH • [Coding Train Videos 4.1-4.2](https://thecodingtrain.com/beginners/p5js/) about loops and [The Modulo Operator with Golan Levin](https://thecodingtrain.com/GuestTutorials/006-golan-levin-modulo-operator.html) ~45min 
