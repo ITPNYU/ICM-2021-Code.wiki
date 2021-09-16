@@ -32,9 +32,10 @@
    - Sammy again - Is it possible to slow down randomization? Maybe skip frames between each random call?
    - Tuan - Is it possible to group several objects and control the group as a whole? (like controlling a layer in Photoshop, without needing to deal with the objects individually in the layer.)
    - Doris - How to frame the moving elements in a small area? In my self-portrait, the line of the nose always refreshes with the background. I don’t know why?
-- Gabe - I second Tuan's question - being able to group objects would be extremely useful. Also, is there a way to batch an operation? i.e. the same shape being generated repeatedly with one parameter incrementing at x times/frame?
--Sophia - How can I calculate the center point and assign it to ( x, y ) for each one of the differently placed circles, and use it to have them move in different directions at the same time.
--Yiting - When I use random(r,g,b), how do I avoid to have flashing color? Give a speed to the random speed? 
+  - Gabe - I second Tuan's question - being able to group objects would be extremely useful. Also, is there a way to batch an operation? i.e. the same shape being generated repeatedly with one parameter incrementing at x times/frame?
+  - Sophia - How can I calculate the center point and assign it to ( x, y ) for each one of the differently placed circles, and use it to have them move in different directions at the same time.
+  - Yiting - When I use random(r,g,b), how do I avoid to have flashing color? Give a speed to the random speed? 
+  - Chengbo - How to make an arc rotate an angle randomly with a certain vertex as the center?
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
