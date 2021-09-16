@@ -37,6 +37,7 @@
   - Yiting - When I use random(r,g,b), how do I avoid to have flashing color? Give a speed to the random speed? 
   - Chengbo - How to make an arc rotate an angle randomly with a certain vertex as the center?
   - Jiaxuan - How to make the arc move along the edge of the other arc (related to my self portrait)？
+  - Erin - How to control the layering position of the elements? (sometimes it does not follow the syntax order, for example, I created the face elements first, and then I create eyes, but the eyes elements are actually in the back of the last elements I just created.)
 
 
 #### Homework Links
@@ -51,6 +52,7 @@
 * Yiting Zeng -- [Blog week 2](https://yz7720.wixsite.com/website/post/from-self-portrait-to-interactive-self-portrait), [Self Portrait v2](https://editor.p5js.org/yz7720/sketches/3VyBam5Hc)
 * Chengbo Xing -- [Blog week 2](https://github.com/Cb2116/Fall-2021-ICM-Sec.4/wiki/Week-2-Blog), [Self Portrait Week2](https://editor.p5js.org/chengboxing/sketches/AaFpT6QT1)
 * Jiaxuan Huang -- [Blog Week 2](https://jh7679.wixsite.com/my-site/week-2-blog), [moving self portrait](https://editor.p5js.org/jh7679/sketches/qm2rJWhvh)
+* Erin Tao -- [Blog Week 2],[Self-portrait Ver2](https://editor.p5js.org/Erintao/sketches/uLm78jsRu)
 
 ***
 
