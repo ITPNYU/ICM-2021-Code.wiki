@@ -36,7 +36,7 @@
   - Sophia - How can I calculate the center point and assign it to ( x, y ) for each one of the differently placed circles, and use it to have them move in different directions at the same time.
   - Yiting - When I use random(r,g,b), how do I avoid to have flashing color? Give a speed to the random speed? 
   - Chengbo - How to make an arc rotate an angle randomly with a certain vertex as the center?
-  - Xuan - How to make the arc move along the edge of the other arc (related to my self portrait)？
+  - Jiaxuan - How to make the arc move along the edge of the other arc (related to my self portrait)？
 
 
 #### Homework Links
