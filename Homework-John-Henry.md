@@ -142,6 +142,7 @@ Meeting Wednesday, September 8
 
 **Resources:**
 - [Week 2 syllabus resources](https://github.com/jht1493/ICM-2021-Code-Remix/blob/master/weeks/02_animation.md)
+- [Sketches from class](https://editor.p5js.org/jht1493/sketches)
 - [Allison's interactive curve demos (scroll down)](http://comptypo.decontextualize.com/fonts-as-data/)
 
 **Examples:**
