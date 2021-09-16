@@ -40,6 +40,7 @@
   - Erin - How to control the layering position of the elements? (sometimes it does not follow the syntax order, for example, I created the face elements first, and then I create eyes, but the eyes elements are actually in the back of the last elements I just created.)
   - Sharan - I have the same question as Sophia but to add to her question, how do we move the circle within a particular boundary? In the sense, in my portrait, I was trying to bounce the pupil within the eyes boundaries and I was trying to do both the eyes together but just couldn't find a way. 
   - Addison - How can we group multiple values into a variable?
+  - Sarah - Why can't I move a rectangle towards a mouse based on the x2,y2 coordinates?
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
