@@ -34,6 +34,8 @@
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
    * Josephine Wang -- [Morning Meeting, a self portrait_v2.0](https://editor.p5js.org/josephinewang/sketches/MipFu1WVR)
+   * Vesper Guo -- [blog](https://editor.p5js.org/vesperguo/sketches/LiDiQLQ7x),[selfportrait](https://editor.p5js.org/vesperguo/sketches/LiDiQLQ7x)
+
 
 ***
 # Week 1
