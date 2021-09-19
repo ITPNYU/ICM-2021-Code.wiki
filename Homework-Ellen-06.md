@@ -5,10 +5,10 @@ ICM Section 06 • Meeting Thursdays 9:10AM - 11:40AM ET in Room 408
 - [Week 1 • Sept 2 • Introduction and Drawing in p5.js (p5)](https://github.com/ITPNYU/ICM-2021-Code/wiki/Homework-Ellen-06#week-1--sept-2--introduction-and-drawing-in-p5js-p5)
 - [Week 2 • Sept 9 • Animation with Variables and Objects](https://github.com/ITPNYU/ICM-2021-Code/wiki/Homework-Ellen-06#week-2--sept-9--animation-with-variables-and-objects)
 - [Week 3 • Sept 16 • Interaction with Conditionals](https://github.com/ITPNYU/ICM-2021-Code/wiki/Homework-Ellen-06#week-3--sept-16--interaction-with-conditionals)
-- Week 4 • Sept 23 • Arrays and Repetition with Loops
-- Week 5 • Sept 30 • Arrays and Organization with Functions
+- Week 4 • Sept 23 • Arrays / Repetition with Loops and Over Time
+- Week 5 • Sept 30 • Arrays / Organization with Functions
 - Week 6 • Oct 7 • More Repetition with Classes
-- Week 7 • Oct 14 • The DOM and Final Exercise Presentations
+- Week 7 • Oct 14 • The DOM: HTML and CSS / Present Final Exercises
 
 ---
 
