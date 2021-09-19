@@ -37,6 +37,7 @@
    * Josephine Wang -- [Morning Meeting, a self portrait_v2.0](https://editor.p5js.org/josephinewang/sketches/MipFu1WVR)
    * Vesper Guo -- [blog](http://vesper-guo.com/2021/09/18/icm-week2/),[selfportrait](https://editor.p5js.org/vesperguo/sketches/LiDiQLQ7x)
    * Cat Dinh -- [[new art piece](https://editor.p5js.org/cdd8545/sketches/vdSHl6tw7)] 
+   * Honglin Cai -- [blog](https://honglincaiicm.blogspot.com/2021/09/icm-week-2.html), [self portrait](https://editor.p5js.org/HonglinCai/sketches/UW_x3JxlU) 
 
 
 ***
