@@ -130,7 +130,7 @@ A big part of learning at ITP is learning from each other. Share your work and i
 - [Ellen's portrait animated using `random()` and `map()`](https://editor.p5js.org/enickles/sketches/QakAzdCpv)
 
 **Homework assignment due Wednesday, Sept 15, at 11:59pm:**
-- TEST YOURSELF • Complete the practice questions in [Week 2 Exercises](https://drive.google.com/drive/u/0/folders/1wGaH-vVyCOb7g1at6EEAXJnE08uL0jIQ)
+- TEST YOURSELF • Complete the practice questions in [Week 2 Exercises](https://drive.google.com/drive/u/0/folders/1wGaH-vVyCOb7g1at6EEAXJnE08uL0jIQ).
 - WATCH (OPTIONAL)
     - [Coding Train Videos 16.1-16.2](https://thecodingtrain.com/Tutorials/) about keywords let, var, and const ~20 min
     - [Coding Train Videos 9.1-9.3](https://thecodingtrain.com/Tutorials/) about more p5 drawing 
@@ -162,7 +162,7 @@ functions ~1hr
 - [Bouncing ball object](https://editor.p5js.org/enickles/sketches/ED7gbSKf8)
 
 **Homework assignment due Wednesday, Sept 22, at 11:59pm:**
-- TEST YOURSELF • Complete the practice questions in [Week 3 Exercises](https://drive.google.com/drive/u/0/folders/1wGaH-vVyCOb7g1at6EEAXJnE08uL0jIQ)
+- TEST YOURSELF • Complete the practice questions in [Week 3 Exercises](https://drive.google.com/drive/u/0/folders/1wGaH-vVyCOb7g1at6EEAXJnE08uL0jIQ).
 - CREATE • START IN PAIRS: In general this week, you should work with rule-based animation, motion, and interaction. You can use the ideas below or invent your own! 
     - Try making a rollover, button, or slider **from scratch** that controls the visual design or behavior of other elements in the sketch.
     - And / or try working with [keyboard events](https://p5js.org/reference/#/p5/keyTyped): `keyIsPressed`, `key`, `keyCode`, `keyPressed()`, `keyReleased()`, `keyTyped()`, and `keyIsDown()`.
