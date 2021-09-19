@@ -30,6 +30,7 @@
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
    - How to use conditionals to see if my mouse is off canvas?
    - How to change the refresh rate of draw()?
+   - How to fix the quivering circle that follows my cursor...? (question by vesper and here is the [p5js link]( https://editor.p5js.org/vesperguo/sketches/qNLT7Khl2))
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
