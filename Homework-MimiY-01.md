@@ -31,6 +31,7 @@
    - How to use conditionals to see if my mouse is off canvas?
    - How to change the refresh rate of draw()?
    - How to fix the quivering circle that follows my cursor...? (question by vesper and here is the [p5js link]( https://editor.p5js.org/vesperguo/sketches/qNLT7Khl2))
+   - Do lines such as noStroke() apply to only the first shape underneath it or all shapes written underneath it?
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
