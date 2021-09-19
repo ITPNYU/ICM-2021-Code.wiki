@@ -36,7 +36,7 @@
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
    * Josephine Wang -- [Morning Meeting, a self portrait_v2.0](https://editor.p5js.org/josephinewang/sketches/MipFu1WVR)
    * Vesper Guo -- [blog](http://vesper-guo.com/2021/09/18/icm-week2/),[selfportrait](https://editor.p5js.org/vesperguo/sketches/LiDiQLQ7x)
-   * Cat Dinh -- [https://editor.p5js.org/cdd8545/sketches/vdSHl6tw7] 
+   * Cat Dinh -- [[new art piece](https://editor.p5js.org/cdd8545/sketches/vdSHl6tw7)] 
 
 
 ***
