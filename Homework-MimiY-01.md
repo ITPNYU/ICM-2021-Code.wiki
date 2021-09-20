@@ -45,6 +45,7 @@
    * Shanshan Bai--[animated self-portrait](https://editor.p5js.org/baiss33/sketches/HtkudA2z5)
    * Angel Mai -- [ICM - Week 2](https://angel-mai.com/2021/09/20/icm-week-2/), [tyra](https://editor.p5js.org/angelmai301/sketches/qXZEdteo3)
    * Oscar Durand -- [[new sketch]](https://editor.p5js.org/odurand13/sketches/rhpAZCS_O) 
+   * Coco Ma --- [ICM - Week 2](https://editor.p5js.org/MidnightCo1/sketches/Xld6Pa9Ea)
 
 ***
 # Week 1
@@ -86,4 +87,4 @@
    - Chensu(Nana) Liao - [blog](https://wp.nyu.edu/tischschoolofthearts-itp_nanaliao/2021/09/13/icm_hw_1/), [portrait](https://editor.p5js.org/cl4304/sketches/kmugDCG_b)
    - Shanshan Bai ---[[self-portrait]](https://editor.p5js.org/baiss33/sketches/X9bXbKchN)，[Blog](https://baishanshan.blogspot.com)
    - Tony Li ---[Self-Portrait](https://editor.p5js.org/tonyli/sketches/px3fmYict), [Blog](https://www.notion.so/WK1-Self-Portrait-585b1afb0bf84b06b5ff7598900b2ca6)
-   - Coco Ma --- [Self-Portrait](https://editor.p5js.org/MidnightCo1/sketches/Xld6Pa9Ea)
+  
