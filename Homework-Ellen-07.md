@@ -122,13 +122,22 @@ A big part of learning at ITP is learning from each other. Share your work and i
 
 **Examples:**
 - [Week 2 syllabus resources](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/02_animation.md)
-- TBA
+- Interactive Bézier curve demos (scroll down in these resources):
+  - [Allison Parrish's tutorial on fonts](http://comptypo.decontextualize.com/fonts-as-data/)
+  - [Rune Madsen's Programming Design System](https://programmingdesignsystems.com/shape/custom-shapes/index.html#custom-shapes-pANLh0l)
+- [Scope: global and local variables](https://editor.p5js.org/enickles/sketches/5fwm7sgvZ)
+- [Moving circles with direction and speed variables](https://editor.p5js.org/enickles/sketches/NiAzpLz74)
+- [Object literal](https://editor.p5js.org/enickles/sketches/qUiXDvXvj)
+- [Responsive rect (size and position)](https://editor.p5js.org/enickles/sketches/IWzBYYtzC)
+- [Responsive position (bird nest and tree)](https://editor.p5js.org/enickles/sketches/AEAH5gEWX)
+- [Ellen's portrait animated with `random()` and `map()`](https://editor.p5js.org/enickles/sketches/WTKwDOuox)
 
 **Homework assignment due Sunday, Sept 26, at 11:59pm:**
 - TEST YOURSELF • Complete the practice questions in [Week 2 Exercises](https://drive.google.com/drive/u/1/folders/1A9KlQlTVqH39NA6-7CAQOZaS0xMKnuAF)
 - WATCH (OPTIONAL)
     - [Coding Train Videos 16.1-16.2](https://thecodingtrain.com/Tutorials/) about keywords `let`, `var`, and `const` ~20 min
     - [Coding Train Videos 9.1-9.3](https://thecodingtrain.com/Tutorials/) about more p5 drawing functions, including rotation ~1hr 
+    - [Coding Train Coding Challenge #163](https://thecodingtrain.com/CodingChallenges/163-bezier.html) on Bézier curves ~23 min
 - CREATE • How can we start to make our sketches more expressive? Experiment with a sketch that includes all of these: 
     1. One element controlled by the mouse.
     2. One element that changes over time, independently of the mouse.
