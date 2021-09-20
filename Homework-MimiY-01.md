@@ -43,6 +43,7 @@
    * Ruoxiao Sun -- [Process of Improving Self Portrait](https://mangrove-ptarmigan-adb.notion.site/Week-2-Progress-of-Improving-Self-Portrait-0ec14d547b5543d38f5f72f723875553), [Improving Self Portrait](https://editor.p5js.org/Mollysun99/sketches/tzjB5tRBND)
    * Rongyu Li(Tony) --[improved self-portrait](https://editor.p5js.org/tonyli/sketches/px3fmYict)
    * Shanshan Bai--[animated self-portrait](https://editor.p5js.org/baiss33/sketches/HtkudA2z5)
+   * Angel Mai -- [ICM - Week 2](https://angel-mai.com/2021/09/20/icm-week-2/), [tyra](https://editor.p5js.org/angelmai301/sketches/qXZEdteo3)
 
 
 ***
