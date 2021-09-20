@@ -3,7 +3,7 @@ ICM Section 07 • Meeting Mondays 12:20PM - 2:50PM ET in Room 410
 - [Contact Ellen]()
 - [About Our Course]()
 - [Week 1 • Sept 13 • Introduction and Drawing in p5.js (p5)](https://github.com/ITPNYU/ICM-2021-Code/wiki/Homework-Ellen-07#week-1--sept-13--introduction-and-drawing-in-p5js-p5)
-- Week 2 • Sept 20 • Animation with Variables and Objects
+- [Week 2 • Sept 20 • Animation with Variables and Objects]()
 - Week 3 • Sept 27 • Interaction with Conditionals
 - Week 4 • Oct 4 • Arrays / Repetition with Loops and Over Time
 - Week 5 • Oct 12 (Tues) • Arrays / Organization with Functions
@@ -110,3 +110,30 @@ A big part of learning at ITP is learning from each other. Share your work and i
     - In the same post, describe how computation applies to your interests. This could be a subject you've studied, a job you've worked, a personal hobby, or a cause you care about. What projects do you imagine making this term? Are there projects that you love? Here are some [examples](https://github.com/ITPNYU/ICM-2021-Code/wiki/Inspiration) to explore for inspiration if you need them.
     - Submit your post in [Week 1 Exercises](https://drive.google.com/drive/u/1/folders/1A9KlQlTVqH39NA6-7CAQOZaS0xMKnuAF).
 - WATCH (AFTER EXERCISES) • [Coding Train Videos 2.1-2.5](https://thecodingtrain.com/beginners/p5js/) about variables, `random()`, and `map()` ~1hr
+
+## Week 2 • Sept 20 • Animation with Variables and Objects
+**In class:**
+- Share our homework assignments
+- p5 functions `setup()` and `draw()`
+- Introduction to variables
+- Create our own variables
+- Introduction to object literals
+- p5 system variables
+
+**Examples:**
+- [Week 2 syllabus resources](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/02_animation.md)
+- TBA
+
+**Homework assignment due Sunday, Sept 26, at 11:59pm:**
+- TEST YOURSELF • Complete the practice questions in [Week 2 Exercises](https://drive.google.com/drive/u/1/folders/1A9KlQlTVqH39NA6-7CAQOZaS0xMKnuAF)
+- WATCH (OPTIONAL)
+    - [Coding Train Videos 16.1-16.2](https://thecodingtrain.com/Tutorials/) about keywords let, var, and const ~20 min
+    - [Coding Train Videos 9.1-9.3](https://thecodingtrain.com/Tutorials/) about more p5 drawing functions, including rotation ~1hr 
+- CREATE • How can we start to make our sketches more expressive? Experiment with a sketch that includes all of these: 
+    1. One element controlled by the mouse.
+    2. One element that changes over time, independently of the mouse.
+    3. One element that is different every time you run the sketch.
+    - For example, you could try refactoring your Week 1 sketch by removing all the hard-coded numbers except for `createCanvas()`. Have some of the elements follow the mouse. Move some independently. Move some at random. Or you could do the above but change color, alpha, and/or strokeWeight instead of position. Or do something completely different!
+    - Write a blog post that includes a link to your sketch.
+    - Submit your post in [Week 2 Exercises](https://drive.google.com/drive/u/1/folders/1A9KlQlTVqH39NA6-7CAQOZaS0xMKnuAF).
+- WATCH • [Coding Train Videos 3.1-3.4](https://thecodingtrain.com/beginners/p5js/) about conditional statements ~1hr
