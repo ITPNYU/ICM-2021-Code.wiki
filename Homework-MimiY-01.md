@@ -40,6 +40,7 @@
    * Cat Dinh -- [[new art piece](https://editor.p5js.org/cdd8545/sketches/vdSHl6tw7)] 
    * Honglin Cai -- [blog](https://honglincaiicm.blogspot.com/2021/09/icm-week-2.html), [self portrait](https://editor.p5js.org/HonglinCai/sketches/UW_x3JxlU)
    * Yang Xu (Nunu) --[self portrait02](https://editor.p5js.org/nunuyangxu/sketches/L2M7l6_fd)
+   * Ruoxiao Sun -- [Process of Improving Self Portrait](), [Improving Self Portrait]() 
 
 
 ***
