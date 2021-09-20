@@ -3,6 +3,8 @@
 - [Getting Support](#support)
 - Class Outlines and Assignments
   - [Week 1. Introduction and Drawing](#Week-1-Introduction-and-Drawing)
+  - [Week 2. Animation: Variables](#Week-2-Animation-Variables)
+
 
 ## Homework Guidelines
 
@@ -61,3 +63,28 @@ If you find yourself struggling, there are many forms of support at ITP:
   - *Watch before homework:* [Videos 1.1 - 1.6](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) (~1h 15m) | *Watch after homework:* [Videos 2.1 - 2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) (~30m) 
     - If YouTube bothers you, ask Daniel Shiffman for a link to videos on Google Drive.
   - If you prefer books, Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728).
+
+# Week 2. Animation: Variables
+
+* RESOURCES FROM CLASS:
+   * [Variables](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/02_animation.md)
+
+
+* TEST YOURSELF: 
+[Worksheet](https://docs.google.com/document/d/1BzD5acETQEVolLLyfKSJq5oaP6Vo2lrO_q6jWX5CyFQ/edit) Post a url to your answers on the Google Doc.
+
+* DO: 
+   * Create a sketch that includes (all of these):
+      * 1 element controlled by the mouse.
+      * 1 element that changes over time, independent of the mouse.
+      * 1 element that is different every time you run the sketch.
+   * e.g. Try refactoring your Week 1 HW by removing all the hard-coded numbers except for createCanvas(). Have some of the elements follow the mouse. Have some move independently. Have some move at random. 
+   * e.g. Do the above but change color, alpha, and/or strokeWeight instead of position. 
+   * Or make something new!
+
+* WATCH, READ, RUN CODE:
+   * Watch Conditionals [3.1 - 3.4](https://thecodingtrain.com/beginners/p5js/index.html) ~1hr | [Get Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+   * Getting Started with p5: Chapter 5 (Response). | [Get Code](https://github.com/lmccart/gswp5.js-code)
+   * Go further with Transformations (Optional)
+      * [Video Tutorials 9.1-9.3](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/02_animation.md#tutorials-transformations)
+      * Getting Started with p5: Chapters 6 (Transformations) and 8.10-8.15 (More complex motion)
