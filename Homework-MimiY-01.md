@@ -40,7 +40,7 @@
    * Cat Dinh -- [[new art piece](https://editor.p5js.org/cdd8545/sketches/vdSHl6tw7)] 
    * Honglin Cai -- [blog](https://honglincaiicm.blogspot.com/2021/09/icm-week-2.html), [self portrait](https://editor.p5js.org/HonglinCai/sketches/UW_x3JxlU)
    * Yang Xu (Nunu) --[self portrait02](https://editor.p5js.org/nunuyangxu/sketches/L2M7l6_fd)
-   * Ruoxiao Sun -- [Process of Improving Self Portrait](), [Improving Self Portrait]()
+   * Ruoxiao Sun -- [Process of Improving Self Portrait](https://mangrove-ptarmigan-adb.notion.site/Week-2-Progress-of-Improving-Self-Portrait-0ec14d547b5543d38f5f72f723875553), [Improving Self Portrait](https://editor.p5js.org/Mollysun99/sketches/tzjB5tRBND)
    * Rongyu Li(Tony) --[improved self-portrait](https://editor.p5js.org/tonyli/sketches/px3fmYict)
 
 
