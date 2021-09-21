@@ -1,3 +1,5 @@
+# Week 3
+
 * RESOURCES FROM CLASS:
    * [Conditionals](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/03_interaction.md)
    * [Miro](https://miro.com/app/board/o9J_lv7vsvw=/)
