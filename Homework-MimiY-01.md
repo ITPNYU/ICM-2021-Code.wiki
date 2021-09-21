@@ -32,6 +32,8 @@
    - How to change the refresh rate of draw()?
    - How to fix the quivering circle that follows my cursor...? (question by vesper and here is the [p5js link]( https://editor.p5js.org/vesperguo/sketches/qNLT7Khl2))
    - Do lines such as noStroke() apply to only the first shape underneath it or all shapes written underneath it?
+   - Is it possible to slow down the circles (using random();)?
+
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
@@ -46,7 +48,7 @@
    * Angel Mai -- [ICM - Week 2](https://angel-mai.com/2021/09/20/icm-week-2/), [tyra](https://editor.p5js.org/angelmai301/sketches/qXZEdteo3)
    * Oscar Durand -- [[new sketch]](https://editor.p5js.org/odurand13/sketches/rhpAZCS_O) 
    * Coco Ma --- [ICM - Week 2](https://editor.p5js.org/MidnightCo1/sketches/Xld6Pa9Ea)
-   * Shuchen Xu --- [Wk2_Blog](https://confused-bronze-9f9.notion.site/Week2_Animate_Self-portrait-bfd3be5643274569ab48fe4aa6f04d57)[New_Self_Portrait](https://editor.p5js.org/sh00chen/sketches/2JENxWblH)
+   * Shuchen Xu --- [Wk2_Blog](https://confused-bronze-9f9.notion.site/Week2_Animate_Self-portrait-bfd3be5643274569ab48fe4aa6f04d57), [New_Self_Portrait](https://editor.p5js.org/sh00chen/sketches/2JENxWblH)
 
 ***
 # Week 1
