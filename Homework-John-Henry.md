@@ -202,6 +202,7 @@ Meeting Wednesday, September 8
 
 **Resources:**
 - [Week 3 syllabus resources](https://github.com/jht1493/ICM-2021-Code-Remix/blob/master/weeks/03_interaction.md)
+- [re-mix exercises: conditionals](https://github.com/jht1493/ICM-2021-Code-Remix/blob/master/weeks/03_interaction.md#3-recap-explore-and-experiment---interaction-conditionals)
 - [Sketches from class](https://editor.p5js.org/jht1493/sketches)
 
 ### [Week 3 Slides](https://docs.google.com/presentation/d/17xXtF7qPQzH-qCIJ4_P-tuqLWl9riPMbisbVNa9eDHM/edit#slide=id.p/)
