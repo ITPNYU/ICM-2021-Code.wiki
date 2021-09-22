@@ -223,3 +223,6 @@ Meeting Wednesday, September 8
 
 ### Optional re-mix exercises
   * [Optional re-mix exercises: loops](https://github.com/jht1493/ICM-2021-Code-Remix/blob/master/weeks/04_loops.md#4-recap-explore-and-experiment---repetition-loops)
+
+---
+---
