@@ -180,6 +180,7 @@ functions, including rotation ~1hr
 - Introduction to loops
 - Timing events
 - Creative coding examples
+- Anonymous check-in survey
 
 **Examples:**
 - [Week 4 syllabus resources](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/04_loops.md)
