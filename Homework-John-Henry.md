@@ -6,7 +6,7 @@ ICM Section 02 • Meeting Wednesday 6:40pm - 9:10pm ET in Room 410
 - [About Our Course](#-about-our-course)
 - [Week 1 Introduction and Drawing](#-week-1-introduction--drawing)
 - [Week 2 Animation: Variables](#-week-2-animation-variables)
-<!-- - [Week 3 Interaction: Conditionals](#-week-3-interaction-conditionals) -->
+- [Week 3 Interaction: Conditionals](#-week-3-interaction-conditionals)
 <!-- - [Week 4 Repetition: Loops](#-week-4-repetition-loops) -->
 <!-- - [Week 5 Functions Objects Arrays](#-week-5-functions-objects-arrays) -->
 <!-- - [Week 6 More Functions Objects and Arrays](#-week-6-more-functions-objects-and-arrays) -->
@@ -127,6 +127,8 @@ Meeting Wednesday, September 8
   * [video 2.4: random()](https://thecodingtrain.com/beginners/p5js/2.4-random.html) (~11 min)
   * [video 2.5: map()](https://thecodingtrain.com/beginners/p5js/2.5-map.html) (~11 min)
 
+---
+
 ## ☆ Week 2 Animation Variables
 
 **In class:**
@@ -171,6 +173,10 @@ Meeting Wednesday, September 8
 
   - [video 3.1: Introduction to Conditional Statements ](https://thecodingtrain.com/beginners/p5js/3.1-conditional-statements.html) (~12 min)
 
+  - [video 3.2: Bouncing Ball](https://thecodingtrain.com/beginners/p5js/3.2-bouncing-ball.html) (~8 min)
+    - [sketch - bouncing ball x](https://editor.p5js.org/codingtrain/sketches/Xm4cmQvU) <!-- >> does not bounce!! -->
+    - [sketch - bouncing ball xy](https://editor.p5js.org/icm/sketches/BJKWv5Tn)
+
   - [video 3.3: else, else if, and, or](https://thecodingtrain.com/beginners/p5js/3.3-else-elseif-and-or.html) (~17 min)
 
   - [video 3.4: Boolean variables](https://thecodingtrain.com/beginners/p5js/3.4-boolean-variables.html) (~20 min)
@@ -188,3 +194,31 @@ Meeting Wednesday, September 8
   - [video 9.3: More on transformations](https://thecodingtrain.com/Tutorials/9-additional-topics/9.3-transformations-art-3.html) (~ 9 min)
 
   - [Coding Train Coding Challenge #163](https://thecodingtrain.com/CodingChallenges/163-bezier.html) on Bézier curves ~23 min
+
+---
+---
+
+## ☆ Week 3 Interaction: Conditionals
+
+**Resources:**
+- [Week 3 syllabus resources](https://github.com/jht1493/ICM-2021-Code-Remix/blob/master/weeks/03_interaction.md)
+- [Sketches from class](https://editor.p5js.org/jht1493/sketches)
+
+### [Week 3 Slides](https://docs.google.com/presentation/d/17xXtF7qPQzH-qCIJ4_P-tuqLWl9riPMbisbVNa9eDHM/edit#slide=id.p/)
+
+**Homework assignment due Tuesday, Sept 28, at 11:59pm:**
+
+### Exercises
+
+- Complete the Practice questions and Creative exercise [in this Week 3 Exercises document](https://docs.google.com/document/d/1OiBHRbabmL_fqCv7zFmOClO4VEZGrbciHT2QlLLAX3o/edit).
+
+- Submit links to post and sketches [in this form](https://forms.gle/rWdzzzH67NoGWAmm8).
+
+### (after exercises) Watch video tutorials ( ~25 min )
+
+* [video 4.1: `while` and `for`](https://thecodingtrain.com/beginners/p5js/4.1-while-for.html
+) (~14 min)
+* [video 4.2: nested loops](https://thecodingtrain.com/beginners/p5js/4.2-nested-loops.html) (~10 min)
+
+### Optional re-mix exercises
+  * [Optional re-mix exercises: loops](https://github.com/jht1493/ICM-2021-Code-Remix/blob/master/weeks/04_loops.md#4-recap-explore-and-experiment---repetition-loops)
