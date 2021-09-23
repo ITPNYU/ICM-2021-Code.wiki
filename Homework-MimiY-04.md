@@ -25,7 +25,7 @@
    * Persia -- [09-22-2021-ICM](https://peixian-wu.com/09-22-2021-ICM),[Digital Pet](https://editor.p5js.org/1375625397/sketches/HidC5XKbn)
    * Sarah - [blog post](https://wp.nyu.edu/tischschoolofthearts-sarahelix/week-3-icm-rule-based-animation-motion-and-interaction/) - [Erin's portrait 3.0](https://editor.p5js.org/Erintao/sketches/8T5HCXsE_)
    * Chengbo -- [Digital Pet](https://editor.p5js.org/chengboxing/sketches/wX0JwxCVm)
-
+   * Yiting -- [Crab Game](https://yz7720.wixsite.com/website/post/let-s-play-crab-game), [crab game](https://editor.p5js.org/tuantinghuang/sketches/OsbVc8vrW) 
 ***
 
 # Week 2
