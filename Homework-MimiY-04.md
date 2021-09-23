@@ -38,6 +38,7 @@
    * Erin -- [Week 3 Blog](https://erintao.com/Week3)- [catch the ball](https://editor.p5js.org/Erintao/sketches/6tanTqifr),[Erin's portrait 3.0](https://editor.p5js.org/Erintao/sketches/8T5HCXsE_)
    * Sammy -- [Bloggidy](https://sammy-ray-blog1.tumblr.com/post/663124861354393600/icm-week-3-collab-project-ft-gabe) - [And The Crowd Goes Wild w/ Gabe](https://editor.p5js.org/swankynels/sketches/j-wGjx9bK)
  * Addison -- [Week 3 Blog](https://itpandmeaddisonworthington.wordpress.com/2021/09/23/week-3-icm-no-ifs-nands-or-bools/), - No project to show this week.
+ * Siyang -- [blog haven't finished yet][The Opposite action](https://editor.p5js.org/siyangBai/sketches/11b9T0C7B)
 # Week 2
 
 * RESOURCES FROM CLASS:
