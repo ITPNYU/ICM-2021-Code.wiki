@@ -18,6 +18,7 @@
 
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+   - Sammy: Is there a way to print something to the viewer window rather than the console? Say a varying number value next to a slider.
  
 #### Homework Links: 1 Sketch Per Pair
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
@@ -31,6 +32,7 @@
    * Doris -- [Blog week 3](https://yunqidong819.cargo.site/09-16-ICM), [catch the ball](https://editor.p5js.org/Erintao/sketches/6tanTqifr), 
  [Erin's portrait 3.0](https://editor.p5js.org/Erintao/sketches/8T5HCXsE_)
    * Erin -- [Week 3 Blog](https://erintao.com/Week3)- [catch the ball](https://editor.p5js.org/Erintao/sketches/6tanTqifr),[Erin's portrait 3.0](https://editor.p5js.org/Erintao/sketches/8T5HCXsE_)
+   * Sammy -- [Bloggidy]() - [And The Crowd Goes Wild w/ Gabe](https://editor.p5js.org/swankynels/sketches/j-wGjx9bK)
 ***
 
 # Week 2
