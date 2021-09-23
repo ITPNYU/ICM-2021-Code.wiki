@@ -23,6 +23,7 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
    * Tuan -- [icm - week 3](https://wp.nyu.edu/tuan/icm-w3/), [crab game](https://editor.p5js.org/tuantinghuang/sketches/OsbVc8vrW) 
    * Persia -- [09-22-2021-ICM](https://peixian-wu.com/09-22-2021-ICM),[Digital Pet](https://editor.p5js.org/1375625397/sketches/HidC5XKbn)
+   * Sarah, Doris, Erin - https://editor.p5js.org/Erintao/sketches/8T5HCXsE_
 
 ***
 
