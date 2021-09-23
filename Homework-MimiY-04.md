@@ -26,6 +26,7 @@
    * Sarah - [blog post](https://wp.nyu.edu/tischschoolofthearts-sarahelix/week-3-icm-rule-based-animation-motion-and-interaction/) - [Erin's portrait 3.0](https://editor.p5js.org/Erintao/sketches/8T5HCXsE_)
    * Chengbo -- [Digital Pet](https://editor.p5js.org/chengboxing/sketches/wX0JwxCVm)
    * Yiting -- [Crab Game](https://yz7720.wixsite.com/website/post/let-s-play-crab-game), [crab game](https://editor.p5js.org/tuantinghuang/sketches/OsbVc8vrW) 
+   * Jiaxuan -- [week 3 blog](https://jh7679.wixsite.com/my-site/week-3-blog), [opposite action](https://editor.p5js.org/jh7679/sketches/0CKFswFvg)
 ***
 
 # Week 2
