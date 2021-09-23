@@ -23,11 +23,13 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
    * Tuan -- [icm - week 3](https://wp.nyu.edu/tuan/icm-w3/), [crab game](https://editor.p5js.org/tuantinghuang/sketches/OsbVc8vrW) 
    * Persia -- [09-22-2021-ICM](https://peixian-wu.com/09-22-2021-ICM),[Digital Pet](https://editor.p5js.org/1375625397/sketches/HidC5XKbn)
-   * Sarah - [blog post](https://wp.nyu.edu/tischschoolofthearts-sarahelix/week-3-icm-rule-based-animation-motion-and-interaction/) - [Erin's portrait 3.0](https://editor.p5js.org/Erintao/sketches/8T5HCXsE_)
+   * Sarah - [blog post](https://wp.nyu.edu/tischschoolofthearts-sarahelix/week-3-icm-rule-based-animation-motion-and-interaction/) - [Erin's portrait 3.0](https://editor.p5js.org/Erintao/sketches/8T5HCXsE_),[Catch the ball](https://editor.p5js.org/Erintao/sketches/6tanTqifr)
    * Chengbo -- [Digital Pet](https://editor.p5js.org/chengboxing/sketches/wX0JwxCVm)
    * Yiting -- [Crab Game](https://yz7720.wixsite.com/website/post/let-s-play-crab-game), [crab game](https://editor.p5js.org/tuantinghuang/sketches/OsbVc8vrW) 
    * Jiaxuan -- [week 3 blog](https://jh7679.wixsite.com/my-site/week-3-blog), [opposite action](https://editor.p5js.org/jh7679/sketches/0CKFswFvg)
    * Lifei -- [blog post](https://lifeiwang.com/introduction-to-computational-media/blog-post-title-two-4l6df-akea8), [Turn the light on](https://editor.p5js.org/lifeiwww/sketches/ydbMtDfuO) 
+   * Doris -- [Blog week 3](https://yunqidong819.cargo.site/09-16-ICM),[catch the ball](https://editor.p5js.org/Erintao/sketches/6tanTqifr),[Erin's portrait 3.0](https://editor.p5js.org/Erintao/sketches/8T5HCXsE_)
+   * Erin --  [catch the ball](https://editor.p5js.org/Erintao/sketches/6tanTqifr),[Erin's portrait 3.0](https://editor.p5js.org/Erintao/sketches/8T5HCXsE_)
 ***
 
 # Week 2
