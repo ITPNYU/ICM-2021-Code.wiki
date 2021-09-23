@@ -20,6 +20,8 @@
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
    - Sammy: Is there a way to print something to the viewer window rather than the console? Say a varying number value next to a slider.
    - Sarah: Can we see some more examples of push() and pop() functions? Why doesn't a for loop work in the draw function (or why didn't mine?)? 
+   - Addison: Is there a way to work simultaneously when working with partners on P5, or will we have to depend on simply copy pasting work? 
+
  
 #### Homework Links: 1 Sketch Per Pair
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
@@ -34,8 +36,7 @@
  [Erin's portrait 3.0](https://editor.p5js.org/Erintao/sketches/8T5HCXsE_)
    * Erin -- [Week 3 Blog](https://erintao.com/Week3)- [catch the ball](https://editor.p5js.org/Erintao/sketches/6tanTqifr),[Erin's portrait 3.0](https://editor.p5js.org/Erintao/sketches/8T5HCXsE_)
    * Sammy -- [Bloggidy](https://sammy-ray-blog1.tumblr.com/post/663124861354393600/icm-week-3-collab-project-ft-gabe) - [And The Crowd Goes Wild w/ Gabe](https://editor.p5js.org/swankynels/sketches/j-wGjx9bK)
-***
-
+ * Addison -- [Week 3 Blog](https://itpandmeaddisonworthington.wordpress.com/2021/09/23/week-3-icm-no-ifs-nands-or-bools/), - No project to show this week.
 # Week 2
 
 * RESOURCES FROM CLASS:
