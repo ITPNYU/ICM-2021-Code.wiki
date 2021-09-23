@@ -21,7 +21,7 @@
    - Sammy: Is there a way to print something to the viewer window rather than the console? Say a varying number value next to a slider.
    - Sarah: Can we see some more examples of push() and pop() functions? Why doesn't a for loop work in the draw function (or why didn't mine?)? 
    - Addison: Is there a way to work simultaneously when working with partners on P5, or will we have to depend on simply copy pasting work?
-   - Tuan - I feel like what while() can do are all included in the for() function. Is there an example when it would be more appropriate to use while() than for()? (or why do we need while()?)
+   - Tuan - I feel like what while() can do are all included in the for()/if() function. Is there an example when it would be more appropriate to use while() than for()/if()? (or why do we need while()?)
 
  
 #### Homework Links: 1 Sketch Per Pair
