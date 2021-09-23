@@ -32,7 +32,7 @@
    * Doris -- [Blog week 3](https://yunqidong819.cargo.site/09-16-ICM), [catch the ball](https://editor.p5js.org/Erintao/sketches/6tanTqifr), 
  [Erin's portrait 3.0](https://editor.p5js.org/Erintao/sketches/8T5HCXsE_)
    * Erin -- [Week 3 Blog](https://erintao.com/Week3)- [catch the ball](https://editor.p5js.org/Erintao/sketches/6tanTqifr),[Erin's portrait 3.0](https://editor.p5js.org/Erintao/sketches/8T5HCXsE_)
-   * Sammy -- [Bloggidy]() - [And The Crowd Goes Wild w/ Gabe](https://editor.p5js.org/swankynels/sketches/j-wGjx9bK)
+   * Sammy -- [Bloggidy](https://sammy-ray-blog1.tumblr.com/post/663124861354393600/icm-week-3-collab-project-ft-gabe) - [And The Crowd Goes Wild w/ Gabe](https://editor.p5js.org/swankynels/sketches/j-wGjx9bK)
 ***
 
 # Week 2
