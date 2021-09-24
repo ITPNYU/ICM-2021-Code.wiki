@@ -1,6 +1,9 @@
 ## Week 4
 * RESOURCES FROM CLASS:
    * [Loops](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/04_loops.md)
+   * [Light Switch](https://editor.p5js.org/icm4.0/sketches/WyD-qPN7S)
+   * [Bouncing Ball](https://editor.p5js.org/icm4.0/sketches/UHM6hESnV)
+   * [10 columns](https://editor.p5js.org/icm4.0/sketches/x77gs0Mvq)
      
 * TEST YOURSELF: Complete [Worksheet 4](https://docs.google.com/document/d/1dRY3xa6PH6dAcuzMqGCohKeCwzrGNoPBJ8KjcTdFJoM/edit?usp=sharing)
 
