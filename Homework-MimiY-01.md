@@ -25,7 +25,7 @@
  
 #### Homework Links: 1 Sketch Per Pair
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
-   * Vesper & Angel -- [Week 3 - ICM](https://angel-mai.com/2021/09/24/week-3-icm/), [Group Project 1](https://editor.p5js.org/angelmai301/sketches/oS49ygfJ3)
+   * Vesper & Angel -- [Week 3 - ICM](https://angel-mai.com/2021/09/24/week-3-icm/), [blog](http://vesper-guo.com/2021/09/24/icm-week3/(opens in a new tab)), [Group Project 1](https://editor.p5js.org/angelmai301/sketches/oS49ygfJ3)
    * Ruoxiao Sun & Yang Xu -- [Week 3 Blog](), [Group Project 1]()
 
 ***
