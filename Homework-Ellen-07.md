@@ -4,7 +4,7 @@ ICM Section 07 • Meeting Mondays 12:20PM - 2:50PM ET in Room 410
 - [About Our Course]()
 - [Week 1 • Sept 13 • Introduction and Drawing in p5.js (p5)](https://github.com/ITPNYU/ICM-2021-Code/wiki/Homework-Ellen-07#week-1--sept-13--introduction-and-drawing-in-p5js-p5)
 - [Week 2 • Sept 20 • Animation with Variables and Objects](https://github.com/ITPNYU/ICM-2021-Code/wiki/Homework-Ellen-07#week-2--sept-20--animation-with-variables-and-objects)
-- Week 3 • Sept 27 • Interaction with Conditionals
+- [Week 3 • Sept 27 • Interaction with Conditionals]()
 - Week 4 • Oct 4 • Arrays / Repetition with Loops and Over Time
 - Week 5 • Oct 12 (Tues) • Arrays / Organization with Functions
 - Week 6 • Oct 18 • More Repetition with Classes
@@ -146,3 +146,27 @@ A big part of learning at ITP is learning from each other. Share your work and i
     - Write a blog post that includes a link to your sketch.
     - Submit your post in [Week 2 Exercises](https://drive.google.com/drive/u/1/folders/1A9KlQlTVqH39NA6-7CAQOZaS0xMKnuAF).
 - WATCH • [Coding Train Videos 3.1-3.4](https://thecodingtrain.com/beginners/p5js/) about conditional statements ~1hr
+
+## Week 3 • Sept 27 • Interaction with Conditionals
+**In class:**
+- Share our homework
+- Introduction to conditional statements
+    - With relational expressions
+    - With Boolean variables
+- Combining expressions
+
+**Examples:**
+- [Week 3 syllabus resources](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/03_interaction.md)
+- TBA
+
+**Homework assignment due Sunday, Oct 3, at 11:59pm:**
+- TEST YOURSELF • Complete the practice questions in [Week 3 Exercises](https://drive.google.com/drive/u/1/folders/1A9KlQlTVqH39NA6-7CAQOZaS0xMKnuAF)
+- CREATE • START IN PAIRS: In general this week, you should work with rule-based animation, motion, and interaction. You can use the ideas below or invent your own! 
+    - Try making a rollover, button, or slider **from scratch** that controls the visual design or behavior of other elements in the sketch.
+    - And / or try working with [keyboard events](https://p5js.org/reference/#/p5/keyTyped): `keyIsPressed`, `key`, `keyCode`, `keyPressed()`, `keyReleased()`, `keyTyped()`, and `keyIsDown()`.
+    - Can you divide an idea into two parts and combine those parts? For example, one of you codes the input behaviors and the other one codes the output behaviors.
+    - You can swap sketches and riff off of your partner's work. 
+    - Or you can start and complete the assignment together or break off and finish individually. 
+    - Everyone should write their own blog post describing their work and code contribution with link to a sketch.
+    - Submit your post in [Week 3 Exercises](https://drive.google.com/drive/u/1/folders/1A9KlQlTVqH39NA6-7CAQOZaS0xMKnuAF).
+- WATCH • [Coding Train Videos 4.1-4.2](https://thecodingtrain.com/beginners/p5js/) about loops and [The Modulo Operator with Golan Levin](https://thecodingtrain.com/GuestTutorials/006-golan-levin-modulo-operator.html) ~45min 
