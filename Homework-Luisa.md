@@ -4,6 +4,7 @@
 - Class Outlines and Assignments
   - [Week 1. Introduction and Drawing](#Week-1-Introduction-and-Drawing)
   - [Week 2. Animation: Variables](#Week-2-Animation-Variables)
+  - [Week 3. Interaction: Conditionals](#Week-3-Interaction-Conditionals)
 
 
 ## Homework Guidelines
@@ -69,7 +70,6 @@ If you find yourself struggling, there are many forms of support at ITP:
 * RESOURCES FROM CLASS:
    * [Variables](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/02_animation.md)
 
-
 * TEST YOURSELF: 
 [Worksheet](https://docs.google.com/document/d/1BzD5acETQEVolLLyfKSJq5oaP6Vo2lrO_q6jWX5CyFQ/edit) Post a url to your answers on the Google Doc.
 
@@ -88,3 +88,18 @@ If you find yourself struggling, there are many forms of support at ITP:
    * Go further with Transformations (Optional)
       * [Video Tutorials 9.1-9.3](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/02_animation.md#tutorials-transformations)
       * Getting Started with p5: Chapters 6 (Transformations) and 8.10-8.15 (More complex motion)
+
+# Week 3. Interaction: Conditionals
+* RESOURCES FROM CLASS:
+   * [Conditionals](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/03_interaction.md)
+
+* TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1e0gpkt3STxKSRVVYhUPt9_k7M6NuHoHF5VAHNFdTXck/edit?usp=sharing)
+
+* DO: In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  (e.g. One of you codes the input behaviors and the other one codes the output behaviors.) Can you swap sketches and riff off of your partner's work? You can post together or break off and complete the assignment individually. 
+   * Can you tie your two ideas together with an interface control element? 
+   * Try making a rollover, button, or slider from scratch.  Compare your code to the [examples on github](https://github.com/ITPNYU/ICM-2015/tree/master/03_interaction/GUI).  Later we'll look at how this compares to interface elements we'll get for free from the browser.
+   
+
+* READ / WATCH
+   * [Videos 4.1-4.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)(~25min) in the learning p5.js series. | [Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+   * Chapter 4.5-4.13 of [Getting Started with p5.js book](http://amzn.to/2ckixCW) | [Ebook (free with NYU Library login)](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code)
