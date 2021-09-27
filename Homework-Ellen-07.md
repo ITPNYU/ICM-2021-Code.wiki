@@ -158,7 +158,7 @@ A big part of learning at ITP is learning from each other. Share your work and i
 **Examples:**
 - [Week 3 syllabus resources](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/03_interaction.md)
 - [`translate()` and `rotate()`](https://editor.p5js.org/enickles/sketches/AG1qUgCeq)
-- [`translate()` and `rotate()` with `push` and 'pop`](https://editor.p5js.org/enickles/sketches/BXOH0Rr2F)
+- [`translate()` and `rotate()` with `push` and `pop`](https://editor.p5js.org/enickles/sketches/BXOH0Rr2F)
 - [Introduction to conditionals](https://editor.p5js.org/enickles/sketches/7DEVlmvh2)
 - [Hover over 3 columns](https://editor.p5js.org/enickles/sketches/S9k1DKFS-)
 - [Boolean variables with if statements](https://editor.p5js.org/enickles/sketches/_ouOrnEhg)
