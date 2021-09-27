@@ -157,7 +157,13 @@ A big part of learning at ITP is learning from each other. Share your work and i
 
 **Examples:**
 - [Week 3 syllabus resources](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/03_interaction.md)
-- TBA
+- [`translate()` and `rotate()`](https://editor.p5js.org/enickles/sketches/AG1qUgCeq)
+- [`translate()` and `rotate()` with `push` and 'pop`](https://editor.p5js.org/enickles/sketches/BXOH0Rr2F)
+- [Introduction to conditionals](https://editor.p5js.org/enickles/sketches/7DEVlmvh2)
+- [Hover over 3 columns](https://editor.p5js.org/enickles/sketches/S9k1DKFS-)
+- [Boolean variables with if statements](https://editor.p5js.org/enickles/sketches/_ouOrnEhg)
+- [Toggle the switch](https://editor.p5js.org/enickles/sketches/oU_mzuFeF)
+- [Bouncing ball](https://editor.p5js.org/enickles/sketches/1H-0Sdsua)
 
 **Homework assignment due Sunday, Oct 3, at 11:59pm:**
 - TEST YOURSELF • Complete the practice questions in [Week 3 Exercises](https://drive.google.com/drive/u/1/folders/1A9KlQlTVqH39NA6-7CAQOZaS0xMKnuAF)
