@@ -30,6 +30,8 @@
    * Cat & Tony -- [Group Project](https://editor.p5js.org/tonyli/sketches/aEakJIC19)
    * Honglin Cai & Shanshan Bai -- [Group Project](https://editor.p5js.org/HonglinCai/sketches/i6Khk2YBt)
      [Blog Honglin](https://honglincaiicm.blogspot.com/2021/09/week3.html)
+   * Oscar & Coco -- [Group Project](https://wp.nyu.edu/tischschoolofthearts-cocom/2021/09/27/icm-week-3/) [Blog Post](https://editor.p5js.org/MidnightCo1/sketches/5iRVZBfmS)
+
 
 ***
 
