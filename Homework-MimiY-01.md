@@ -31,7 +31,7 @@
    * Honglin Cai & Shanshan Bai -- [Group Project](https://editor.p5js.org/HonglinCai/sketches/i6Khk2YBt)
      [Blog Honglin](https://honglincaiicm.blogspot.com/2021/09/week3.html)
    * Oscar & Coco -- [Group Project](https://wp.nyu.edu/tischschoolofthearts-cocom/2021/09/27/icm-week-3/) ,[Blog Post (Coco)](https://editor.p5js.org/MidnightCo1/sketches/5iRVZBfmS), [[blog post Oscar]](https://amazing-marimba-d5b.notion.site/Rule-Based-Animation-Motion-and-Interaction-acfc32b7695b4993b6b88cae141fe726)
-   * Josephine & Shuchen & Nana -- [Group Project - RBG Sliders](https://editor.p5js.org/josephinewang/sketches/hhsZZ6YkH),[Blog](https://www.notion.so/Week-3-Team-Project-Slider-ecd4b17ac14f4df7a9d9c5ff8c624b6e)
+   * Josephine & Shuchen & Nana -- [Group Project - RBG Sliders](https://editor.p5js.org/josephinewang/sketches/hhsZZ6YkH),[Blog](https://www.notion.so/Week-3-Team-Project-Slider-ecd4b17ac14f4df7a9d9c5ff8c624b6e) , [Blog](https://confused-bronze-9f9.notion.site/Week-3-Team-Project-Slider-ecd4b17ac14f4df7a9d9c5ff8c624b6e)
 
 
 ***
