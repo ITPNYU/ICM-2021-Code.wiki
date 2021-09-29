@@ -6,7 +6,7 @@ ICM Section 06 • Meeting Thursdays 9:10AM - 11:40AM ET in Room 408
 - [Week 2 • Sept 9 • Animation with Variables and Objects](https://github.com/ITPNYU/ICM-2021-Code/wiki/Homework-Ellen-06#week-2--sept-9--animation-with-variables-and-objects)
 - [Week 3 • Sept 16 • Interaction with Conditionals](https://github.com/ITPNYU/ICM-2021-Code/wiki/Homework-Ellen-06#week-3--sept-16--interaction-with-conditionals)
 - [Week 4 • Sept 23 • Arrays / Repetition with Loops and Over Time](https://github.com/ITPNYU/ICM-2021-Code/wiki/Homework-Ellen-06#week-4--sept-23--arrays--repetition-with-loops-and-over-time)
-- Week 5 • Sept 30 • Arrays / Organization with Functions
+- [Week 5 • Sept 30 • Arrays / Organization with Functions]()
 - Week 6 • Oct 7 • More Repetition with Classes
 - Week 7 • Oct 14 • The DOM: HTML and CSS / Present Final Exercises
 
@@ -201,3 +201,31 @@ functions, including rotation ~1hr
     - Write a blog post that includes a link to your sketch.
     - Submit your post in [Week 4 Exercises](https://drive.google.com/drive/u/0/folders/1wGaH-vVyCOb7g1at6EEAXJnE08uL0jIQ).
 - WATCH • [Coding Train Videos 5.1-5.2](https://thecodingtrain.com/beginners/p5js/) about functions and [Videos 7.1-7.2](https://thecodingtrain.com/beginners/p5js/) about arrays ~50 min
+
+## Week 5 • Sept 30 • Arrays / Organization with Functions
+**In class:**
+- Update our random name generator
+- Share our homework
+- More with arrays 
+    - Index positions
+    - Use a loop to iterate through array values
+- Introduction to functions
+    - Writing functions
+    - Calling them with and without arguments
+
+**Examples:**
+- [Week 5 syllabus resources](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/05_functions.md)
+- TBA
+
+**Homework assignment due Wednesday, Oct 6, at 11:59pm:**
+- TEST YOURSELF • Complete the practice questions in [Week 5 Exercises](https://drive.google.com/drive/u/0/folders/1wGaH-vVyCOb7g1at6EEAXJnE08uL0jIQ).
+- CREATE • We can organize our code into discrete code blocks, functions, to reuse over and over, such as to create different expressions of similar elements (e.g. position, size, speed, color). The idea for this week is to practice writing and using your own functions. 
+    - It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured (refactored) into functions.
+    - You can also try a new experiment from scratch! For example, can you draw a landscape of varying plants by calling the “plant function” with different arguments? Or create a family of varying creatures? Or draw the same design multiple times but with different characteristics?
+    - For either option, aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Try to incorporate the following:
+        - Break the code out of `setup()` and `draw()` into functions.
+        - Call at least one of your functions multiple times with different arguments.
+        - For anything that repeats and you notice a pattern, use a loop to make it happen.
+    - Write a blog post that includes a link to your sketch.
+    - Submit your post in [Week 5 Exercises](https://drive.google.com/drive/u/0/folders/1wGaH-vVyCOb7g1at6EEAXJnE08uL0jIQ).
+- WATCH • [Coding Train Videos 6.2 - 6.3 and 7.3-7.7](https://thecodingtrain.com/beginners/p5js/) on making lots of objects with a class (a special function) and [Video 6.4](https://thecodingtrain.com/beginners/p5js/) on organizing your code into separate files ~2hr
