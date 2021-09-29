@@ -7,7 +7,7 @@ ICM Section 02 • Meeting Wednesday 6:40pm - 9:10pm ET in Room 410
 - [Week 1 Introduction and Drawing](#-week-1-introduction--drawing)
 - [Week 2 Animation: Variables](#-week-2-animation-variables)
 - [Week 3 Interaction: Conditionals](#-week-3-interaction-conditionals)
-<!-- - [Week 4 Repetition: Loops](#-week-4-repetition-loops) -->
+- [Week 4 Repetition: Loops](#-week-4-repetition-loops)
 <!-- - [Week 5 Functions Objects Arrays](#-week-5-functions-objects-arrays) -->
 <!-- - [Week 6 More Functions Objects and Arrays](#-week-6-more-functions-objects-and-arrays) -->
 <!-- - [Week 7 The DOM](#-week-7-the-dom) -->
@@ -196,7 +196,6 @@ Meeting Wednesday, September 8
   - [Coding Train Coding Challenge #163](https://thecodingtrain.com/CodingChallenges/163-bezier.html) on Bézier curves ~23 min
 
 ---
----
 
 ## ☆ Week 3 Interaction: Conditionals
 
@@ -223,6 +222,46 @@ Meeting Wednesday, September 8
 
 ### Optional re-mix exercises
   * [Optional re-mix exercises: loops](https://github.com/jht1493/ICM-2021-Code-Remix/blob/master/weeks/04_loops.md#4-recap-explore-and-experiment---repetition-loops)
+
+---
+---
+
+## ☆ Week 4 Repetition: Loops
+
+**Resources:**
+- [Week 4 syllabus resources](https://github.com/jht1493/ICM-2021-Code-Remix/blob/master/weeks/04_loops.md)
+
+- [Sketches from class](https://editor.p5js.org/jht1493/sketches)
+
+<!-- 
+https://editor.p5js.org/icm/sketches/BkBsybb5X
+sketch - A Snake Following the Mouse
+Array of object literal with properties x and y. 
+-->
+
+### [Week 4 Slides]()
+
+**Homework assignment due Tuesday, Oct 6, at 11:59pm:**
+
+### Exercises
+
+- Complete the Practice questions and Creative exercise [in this Week 4 Exercises document](https://docs.google.com/document/d/1YX1N3Y1QHDJ_bM6N8oDZD1FsXng1OVZ_Owhh2YmUemo).
+
+- Submit links to post and sketches [in this form](https://forms.gle/rWdzzzH67NoGWAmm8).
+
+### (after exercises) Watch video tutorials ( ~47 min )
+
+- [video 5.1: Function Basics](https://thecodingtrain.com/beginners/p5js/5.1-function-basics.html) (~13 min)
+
+- [video 5.2: Function Parameters and Arguments](https://thecodingtrain.com/beginners/p5js/5.2-parameters-arguments.html) (~11 min)
+
+* [video 7.1 What is an array?](https://thecodingtrain.com/beginners/p5js/7.1-what-is-an-array.html) (~14 min)
+
+* [video 7.2 Arrays and loops](https://thecodingtrain.com/beginners/p5js/7.2-arrays-loops.html) (~9 min)  
+
+
+### Optional re-mix exercises
+  * [Optional re-mix exercises: object and arrays](https://github.com/jht1493/ICM-2021-Code-Remix/blob/master/weeks/06_objects.md#6-recap-explore-and-experiment---objects-and-arrays)
 
 ---
 ---
