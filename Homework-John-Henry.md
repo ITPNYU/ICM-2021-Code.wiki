@@ -239,7 +239,7 @@ sketch - A Snake Following the Mouse
 Array of object literal with properties x and y. 
 -->
 
-### [Week 4 Slides]()
+### [Week 4 Slides](https://docs.google.com/presentation/d/1NxCuIFDsK-8R1oNBTwAgHwiI51zhplna_k7HIkISAcQ)
 
 **Homework assignment due Tuesday, Oct 6, at 11:59pm:**
 
