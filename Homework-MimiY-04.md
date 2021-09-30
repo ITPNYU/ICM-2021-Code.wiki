@@ -35,6 +35,7 @@
    * Gabe -- [Week 4 Blog Post](https://wp.nyu.edu/gw_itp/icm-week-4-project-l00ps/), [Made a bunch of different versions - here's one of them](https://editor.p5js.org/gwarshaw/sketches/oFzEtu8c-)
    * Doris -- [week 4 blog](https://yunqidong819.cargo.site/09-23-ICM), [week 4 design](https://editor.p5js.org/ddong819/sketches/PeWlluNad)
    * Chengbo -- [Week 4 design](https://editor.p5js.org/chengboxing/sketches/psSMB0nGY)
+   * Sophia -- [Week 4 Blog Post](https://virtualsophia.cargo.site/ICM-Week-4), [Valiant Effort](https://editor.p5js.org/sophiambaker/sketches/k5PaMqbaf)
 
 ***
 
