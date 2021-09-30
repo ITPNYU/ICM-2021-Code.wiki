@@ -28,7 +28,8 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Persia -- [09-27-2021 ICM](https://peixian-wu.com/09-27-2021-ICM), [week4-repetition](https://editor.p5js.org/1375625397/sketches/WhYjvC6gT)
    * Sammy -- [Week 4, had some trouble](https://sammy-ray-blog1.tumblr.com/post/663684994279030784/icm-week-4-had-some-trouble), [Dan's code with some more](https://editor.p5js.org/swankynels/sketches/ELT8FsZ7ps)
-* Sarah - [Week 4 blog post](https://wp.nyu.edu/tischschoolofthearts-sarahelix/week-4-icm-loops-and-lots-of-fun-patterns/), [bubbles to backgammon and back ](https://editor.p5js.org/sarahelix/sketches/3bLu7zp6V)  
+* Sarah - [Week 4 blog post](https://wp.nyu.edu/tischschoolofthearts-sarahelix/week-4-icm-loops-and-lots-of-fun-patterns/), [bubbles to backgammon and back ](https://editor.p5js.org/sarahelix/sketches/3bLu7zp6V)
+   * Tuan -- [ICM -W4](https://wp.nyu.edu/tuan/icm-w4/)  , [04.01](https://editor.p5js.org/tuantinghuang/sketches/LJ1ySszsi),[04.02](https://editor.p5js.org/tuantinghuang/sketches/4xkS4CvFy), [04.03](https://editor.p5js.org/tuantinghuang/sketches/hB2IoDOQq), [04.04](https://editor.p5js.org/tuantinghuang/sketches/8iUVjX4BS)
 ***
 
 # Week 3
