@@ -40,7 +40,7 @@
    * Yiting -- [Week 4 Blog Post](https://yz7720.wixsite.com/website/post/play-the-record-player), [Record Player](https://editor.p5js.org/yz7720/sketches/14dWhXl_c)
    *  Sharan - [Week 4 Blog ](https://sharanmohanadoss.wordpress.com/blog/) [Random Ball Colors ](https://editor.p5js.org/sharandoss/sketches/uuuToLRuM) 
    * Erin -- [Week 4 Blog](https://erintao.com/Week4), [Week 4 Design](https://editor.p5js.org/Erintao/sketches/GoLW-d012)
-
+   * Siyang -- [Week 4 Blog](https://siyangbai.wixsite.com/website/icm-week-1-copy), [Night of Manhattan](https://editor.p5js.org/siyangBai/sketches/8BJ4hG6qQ)
 
 ***
 
