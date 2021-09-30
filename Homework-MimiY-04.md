@@ -38,6 +38,8 @@
    * Sophia -- [Week 4 Blog Post](https://virtualsophia.cargo.site/ICM-Week-4), [Valiant Effort](https://editor.p5js.org/sophiambaker/sketches/k5PaMqbaf)
    * Yiting -- [Week 4 Blog Post](https://yz7720.wixsite.com/website/post/play-the-record-player), [Record Player](https://editor.p5js.org/yz7720/sketches/14dWhXl_c)
    *  Sharan - [Week 4 Blog ](https://sharanmohanadoss.wordpress.com/blog/) [Random Ball Colors ](https://editor.p5js.org/sharandoss/sketches/uuuToLRuM) 
+   * Erin -- [Week 4 Blog](https://erintao.com/Week4), [Week 4 Design](https://editor.p5js.org/Erintao/sketches/GoLW-d012)
+
 
 ***
 
