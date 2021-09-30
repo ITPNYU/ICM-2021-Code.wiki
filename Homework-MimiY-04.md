@@ -258,9 +258,15 @@
 ## Week 5
 * RESOURCES FROM CLASS:
    * [Functions](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/05_functions.md)
+   * [Count columns](https://editor.p5js.org/mimi/sketches/hEOA0dHnG)
+   * [Grid with hover effect](https://editor.p5js.org/mimi/sketches/TkLE0omxU)
+   * [Every x-frames](https://editor.p5js.org/mimi/sketches/3jvjBDw6mi)
+   * [Checkerboard](https://editor.p5js.org/mimi/sketches/DluD3ax6t)
+   * [Bouncing ball with functions](https://editor.p5js.org/mimi/sketches/qDIt3CWyq)
+   * [Portable sayHiTo() function](https://editor.p5js.org/mimi/sketches/FHa4MeH3y)
 
 * TEST YOURSELF
-   - Complete the [Quiz](https://docs.google.com/document/d/1Ei1s9d5-E2JYA_g7UPI1nKOunNglqp1vxWUy9MpsrMc/edit?usp=sharing)
+   - Complete the [Worksheet](https://docs.google.com/document/d/1Ei1s9d5-E2JYA_g7UPI1nKOunNglqp1vxWUy9MpsrMc/edit?usp=sharing)
 
 * DO: The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
      - Reorganize "groups of variables" into objects. | [How to do this.](https://www.youtube.com/watch?v=-e5h4IGKZRY)
