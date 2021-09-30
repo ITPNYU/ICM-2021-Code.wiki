@@ -215,7 +215,10 @@ functions, including rotation ~1hr
 
 **Examples:**
 - [Week 5 syllabus resources](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/05_functions.md)
-- TBA
+- [Random name generator updated](https://editor.p5js.org/enickles/sketches/0JuV4cGan)
+- [Iterating through array values](https://editor.p5js.org/enickles/sketches/Qfv7fsWJn)
+- [The Great Balloon Race](https://editor.p5js.org/enickles/sketches/wIJzM2qse)
+- [Refactored portrait](https://editor.p5js.org/enickles/sketches/hJg3ihmba)
 
 **Homework assignment due Wednesday, Oct 6, at 11:59pm:**
 - TEST YOURSELF • Complete the practice questions in [Week 5 Exercises](https://drive.google.com/drive/u/0/folders/1wGaH-vVyCOb7g1at6EEAXJnE08uL0jIQ).
