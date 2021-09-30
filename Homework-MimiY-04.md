@@ -33,7 +33,7 @@
    * Lifei -- [Week 4](https://lifeiwang.com/introduction-to-computational-media/blog-post-title4-4l6df-akea8-yb874)  , [SmileyFace](https://editor.p5js.org/lifeiwww/sketches/XBFlzeVbZ)
    * Xuan -- [week 4 blog](https://jh7679.wixsite.com/my-site/week-4-blog), [week 4 design](https://editor.p5js.org/jh7679/sketches/z3FpQ8-_r)
    * Gabe -- [Week 4 Blog Post](https://wp.nyu.edu/gw_itp/icm-week-4-project-l00ps/), [Made a bunch of different versions - here's one of them](https://editor.p5js.org/gwarshaw/sketches/oFzEtu8c-)
-   * Doris -- [week 4 blog](https://yunqidong819.cargo.site/09-23-ICM), [week 4 design](https://editor.p5js.org/ddong819/sketches/n24hruyOm),(https://editor.p5js.org/ddong819/sketches/PeWlluNad)
+   * Doris -- [week 4 blog](https://yunqidong819.cargo.site/09-23-ICM), [week 4 design](https://editor.p5js.org/ddong819/sketches/PeWlluNad)
 ***
 
 # Week 3
