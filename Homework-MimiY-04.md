@@ -31,6 +31,7 @@
    * Sarah - [Week 4 blog post](https://wp.nyu.edu/tischschoolofthearts-sarahelix/week-4-icm-loops-and-lots-of-fun-patterns/), [bubbles to backgammon and back ](https://editor.p5js.org/sarahelix/sketches/3bLu7zp6V)
    * Tuan -- [ICM -W4](https://wp.nyu.edu/tuan/icm-w4/)  , [04.01](https://editor.p5js.org/tuantinghuang/sketches/LJ1ySszsi), [04.02](https://editor.p5js.org/tuantinghuang/sketches/4xkS4CvFy), [04.03](https://editor.p5js.org/tuantinghuang/sketches/hB2IoDOQq), [04.04](https://editor.p5js.org/tuantinghuang/sketches/8iUVjX4BS)
    * Lifei -- [Week 4](https://lifeiwang.com/introduction-to-computational-media/blog-post-title4-4l6df-akea8-yb874)  , [SmileyFace](https://editor.p5js.org/lifeiwww/sketches/XBFlzeVbZ)
+   * Xuan -- [week 4 blog](https://jh7679.wixsite.com/my-site/week-4-blog), [week 4 design](https://editor.p5js.org/jh7679/sketches/z3FpQ8-_r)
 ***
 
 # Week 3
