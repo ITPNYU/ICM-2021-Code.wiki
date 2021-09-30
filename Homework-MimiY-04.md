@@ -34,7 +34,7 @@
    * Xuan -- [week 4 blog](https://jh7679.wixsite.com/my-site/week-4-blog), [week 4 design](https://editor.p5js.org/jh7679/sketches/z3FpQ8-_r)
    * Gabe -- [Week 4 Blog Post](https://wp.nyu.edu/gw_itp/icm-week-4-project-l00ps/), [Made a bunch of different versions - here's one of them](https://editor.p5js.org/gwarshaw/sketches/oFzEtu8c-)
    * Doris -- [week 4 blog](https://yunqidong819.cargo.site/09-23-ICM), [week 4 design](https://editor.p5js.org/ddong819/sketches/PeWlluNad)
-   * Chengbo -- [Week 4 Blog](https://github.com/Cb2116/Fall-2021-ICM-Sec.4/wiki), [Week 4 design](https://editor.p5js.org/chengboxing/sketches/psSMB0nGY)
+   * Chengbo -- [Week 4 Blog](https://github.com/Cb2116/Fall-2021-ICM-Sec.4/wiki/Week-4-Blog), [Week 4 design](https://editor.p5js.org/chengboxing/sketches/psSMB0nGY)
    * Sophia -- [Week 4 Blog Post](https://virtualsophia.cargo.site/ICM-Week-4), [Valiant Effort](https://editor.p5js.org/sophiambaker/sketches/k5PaMqbaf)
    * Yiting -- [Week 4 Blog Post](https://yz7720.wixsite.com/website/post/play-the-record-player), [Record Player](https://editor.p5js.org/yz7720/sketches/14dWhXl_c)
 
