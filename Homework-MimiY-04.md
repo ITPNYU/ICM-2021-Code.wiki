@@ -22,8 +22,9 @@
 * ASK
       * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
       * Name (optional): Question
-      * Persia: 1. what is the maximum workload of p5 editor? It seems that when the for() loop becomes larger the process can be real slow or crash down. If I download the p5 package to create a html myself will it be faster and process more?
+      * Persia: 1. what is the maximum workload of p5 editor? It seems that when the for() loop becomes larger the process can be real slow or crash. down. If I download the p5 package to create a html myself will it be faster and process more?
       * Sophia: how to use scale() in Push()/Pop() situation?
+      * Addison: What exactly causes a loop crash, and is there a failsafe way to prevent them (outside of not creating loops without escapes?).
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
@@ -41,6 +42,7 @@
    *  Sharan - [Week 4 Blog ](https://sharanmohanadoss.wordpress.com/blog/) [Random Ball Colors ](https://editor.p5js.org/sharandoss/sketches/uuuToLRuM) 
    * Erin -- [Week 4 Blog](https://erintao.com/Week4), [Week 4 Design](https://editor.p5js.org/Erintao/sketches/GoLW-d012)
    * Siyang -- [Week 4 Blog](https://siyangbai.wixsite.com/website/icm-week-1-copy), [Night of Manhattan](https://editor.p5js.org/siyangBai/sketches/8BJ4hG6qQ)
+   * Addison -- [Week 4 Blog](https://itpandmeaddisonworthington.wordpress.com/2021/09/30/week-4-icm-checking-in-on-checkers/), -- Project WIP
 
 ***
 
