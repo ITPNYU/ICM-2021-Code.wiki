@@ -37,7 +37,7 @@
    * Chengbo -- [Week 4 Blog](https://github.com/Cb2116/Fall-2021-ICM-Sec.4/wiki/Week-4-Blog), [Week 4 design](https://editor.p5js.org/chengboxing/sketches/psSMB0nGY)
    * Sophia -- [Week 4 Blog Post](https://virtualsophia.cargo.site/ICM-Week-4), [Valiant Effort](https://editor.p5js.org/sophiambaker/sketches/k5PaMqbaf)
    * Yiting -- [Week 4 Blog Post](https://yz7720.wixsite.com/website/post/play-the-record-player), [Record Player](https://editor.p5js.org/yz7720/sketches/14dWhXl_c)
-   *  Sharan - Week 4 Blog                          [Random Ball Colors](https://editor.p5js.org/sharandoss/sketches/uuuToLRuM) 
+   *  Sharan - [Week 4 Blog ](https://sharanmohanadoss.wordpress.com/blog/)  [Random Ball Colors (https://editor.p5js.org/sharandoss/sketches/uuuToLRuM) 
 
 ***
 
