@@ -5,7 +5,7 @@ ICM Section 07 • Meeting Mondays 12:20PM - 2:50PM ET in Room 410
 - [Week 1 • Sept 13 • Introduction and Drawing in p5.js (p5)](https://github.com/ITPNYU/ICM-2021-Code/wiki/Homework-Ellen-07#week-1--sept-13--introduction-and-drawing-in-p5js-p5)
 - [Week 2 • Sept 20 • Animation with Variables and Objects](https://github.com/ITPNYU/ICM-2021-Code/wiki/Homework-Ellen-07#week-2--sept-20--animation-with-variables-and-objects)
 - [Week 3 • Sept 27 • Interaction with Conditionals](https://github.com/ITPNYU/ICM-2021-Code/wiki/Homework-Ellen-07#week-3--sept-27--interaction-with-conditionals)
-- Week 4 • Oct 4 • Arrays / Repetition with Loops and Over Time
+- [Week 4 • Oct 4 • Arrays / Repetition with Loops and Over Time]()
 - Week 5 • Oct 12 (Tues) • Arrays / Organization with Functions
 - Week 6 • Oct 18 • More Repetition with Classes
 - Week 7 • Oct 25 • The DOM: HTML and CSS / Present Final Exercises
@@ -176,3 +176,26 @@ A big part of learning at ITP is learning from each other. Share your work and i
     - Everyone should write their own blog post describing their work and code contribution with link to a sketch.
     - Submit your post in [Week 3 Exercises](https://drive.google.com/drive/u/1/folders/1A9KlQlTVqH39NA6-7CAQOZaS0xMKnuAF).
 - WATCH • [Coding Train Videos 4.1-4.2](https://thecodingtrain.com/beginners/p5js/) about loops and [The Modulo Operator with Golan Levin](https://thecodingtrain.com/GuestTutorials/006-golan-levin-modulo-operator.html) ~45min 
+
+## Week 4 • Oct 4 • Arrays / Repetition with Loops and Over Time
+**In class:**
+- Introduction to arrays
+- Share our homework
+- Introduction to loops
+- Timing events
+- Creative coding examples
+- Anonymous check-in survey
+
+**Examples:**
+- [Week 4 syllabus resources](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/04_loops.md)
+- TBA
+
+**Homework assignment due Sunday, Oct 10, at 11:59pm:**
+- TEST YOURSELF • Complete the practice questions in [Week 4 Exercises](https://drive.google.com/drive/u/1/folders/1A9KlQlTVqH39NA6-7CAQOZaS0xMKnuAF).
+- CREATE • What repeats in your life or is cyclical? What patterns do you find in nature, architecture, textiles, conversations? Make a sketch with a lot of repetition, more than you want to hand-code. Some ideas to get started:
+    - You might take a previous sketch with a lot of repetition, and re-write it with a loop. For example, instead of needing 30 lines of code to call `rect()`, call `rect()` once inside of a loop that goes around 30 times. Look for a pattern. How do you need to rework the way you position that `rect()` inside the loop?
+    - Try creating an algorithmic design with simple parameters. One example is to invent your own [10PRINT](https://10print.org/) design. See [Coding Train Coding Challenge: 10PRINT](https://www.youtube.com/watch?v=bEyTZ5ZZxZs&vl=en) and the [example code](https://gist.github.com/shiffman/e683b93f5600dbb7495f). A related source of inspiration: [Sol Lewitt's Wall Drawings](https://massmoca.org/sol-lewitt/).
+    - Make a mini-calendar. Use iteration to render a row of visual elements for each of the days of the current month. All of the elements should be drawn identically, except for the one whose index corresponds to the current day. Differentiate this element in some way. Consider using p5's [`day()` function](https://p5js.org/reference/#/p5/day). (Source: _Code as a Creative Medium_.)
+    - Write a blog post that includes a link to your sketch.
+    - Submit your post in [Week 4 Exercises](https://drive.google.com/drive/u/1/folders/1A9KlQlTVqH39NA6-7CAQOZaS0xMKnuAF).
+- WATCH • [Coding Train Videos 5.1-5.2](https://thecodingtrain.com/beginners/p5js/) about functions and [Videos 7.1-7.2](https://thecodingtrain.com/beginners/p5js/) about arrays ~50 min
