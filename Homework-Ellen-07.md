@@ -190,7 +190,7 @@ A big part of learning at ITP is learning from each other. Share your work and i
 - [Week 4 syllabus resources](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/04_loops.md)
 - TBA
 
-**Homework assignment due Sunday, Oct 10, at 11:59pm:**
+**Homework assignment due Monday, Oct 11, at 11:59pm:**
 - TEST YOURSELF • Complete the practice questions in [Week 4 Exercises](https://drive.google.com/drive/u/1/folders/1A9KlQlTVqH39NA6-7CAQOZaS0xMKnuAF).
 - CREATE • What repeats in your life or is cyclical? What patterns do you find in nature, architecture, textiles, conversations? Make a sketch with a lot of repetition, more than you want to hand-code. Some ideas to get started:
     - You might take a previous sketch with a lot of repetition, and re-write it with a loop. For example, instead of needing 30 lines of code to call `rect()`, call `rect()` once inside of a loop that goes around 30 times. Look for a pattern. How do you need to rework the way you position that `rect()` inside the loop?
