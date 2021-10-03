@@ -31,6 +31,7 @@
 
 * ASK
       * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
+   - Lifei: In the last question of the worksheet, I try to use the function I created (assigned with variable coordination multiple times) in draw(), but they always overlapped no matter how I change the location or the size of the ball. I wonder why that is keep happeing.
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
