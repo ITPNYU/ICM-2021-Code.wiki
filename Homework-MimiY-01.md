@@ -30,6 +30,7 @@
    * Shanshan Bai -- [ICM blog](https://bedecked-hisser-73a.notion.site/05c6b4d1148c4e03a7720163182b0b31?v=699f1a6c866f48fead252c42b4bb4345), [Shanshan Bai sketch](https://editor.p5js.org/baiss33/sketches/X5eH3rYHM)
    * Ruoxiao Sun -- [Week 4 Blog](https://mangrove-ptarmigan-adb.notion.site/Week-4-Repetition-cd9ee5a8a34e4a4db60647a1f3c8dd39), [Week 4 Sketch](https://editor.p5js.org/Mollysun99/sketches/ng1eqOFNf)
    * Josephine Wang -- [ICM_Week4_Loops](https://editor.p5js.org/josephinewang/sketches/lqsb3s_JQ)
+   * Honglin Cai -- [blog](https://honglincaiicm.blogspot.com/2021/10/week4.html) [assignment](https://editor.p5js.org/HonglinCai/sketches/MzB39Vznx)
 
 
   
