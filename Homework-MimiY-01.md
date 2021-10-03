@@ -29,6 +29,7 @@
    * vesper guo -- [vesper's blog](http://vesper-guo.com/2021/09/28/icm-week4/), sketch    
    * Shanshan Bai -- [ICM blog](https://bedecked-hisser-73a.notion.site/05c6b4d1148c4e03a7720163182b0b31?v=699f1a6c866f48fead252c42b4bb4345), [Shanshan Bai sketch](https://editor.p5js.org/baiss33/sketches/X5eH3rYHM)
    * Ruoxiao Sun -- [Week 4 Blog](), [Sketch]()
+   * Josephine Wang -- [ICM_Week4_Loops](https://editor.p5js.org/josephinewang/sketches/lqsb3s_JQ)
 
 
   
