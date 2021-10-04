@@ -31,7 +31,7 @@
    * Ruoxiao Sun -- [Week 4 Blog](https://mangrove-ptarmigan-adb.notion.site/Week-4-Repetition-cd9ee5a8a34e4a4db60647a1f3c8dd39), [Week 4 Sketch](https://editor.p5js.org/Mollysun99/sketches/ng1eqOFNf)
    * Josephine Wang -- [ICM_Week4_Loops](https://editor.p5js.org/josephinewang/sketches/lqsb3s_JQ)
    * Honglin Cai -- [blog](https://honglincaiicm.blogspot.com/2021/10/week4.html) [assignment](https://editor.p5js.org/HonglinCai/sketches/MzB39Vznx)
-   * Yang Xu (Nunu) -- [ICM_Week4_HM](https://editor.p5js.org/nunuyangxu/sketches/qaqkHTgAy)
+   * Yang Xu (Nunu) -- [blog](https://www.nunuxu.com/post/for-loop),[ICM_Week4_HM](https://editor.p5js.org/nunuyangxu/sketches/qaqkHTgAy)
    * Oscar Durand -- [[Assignment]](https://editor.p5js.org/odurand13/sketches/xuP7xoP5M)
 
   
