@@ -32,6 +32,7 @@
    * Josephine Wang -- [ICM_Week4_Loops](https://editor.p5js.org/josephinewang/sketches/lqsb3s_JQ)
    * Honglin Cai -- [blog](https://honglincaiicm.blogspot.com/2021/10/week4.html) [assignment](https://editor.p5js.org/HonglinCai/sketches/MzB39Vznx)
    * Yang Xu (Nunu) -- [ICM_Week4_HM](https://editor.p5js.org/nunuyangxu/sketches/qaqkHTgAy)
+   * Oscar Durand -- [[Assignment]](https://editor.p5js.org/odurand13/sketches/xuP7xoP5M)
 
   
 ***
