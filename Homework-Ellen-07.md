@@ -188,7 +188,14 @@ A big part of learning at ITP is learning from each other. Share your work and i
 
 **Examples:**
 - [Week 4 syllabus resources](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/04_loops.md)
-- TBA
+- [For loop introduction](https://editor.p5js.org/enickles/sketches/G_wH-9Xb1)
+- [Drawing columns with a loop](https://editor.p5js.org/enickles/sketches/8jESrhvFd)
+- [Modulo operation %](https://editor.p5js.org/enickles/sketches/q02O00D0y)
+- Timing events
+     - [`frameCount()` and %](https://editor.p5js.org/enickles/sketches/8YB8qUb4q)
+     - [`second()`](https://editor.p5js.org/enickles/sketches/Nf4XkzOaH)
+     - [`millis()`](https://editor.p5js.org/enickles/sketches/MBgdwrdPB)
+- Columns, rows, and grids in the wild: [Test Pattern by Ryoji Ikeda](https://www.ryojiikeda.com/project/testpattern/), [video](https://www.youtube.com/watch?v=jCR7KJQtwGE) | [Generative Digital by Tyler Hobbs](https://tylerxhobbs.com/selected-works/generative-digital/1) | [Generative Art from Vera Molnar](https://www.google.com/search?q=vera+molnar&client=firefox-b-1-m&prmd=invx&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiJ9u_q5JPzAhUMn-AKHTA9BHMQ_AUoAXoECAIQAQ&biw=375&bih=634&dpr=3), [journal](https://en.calameo.com/read/0002895619da2a1b1daf8) | [Daily Art from Saskia Freeke](https://sasj.nl/portfolio/daily/) | [Shimmer by Dave Whyte](https://feralfile.com/artworks/shimmer-2nu?fromExhibition=social-codes-pcl) | [Quarantena generativa {2020} by Anna Carreras](https://www.annacarreras.com/quarantena-generativa/) | [Works by Anni Albers](https://www.google.com/search?q=anni+albers&rlz=1C5CHFA_enUS887US887&hl=en&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjUtceI_a7zAhUknOAKHVrDDX8Q_AUoAXoECAEQAw&cshid=1633289582525561&biw=1238&bih=958&dpr=2) | [Works by Manfred Mohr](http://www.emohr.com/) | [A Generative Movement Exhibit](https://bitforms.art/exhibition/a-generative-movement/) | [Generative Design, Creative Coding on the Web](http://www.generative-gestaltung.de/2/)
 
 **Homework assignment due Monday, Oct 11, at 11:59pm:**
 - TEST YOURSELF • Complete the practice questions in [Week 4 Exercises](https://drive.google.com/drive/u/1/folders/1A9KlQlTVqH39NA6-7CAQOZaS0xMKnuAF).
