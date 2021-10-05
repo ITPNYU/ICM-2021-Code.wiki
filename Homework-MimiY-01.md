@@ -35,6 +35,7 @@
    * Oscar Durand -- [[Assignment]](https://editor.p5js.org/odurand13/sketches/xuP7xoP5M) [[Blog post]](https://www.notion.so/For-Loop-69a72ab512d74f409b916bbd399f9462)
    * Coco Ma -- [Sketch](https://editor.p5js.org/MidnightCo1/sketches/AdEuRNkng) ,
    * Angel -- [Sketch](https://editor.p5js.org/angelmai301/sketches/p4XhlfqmJ)
+   * Cat Dinh -- [sketch](https://editor.p5js.org/cdd8545/sketches/3JBVC1NH1)
 
   
 ***
