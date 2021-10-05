@@ -34,6 +34,8 @@
    * Yang Xu (Nunu) -- [blog](https://www.nunuxu.com/post/for-loop),[ICM_Week4_HM](https://editor.p5js.org/nunuyangxu/sketches/qaqkHTgAy)
    * Oscar Durand -- [[Assignment]](https://editor.p5js.org/odurand13/sketches/xuP7xoP5M) [[Blog post]](https://www.notion.so/For-Loop-69a72ab512d74f409b916bbd399f9462)
    * Coco Ma -- [Sketch](https://editor.p5js.org/MidnightCo1/sketches/AdEuRNkng) ,
+   * Angel -- [Sketch](https://editor.p5js.org/angelmai301/sketches/p4XhlfqmJ)
+
   
 ***
 
