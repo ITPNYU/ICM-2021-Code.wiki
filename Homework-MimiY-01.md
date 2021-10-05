@@ -6,7 +6,7 @@
    * [Every x-frames](https://editor.p5js.org/mimi/sketches/3jvjBDw6mi)
    * [Checkerboard](https://editor.p5js.org/mimi/sketches/DluD3ax6t)
    * [Bouncing ball with functions](https://editor.p5js.org/mimi/sketches/qDIt3CWyq)
-   * [Portable sayHiTo() function](https://editor.p5js.org/mimi/sketches/FHa4MeH3y)
+   * [add) function](https://editor.p5js.org/mimi/sketches/a9ADDQ8U4)
 
 * TEST YOURSELF
    - Complete the [Worksheet](https://docs.google.com/document/d/1h4Xr-jijVjpXGwaEBtMF2M7OWULLKAd9iT_9Knn5dD0/edit?usp=sharing)
