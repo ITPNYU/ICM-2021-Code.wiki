@@ -1,3 +1,43 @@
+## Week 5
+* RESOURCES FROM CLASS:
+   * [Functions](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/05_functions.md)
+   * [Count columns](https://editor.p5js.org/mimi/sketches/hEOA0dHnG)
+   * [Grid with hover effect](https://editor.p5js.org/mimi/sketches/TkLE0omxU)
+   * [Every x-frames](https://editor.p5js.org/mimi/sketches/3jvjBDw6mi)
+   * [Checkerboard](https://editor.p5js.org/mimi/sketches/DluD3ax6t)
+   * [Bouncing ball with functions](https://editor.p5js.org/mimi/sketches/qDIt3CWyq)
+   * [Portable sayHiTo() function](https://editor.p5js.org/mimi/sketches/FHa4MeH3y)
+
+* TEST YOURSELF
+   - Complete the [Worksheet](https://docs.google.com/document/d/1h4Xr-jijVjpXGwaEBtMF2M7OWULLKAd9iT_9Knn5dD0/edit?usp=sharing)
+
+* DO: The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
+     - Reorganize "groups of variables" into objects. | [How to do this.](https://www.youtube.com/watch?v=-e5h4IGKZRY)
+     - Break code out of `setup()` and `draw()` into functions.
+     - Use a function to draw a complex design multiple times with different arguments.
+     - If you are feeling ambitious, try embedding a function into an object.
+
+* READ / WATCH
+   - [Videos 2.3, 6.1-6.3, 7.1-7.7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)(~2h 15m)
+   - [More resources and code examples](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/06_objects.md)
+   - Getting Started with p5.js chapters 10-11
+
+* Examples
+   - [New object syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
+   - Video Examples for [Objects](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/06) and [Arrays](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/07)
+   - [Getting Started with p5.js Chapters 10-11](https://github.com/lmccart/gswp5.js-code)
+   - [Learning Processing examples Chapters 8-9](https://github.com/shiffman/LearningProcessing-p5.js)
+
+* ASK
+      * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
+   - Lifei: In the last question of the worksheet, I try to use the function I created (assigned with variable coordination multiple times) in draw(), but they always overlapped no matter how I change the location or the size of the ball. I wonder why that is keep happeing.
+   - Sarah: The syntax for defining a constructor a different in the videos and the books. I assume this is just a preference, but can you share if there are any pros and cons for using class Bubble () {} vs function Bubble () {} ?
+
+#### Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
+
+***
+
 ## Week 4
 * RESOURCES FROM CLASS:
    * [Loops](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/04_loops.md)
