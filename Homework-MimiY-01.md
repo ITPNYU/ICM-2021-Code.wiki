@@ -37,6 +37,7 @@
    * Angel Mai -- [Week 4 - ICM](https://wordpress.com/post/angel-mai.com/217), [Sketch](https://editor.p5js.org/angelmai301/sketches/p4XhlfqmJ)
    * Cat Dinh -- [sketch](https://editor.p5js.org/cdd8545/sketches/3JBVC1NH1)
    * Shuchen Xu -- [Week_4](https://editor.p5js.org/sh00chen/sketches/pCDv2FZYP),[Blog](https://confused-bronze-9f9.notion.site/Week-4-Repetition-c7c54b4af4694fa29105dd09a4337c1c)
+   * Tony Li -- [Week_4_Assignment](https://editor.p5js.org/tonyli/sketches/zoFGeK9Uo)
 
 
   
