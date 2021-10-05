@@ -8,11 +8,17 @@ ICM Section 02 • Meeting Wednesday 6:40pm - 9:10pm ET in Room 410
 - [Week 2 Animation: Variables](#-week-2-animation-variables)
 - [Week 3 Interaction: Conditionals](#-week-3-interaction-conditionals)
 - [Week 4 Repetition: Loops](#-week-4-repetition-loops)
-<!-- - [Week 5 Functions Objects Arrays](#-week-5-functions-objects-arrays) -->
+- [Week 5 Functions Objects Arrays](#-week-5-functions-objects-arrays)
 <!-- - [Week 6 More Functions Objects and Arrays](#-week-6-more-functions-objects-and-arrays) -->
 <!-- - [Week 7 The DOM](#-week-7-the-dom) -->
 
-<!-- https://github.com/ITPNYU/ICM-2021-Code/wiki/Homework-John-Henry#week-1--sept-8--introduction-and-drawing-in-p5js-p5 -->
+<!-- 
+https://docs.google.com/presentation/d/17oKuNx4a4V9cnf8MqBTZZumGIBwizR3EkV2XUL_w__Q/edit#slide=id.p
+ICM Wk 05 2021 Fall Section 02 JHT
+
+https://docs.google.com/document/d/17ut_tDX2bzfmPakaF1vAdJ7-_IfEFs2I2a0o2ZGTY60/edit
+Wk 05 ICM 2021 Exercises • Arrays / Organization with Functions 
+-->
 
 ---
 
@@ -224,7 +230,6 @@ Meeting Wednesday, September 8
   * [Optional re-mix exercises: loops](https://github.com/jht1493/ICM-2021-Code-Remix/blob/master/weeks/04_loops.md#4-recap-explore-and-experiment---repetition-loops)
 
 ---
----
 
 ## ☆ Week 4 Repetition: Loops
 
@@ -262,6 +267,11 @@ Array of object literal with properties x and y.
 
 ### Optional re-mix exercises
   * [Optional re-mix exercises: object and arrays](https://github.com/jht1493/ICM-2021-Code-Remix/blob/master/weeks/06_objects.md#6-recap-explore-and-experiment---objects-and-arrays)
+
+---
+---
+
+## ☆ Week 5 Functions Objects Arrays
 
 ---
 ---
