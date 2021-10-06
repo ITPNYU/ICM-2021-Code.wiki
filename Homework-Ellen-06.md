@@ -7,7 +7,7 @@ ICM Section 06 • Meeting Thursdays 9:10AM - 11:40AM ET in Room 408
 - [Week 3 • Sept 16 • Interaction with Conditionals](https://github.com/ITPNYU/ICM-2021-Code/wiki/Homework-Ellen-06#week-3--sept-16--interaction-with-conditionals)
 - [Week 4 • Sept 23 • Arrays / Repetition with Loops and Over Time](https://github.com/ITPNYU/ICM-2021-Code/wiki/Homework-Ellen-06#week-4--sept-23--arrays--repetition-with-loops-and-over-time)
 - [Week 5 • Sept 30 • Arrays / Organization with Functions](https://github.com/ITPNYU/ICM-2021-Code/wiki/Homework-Ellen-06#week-5--sept-30--arrays--organization-with-functions)
-- [Week 6 • Oct 7 • More Repetition with Classes]()
+- [Week 6 • Oct 7 • More Repetition with Classes](https://github.com/ITPNYU/ICM-2021-Code/wiki/Homework-Ellen-06#week-6--oct-7--more-repetition-with-classes)
 - Week 7 • Oct 14 • The DOM: HTML and CSS / Present Final Exercises
 
 ---
