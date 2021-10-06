@@ -7,7 +7,7 @@ ICM Section 06 • Meeting Thursdays 9:10AM - 11:40AM ET in Room 408
 - [Week 3 • Sept 16 • Interaction with Conditionals](https://github.com/ITPNYU/ICM-2021-Code/wiki/Homework-Ellen-06#week-3--sept-16--interaction-with-conditionals)
 - [Week 4 • Sept 23 • Arrays / Repetition with Loops and Over Time](https://github.com/ITPNYU/ICM-2021-Code/wiki/Homework-Ellen-06#week-4--sept-23--arrays--repetition-with-loops-and-over-time)
 - [Week 5 • Sept 30 • Arrays / Organization with Functions](https://github.com/ITPNYU/ICM-2021-Code/wiki/Homework-Ellen-06#week-5--sept-30--arrays--organization-with-functions)
-- Week 6 • Oct 7 • More Repetition with Classes
+- [Week 6 • Oct 7 • More Repetition with Classes]()
 - Week 7 • Oct 14 • The DOM: HTML and CSS / Present Final Exercises
 
 ---
@@ -232,3 +232,36 @@ functions, including rotation ~1hr
     - Write a blog post that includes a link to your sketch.
     - Submit your post in [Week 5 Exercises](https://drive.google.com/drive/u/0/folders/1wGaH-vVyCOb7g1at6EEAXJnE08uL0jIQ).
 - WATCH • [Coding Train Videos 6.2 - 6.3 and 7.3-7.7](https://thecodingtrain.com/beginners/p5js/) on making lots of objects with a class (a special function) and [Video 6.4](https://thecodingtrain.com/beginners/p5js/) on organizing your code into separate files ~2hr
+
+## Week 6 • Oct 7 • More Repetition with Classes
+**In class:**
+- Update our random name generation (again!)
+- Share our homework
+- Introduction to classes to make objects
+- Using classes (and objects) with arrays and loops
+- Mouse interaction with objects
+- Communication between objects
+- Creative coding examples
+
+**Examples:**
+- [Week 6 syllabus resources](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/06_objects.md)
+- 👉 [Week 6 remix of syllabus resources](https://github.com/jht1493/ICM-2021-Code-Remix/blob/master/weeks/06_objects.md) by John Henry  
+- p5 demos TBA
+- Possible inspiration: [Arrels by Anna Carreras](https://feralfile.com/artworks/arrels-y0v?fromExhibition=social-codes-pcl) | [uneasy dream by Manolo Gamboa Naon](https://feralfile.com/artworks/uneasy-dream-asj?fromExhibition=social-codes-pcl) and [more work!](http://manoloide.com/) | [Cyber Forest by Lilian](https://showcase.p5js.org/#/2021-All/Cyber-Forest/) | [Delicate Boundaries by Chris Sugrue](https://csugrue.com/delicateboundaries/) |  [Keyfleas by Miles Hiroo Peyton](https://vimeo.com/151334392) | [Coding Train Coding Challenge #124: Flocking Simulation](https://www.youtube.com/watch?v=mhjuuHl6qHM) | [boxcard2d](https://www.youtube.com/watch?v=8z2eiV4Js24)
+
+**Homework assignment due Wednesday, Oct 13, at 11:59pm:**
+- TEST YOURSELF • Complete the practice questions in [Week 6 Exercises](https://drive.google.com/drive/u/0/folders/1wGaH-vVyCOb7g1at6EEAXJnE08uL0jIQ).
+- CREATE • We can scale our programs by writing classes to create multiple objects, each with their own properties and behaviors, instead coding them all by hand. The idea this week is to practice designing a sketch in an object-oriented fashion, or a drawing program.
+    - **Part 1:** Here are some ideas to get started, but you can also create something from scratch! Try making a game, generate a calming or energetic visualization, grow a garden of “plant” objects, create a scene with weather, or design a drawing program.
+    - **Part 2:** Write a blog post that includes a link to your sketch.
+        - What was your goal or inspiration?
+        - What does your sketch do? If it's interactive, deconstruct the interaction(s) to produce the effect(s).
+        - Explain what you did in your code to produce the results.
+        - Practice any new vocabulary you’ve acquired for describing technical work.
+        - What code-related questions came up for you?
+    - **Part 3:** Prepare a 5-minute presentation to share with the class to introduce your sketch, choose one interaction to demo (which one is the most interesting to you?), and walk us through the related code. Use your blog post as an outline to help you plan out everything you want to share. 
+    - Submit your post in [Week 6 Exercises](https://drive.google.com/drive/u/0/folders/1wGaH-vVyCOb7g1at6EEAXJnE08uL0jIQ).
+- WATCH
+    - Method 1 • [Coding Train Video 8.1](https://thecodingtrain.com/Tutorials/8-html-css-dom/) on creating HTML elements on a webpage with HTML tags ~13min
+    - Method 2 • [Videos 8.2 and 8.4](https://thecodingtrain.com/Tutorials/8-html-css-dom/) on creating HTML elements with p5 ~20min
+    - (OPTIONAL) [Videos 8.3 and 8.5-8.10](https://thecodingtrain.com/Tutorials/8-html-css-dom/) for more on HTML and CSS with p5 ~1hr 45min
