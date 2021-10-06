@@ -36,6 +36,7 @@
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
    * vesper guo -- [vesper's blog](http://vesper-guo.com/2021/10/05/icm-week5/), [sketch](https://editor.p5js.org/vesperguo/sketches/Fz-6U0qQC) 
+   * Josephine Wang -- [Cook,Eat,Repeat](https://editor.p5js.org/josephinewang/sketches/xCZR45xAz)
 
 ***
 
