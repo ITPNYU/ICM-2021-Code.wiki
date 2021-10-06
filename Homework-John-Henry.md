@@ -273,5 +273,45 @@ Array of object literal with properties x and y.
 
 ## ☆ Week 5 Functions Objects Arrays
 
+**Resources:**
+- [Week 5 syllabus resources](https://github.com/jht1493/ICM-2021-Code-Remix/blob/master/weeks/05_functions.md)
+- [Week 6 syllabus resources](https://github.com/jht1493/ICM-2021-Code-Remix/blob/master/weeks/06_objects.md)
+
+- [Sketches from class](https://editor.p5js.org/jht1493/sketches)
+
+<!-- 
+https://editor.p5js.org/icm/sketches/BkBsybb5X
+sketch - A Snake Following the Mouse
+Array of object literal with properties x and y. 
+-->
+
+### [Week 5 Slides](https://docs.google.com/presentation/d/17oKuNx4a4V9cnf8MqBTZZumGIBwizR3EkV2XUL_w__Q/edit#slide=id.p)
+
+**Homework assignment due Tuesday, Oct 13, at 11:59pm:**
+
+### Exercises
+
+- Complete the Practice questions and Creative exercise [in this Week 5 Exercises document](https://docs.google.com/document/d/17ut_tDX2bzfmPakaF1vAdJ7-_IfEFs2I2a0o2ZGTY60/edit).
+
+- Submit links to post and sketches [in this form](https://forms.gle/rWdzzzH67NoGWAmm8).
+
+### (after exercises) Watch video tutorials ( ~114 min )
+
+* [video - 6.2 Writing a Class](https://thecodingtrain.com/beginners/p5js/6.2-classes.html) (~20 min)  
+
+* [video - 6.3 Constructor Arguments](https://thecodingtrain.com/beginners/p5js/6.3-constructor-arguments.html) (~8 min)
+
+* [video - 7.3 Arrays of objects](https://thecodingtrain.com/beginners/p5js/7.3-array-of-objects.html) (~15 min)
+
+* [video - 7.4 Mouse interaction with objects](https://thecodingtrain.com/beginners/p5js/7.4-mouse-interaction.html) (~15 min)
+
+* [video - 7.5 Removing objects from arrays](https://thecodingtrain.com/beginners/p5js/7.5-removing-objects-from-array.html) (~19 min)
+
+* [video - 7.6: Object Communication Part 1](https://thecodingtrain.com/beginners/p5js/7.6-object-communication-1.html) (~14 min)  
+
+* [video - 7.7: Object Communication Part 2](https://thecodingtrain.com/beginners/p5js/7.7-object-communication-2.html) (~19 min)  
+
+* [video - 6.4: Adding JavaScript Files in p5.js Web Editor](https://thecodingtrain.com/beginners/p5js/6.4-files-web-editor.html) (~6 min)
+
 ---
 ---
