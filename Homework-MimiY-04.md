@@ -37,6 +37,7 @@
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
    * Persia -- [10/06/2021 ICM](https://peixian-wu.com/10-06-2021-ICM), [week5](https://editor.p5js.org/1375625397/sketches/DhtimKU7w)
+   * Sarah -- [Refactoring code into functions](https://wp.nyu.edu/tischschoolofthearts-sarahelix/week-5-icm-functions/), [bubbles to backgammon and back 2.0](https://editor.p5js.org/sarahelix/sketches/gWDtnUxKx) 
 
 ***
 
