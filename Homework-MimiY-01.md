@@ -4,7 +4,7 @@
    * [Count columns](https://editor.p5js.org/mimi/sketches/hEOA0dHnG)
    * [Grid with hover effect](https://editor.p5js.org/mimi/sketches/TkLE0omxU)
    * [Every x-frames](https://editor.p5js.org/mimi/sketches/3jvjBDw6mi)
-   * [Checkerboard](https://editor.p5js.org/mimi/sketches/DluD3ax6t)
+   * [Checkerboard](https://editor.p5js.org/mimi/sketches/DluD3ax6t) | [MouseOver Checkerboard](https://editor.p5js.org/mimi/sketches/PqFUQxMZG)
    * [Bouncing ball with functions](https://editor.p5js.org/mimi/sketches/qDIt3CWyq)
    * [add) function](https://editor.p5js.org/mimi/sketches/a9ADDQ8U4)
 
