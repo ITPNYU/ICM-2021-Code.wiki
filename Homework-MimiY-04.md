@@ -53,7 +53,7 @@
    * Sammy -- [Week 5](https://sammy-ray-blog1.tumblr.com/post/664396192795508736/week-5-icm) , [Sketchidy](https://editor.p5js.org/swankynels/sketches/1zS30z1sC)
    * Sharan -- Blog 5([Blog 5](https://wordpress.com/page/sharanmohanadoss.wordpress.com/6)), (W.I.P) [Sketch](https://editor.p5js.org/sharandoss/sketches/vN9nwEDvm)  
    * Tuan -- [icm-w5](https://wp.nyu.edu/tuan/icm-w5/), [blue-polygons](https://editor.p5js.org/tuantinghuang/sketches/siuDGX99d) 
-***
+   * Lynn -- [icm-w5](https://editor.p5js.org/siyangBai/sketches/ptibaNzj4)
 
 ## Week 4
 * RESOURCES FROM CLASS:
