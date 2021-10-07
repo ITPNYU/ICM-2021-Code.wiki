@@ -246,7 +246,13 @@ functions, including rotation ~1hr
 **Examples:**
 - [Week 6 syllabus resources](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/06_objects.md)
 - 👉 [Week 6 remix of syllabus resources](https://github.com/jht1493/ICM-2021-Code-Remix/blob/master/weeks/06_objects.md) by John Henry  
-- p5 demos TBA
+- p5 demos
+  - [Random name generator updated again!](https://editor.p5js.org/enickles/sketches/tI4yo2PGT)
+  - [1 balloon object](https://editor.p5js.org/enickles/sketches/Ggt5tbmjC)
+  - [100 balloon objects](https://editor.p5js.org/enickles/sketches/SR9Cett2F)
+  - [Adding and removing ring objects](https://editor.p5js.org/enickles/sketches/0jaP9Klpb)
+  - [Adding and removing balloon objects](https://editor.p5js.org/enickles/sketches/MW0xZpFra)
+  - [Bouncing bar objects that cross paths](https://editor.p5js.org/enickles/sketches/lgShgXhqh)
 - Possible inspiration: [Arrels by Anna Carreras](https://feralfile.com/artworks/arrels-y0v?fromExhibition=social-codes-pcl) | [uneasy dream by Manolo Gamboa Naon](https://feralfile.com/artworks/uneasy-dream-asj?fromExhibition=social-codes-pcl) and [more work!](http://manoloide.com/) | [Cyber Forest by Lilian](https://showcase.p5js.org/#/2021-All/Cyber-Forest/) | [Delicate Boundaries by Chris Sugrue](https://csugrue.com/delicateboundaries/) |  [Keyfleas by Miles Hiroo Peyton](https://vimeo.com/151334392) | [Coding Train Coding Challenge #124: Flocking Simulation](https://www.youtube.com/watch?v=mhjuuHl6qHM) | [boxcard2d](https://www.youtube.com/watch?v=8z2eiV4Js24)
 
 **Homework assignment due Wednesday, Oct 13, at 11:59pm:**
