@@ -35,7 +35,7 @@
       * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
    - Lifei: In the last question of the worksheet, I try to use the function I created (assigned with variable coordination multiple times) in draw(), but they always overlapped no matter how I change the location or the size of the ball. I wonder why that is keep happeing.
    - Sarah: The syntax for defining a constructor a different in the videos and the books. I assume this is just a preference, but can you share if there are any pros and cons for using class Bubble () {} vs function Bubble () {} ?
-   - Tuan: I'm wondering why does [this](https://editor.p5js.org/tuantinghuang/sketches/bB3OV0Vhv) works but [this](https://editor.p5js.org/tuantinghuang/sketches/zI6abI0YZ) does not? (the only difference between these two codes is that I added a parameter for the latter one, and put the variable speed as the parameter)
+   - Tuan: I'm wondering why does [this](https://editor.p5js.org/tuantinghuang/sketches/bB3OV0Vhv) works but [this](https://editor.p5js.org/tuantinghuang/sketches/zI6abI0YZ) does not? (the only difference between these two sketches is that I added a parameter for the latter one, and put the variable speed as the parameter)
    - Tuan: Do all the variables declared in class have to be in the constructor and referred as this.__ ?
 
 #### Homework Links
@@ -52,7 +52,7 @@
    * Sophia -- [Week 5 Blog](https://virtualsophia.cargo.site/ICM-Week-5) , [Week 5 sketch](https://editor.p5js.org/sophiambaker/sketches/fuzcXXH0o)
    * Sammy -- [Week 5](https://sammy-ray-blog1.tumblr.com/post/664396192795508736/week-5-icm) , [Sketchidy](https://editor.p5js.org/swankynels/sketches/1zS30z1sC)
    * Sharan -- Blog 5([Blog 5](https://wordpress.com/page/sharanmohanadoss.wordpress.com/6)), (W.I.P) [Sketch](https://editor.p5js.org/sharandoss/sketches/vN9nwEDvm)  
-   * Tuan -- [icm-w5](https://wp.nyu.edu/tuan/icm-w5/), [blue-polygons](https://editor.p5js.org/tuantinghuang/sketches/siuDGX99d) 
+   * Tuan -- [icm w5](https://wp.nyu.edu/tuan/icm-w5/), [blue polygons](https://editor.p5js.org/tuantinghuang/sketches/siuDGX99d) 
 ***
 
 ## Week 4
