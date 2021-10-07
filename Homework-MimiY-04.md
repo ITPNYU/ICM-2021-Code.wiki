@@ -1,4 +1,3 @@
-## 6
 # Week 6
 * RESOURCES FROM CLASS
    * [Week 6 in the Syllabus](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/06_objects.md)
