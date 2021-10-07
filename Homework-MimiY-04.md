@@ -41,7 +41,7 @@
    * Doris -- [This week blog](https://yunqidong819.cargo.site/09-30-ICM),[week 5](https://editor.p5js.org/ddong819/sketches/4Q81jxcn8)
 * Gabe -- [Blog](https://wp.nyu.edu/gw_itp/icm-week-5-hw-functions/), [Week 5 Sketch](https://editor.p5js.org/gwarshaw/sketches/cOOonSFWL)
 * Erin -- [Week 5 Blog](https://erintao.com/Week5), [Week 5 re-design](https://editor.p5js.org/Erintao/sketches/ZFq5A-dkQ)
-
+* Yiting -- [Week 5 Design](https://editor.p5js.org/yz7720/sketches/ocgygsw5q)
 ***
 
 ## Week 4
