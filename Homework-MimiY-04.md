@@ -47,6 +47,7 @@
    * Chengbo -- [Week 5 Blog](https://github.com/Cb2116/Fall-2021-ICM-Sec.4/wiki/Week-5-Blog), [Week 5 Design](https://editor.p5js.org/chengboxing/sketches/3ivZbixpr)
    * Lifei -- [Blog](https://lifeiwang.com/introduction-to-computational-media/blog-post-week5), [Re-design](https://editor.p5js.org/lifeiwww/sketches/k51Mbw_Mw)
    * Xuan -- [week 5](https://editor.p5js.org/jh7679/sketches/itTiYdTBP)
+   * Sophia -- [week 5 assignment](https://editor.p5js.org/sophiambaker/sketches/fuzcXXH0o)
 ***
 
 ## Week 4
