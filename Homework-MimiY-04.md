@@ -48,6 +48,7 @@
    * Lifei -- [Blog](https://lifeiwang.com/introduction-to-computational-media/blog-post-week5), [Re-design](https://editor.p5js.org/lifeiwww/sketches/k51Mbw_Mw)
    * Xuan -- [week 5](https://editor.p5js.org/jh7679/sketches/itTiYdTBP)
    * Sophia -- [Week 5 Blog](https://virtualsophia.cargo.site/ICM-Week-5) , [Week 5 sketch](https://editor.p5js.org/sophiambaker/sketches/fuzcXXH0o)
+   * Sammy -- [Week 5](https://sammy-ray-blog1.tumblr.com/post/664396192795508736/week-5-icm) , [Sketchidy](https://editor.p5js.org/swankynels/sketches/1zS30z1sC)
 ***
 
 ## Week 4
