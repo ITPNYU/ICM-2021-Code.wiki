@@ -44,6 +44,7 @@
    * Yiting -- [Week 5 Design](https://editor.p5js.org/yz7720/sketches/ocgygsw5q)
    * Chengbo -- [Week 5 Design](https://editor.p5js.org/chengboxing/sketches/3ivZbixpr)
    * Lifei -- [Blog](https://lifeiwang.com/introduction-to-computational-media/blog-post-week5), [Re-design](https://editor.p5js.org/lifeiwww/sketches/k51Mbw_Mw)
+   * Xuan -- [week 5](https://editor.p5js.org/jh7679/sketches/itTiYdTBP)
 ***
 
 ## Week 4
