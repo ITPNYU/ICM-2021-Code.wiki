@@ -1,7 +1,7 @@
 ICM Section 06 • Meeting Thursdays 9:10AM - 11:40AM ET in Room 408
 
-- [Contact Ellen]()
-- [About Our Course]()
+- [Contact Ellen](https://github.com/ITPNYU/ICM-2021-Code/wiki/Homework-Ellen-06#contact-ellen)
+- [About Our Course](https://github.com/ITPNYU/ICM-2021-Code/wiki/Homework-Ellen-06#about-our-course)
 - [Week 1 • Sept 2 • Introduction and Drawing in p5.js (p5)](https://github.com/ITPNYU/ICM-2021-Code/wiki/Homework-Ellen-06#week-1--sept-2--introduction-and-drawing-in-p5js-p5)
 - [Week 2 • Sept 9 • Animation with Variables and Objects](https://github.com/ITPNYU/ICM-2021-Code/wiki/Homework-Ellen-06#week-2--sept-9--animation-with-variables-and-objects)
 - [Week 3 • Sept 16 • Interaction with Conditionals](https://github.com/ITPNYU/ICM-2021-Code/wiki/Homework-Ellen-06#week-3--sept-16--interaction-with-conditionals)
