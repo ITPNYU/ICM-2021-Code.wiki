@@ -43,7 +43,7 @@
    * Erin -- [Week 5 Blog](https://erintao.com/Week5), [Week 5 re-design](https://editor.p5js.org/Erintao/sketches/ZFq5A-dkQ)
    * Yiting -- [Week 5 Design](https://editor.p5js.org/yz7720/sketches/ocgygsw5q)
    * Chengbo -- [Week 5 Design](https://editor.p5js.org/chengboxing/sketches/3ivZbixpr)
-
+   * Lifei -- [Week 5 Blog](https://lifeiwang.com/introduction-to-computational-media/blog-post-week5), [Week 5 re-design](https://editor.p5js.org/lifeiwww/sketches/k51Mbw_Mw)
 ***
 
 ## Week 4
