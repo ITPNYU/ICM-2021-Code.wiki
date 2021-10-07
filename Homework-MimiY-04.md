@@ -40,7 +40,7 @@
    * Sarah -- [Refactoring code into functions](https://wp.nyu.edu/tischschoolofthearts-sarahelix/week-5-icm-functions/), [bubbles to backgammon and back 2.0](https://editor.p5js.org/sarahelix/sketches/gWDtnUxKx) 
    * Doris -- [This week blog](https://yunqidong819.cargo.site/09-30-ICM),[week 5](https://editor.p5js.org/ddong819/sketches/4Q81jxcn8)
 * Gabe -- [Blog](https://wp.nyu.edu/gw_itp/icm-week-5-hw-functions/), [Week 5 Sketch](https://editor.p5js.org/gwarshaw/sketches/cOOonSFWL)
-   * Erin -- [Week 5 Blog](https://erintao.com/Week5), [Week 5 re-design](https://editor.p5js.org/Erintao/sketches/ZFq5A-dkQ)
+* Erin -- [Week 5 Blog](https://erintao.com/Week5), [Week 5 re-design](https://editor.p5js.org/Erintao/sketches/ZFq5A-dkQ)
 
 ***
 
