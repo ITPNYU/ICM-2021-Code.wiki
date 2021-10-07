@@ -35,6 +35,8 @@
       * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
    - Lifei: In the last question of the worksheet, I try to use the function I created (assigned with variable coordination multiple times) in draw(), but they always overlapped no matter how I change the location or the size of the ball. I wonder why that is keep happeing.
    - Sarah: The syntax for defining a constructor a different in the videos and the books. I assume this is just a preference, but can you share if there are any pros and cons for using class Bubble () {} vs function Bubble () {} ?
+   - Tuan: I'm wondering why does [this](https://editor.p5js.org/tuantinghuang/sketches/bB3OV0Vhv) works but [this](https://editor.p5js.org/tuantinghuang/sketches/zI6abI0YZ) does not? (the only difference between these two codes is that I added a parameter for the latter one, and put the variable speed as the parameter)
+   - Tuan: Do all the variables declared in class have to be in the constructor and referred as this.__ ?
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
