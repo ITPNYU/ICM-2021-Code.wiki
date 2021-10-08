@@ -1,6 +1,11 @@
 # Week 6
 * RESOURCES FROM CLASS
    * [Week 6 in the Syllabus](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/06_objects.md)
+   * [bounce()](https://editor.p5js.org/mimi/sketches/-9HUvVYSc)
+   * [2 balls with 1 set of functions](https://editor.p5js.org/mimi/sketches/AkyaMhrJs)
+   * [Ball class](https://editor.p5js.org/mimi/sketches/EbnAt__Qu)
+   * [Array of balls](https://editor.p5js.org/mimi/sketches/puKxn4zCm)
+   * [arrays](https://editor.p5js.org/mimi/sketches/M5j2eqMs3)
 
 * TEST YOURSELF
    * Optional [Worksheet](https://docs.google.com/document/d/1NisDcJnKGH0L3rs3_ATCPeUoEheLI2N_NWGr8bzm9ag/edit?usp=sharing)
