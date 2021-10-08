@@ -5,7 +5,7 @@
    * [2 balls with 1 set of functions](https://editor.p5js.org/mimi/sketches/AkyaMhrJs)
    * [Ball class](https://editor.p5js.org/mimi/sketches/EbnAt__Qu)
    * [Array of balls](https://editor.p5js.org/mimi/sketches/puKxn4zCm)
-   * [arr []](https://editor.p5js.org/mimi/sketches/M5j2eqMs3)
+   * [Different ways to fill an array.](https://editor.p5js.org/mimi/sketches/M5j2eqMs3)
 
 * TEST YOURSELF
    * Optional [Worksheet](https://docs.google.com/document/d/1NisDcJnKGH0L3rs3_ATCPeUoEheLI2N_NWGr8bzm9ag/edit?usp=sharing)
