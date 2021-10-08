@@ -103,7 +103,7 @@ function draw() {
    * Doris -- [This week blog](https://yunqidong819.cargo.site/09-30-ICM),[week 5](https://editor.p5js.org/ddong819/sketches/4Q81jxcn8)
    * Gabe -- [Blog](https://wp.nyu.edu/gw_itp/icm-week-5-hw-functions/), [Week 5 Sketch](https://editor.p5js.org/gwarshaw/sketches/cOOonSFWL)
    * Erin -- [Week 5 Blog](https://erintao.com/Week5), [Week 5 re-design](https://editor.p5js.org/Erintao/sketches/ZFq5A-dkQ)
-   * Yiting -- [Week 5 Design](https://editor.p5js.org/yz7720/sketches/ocgygsw5q)
+   * Yiting -- [Blog](https://yz7720.wixsite.com/website/post/using-functions-to-create-eternity), [Week 5 Design](https://editor.p5js.org/yz7720/sketches/ocgygsw5q)
    * Chengbo -- [Week 5 Blog](https://github.com/Cb2116/Fall-2021-ICM-Sec.4/wiki/Week-5-Blog), [Week 5 Design](https://editor.p5js.org/chengboxing/sketches/3ivZbixpr)
    * Lifei -- [Blog](https://lifeiwang.com/introduction-to-computational-media/blog-post-week5), [Re-design](https://editor.p5js.org/lifeiwww/sketches/k51Mbw_Mw)
    * Xuan -- [week 5](https://editor.p5js.org/jh7679/sketches/itTiYdTBP)
