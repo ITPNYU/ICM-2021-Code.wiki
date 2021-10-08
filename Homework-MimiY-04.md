@@ -11,11 +11,13 @@
    * Optional [Worksheet](https://docs.google.com/document/d/1NisDcJnKGH0L3rs3_ATCPeUoEheLI2N_NWGr8bzm9ag/edit?usp=sharing)
 
 * DO: 
-   * Next week you will be presenting your own assignments. Time limit is 3 minutes. Focus on what's happening in your sketch computationally. Write out what you're going to say and prepare any diagrams that will help you explain what's going on. [See my demo video](https://drive.google.com/file/d/1AmhHdLk39jlOHPu3ZlvCUivD9soA58tx/view?usp=sharing) (It is much longer than the time you will have!)
+   * Next week you will be presenting your own assignments. Duration: 5 minutes. Focus on what's happening in your sketch computationally. Write out what you're going to say and prepare any diagrams that will help you explain what's going on. [See my demo video](https://drive.google.com/file/d/1AmhHdLk39jlOHPu3ZlvCUivD9soA58tx/view?usp=sharing) (It is much longer than the time you will have!)
       * Give yourself time to properly demo 1 aspect of your sketch. 
       * Explain 1 thing you learned in making your sketch.  Talk about what programming concept(s) you are using (e.g. objects and arrays, nested for loops, toggle logic, portable functions) 
       * Write down what you're going to say ahead of time. Prepare diagrams to help get your point across!
-   * WHAT TO DO:
+   * OPTIONS FOR WHAT TO DO:
+      * Mash up a couple of your past assignments. 
+      * Re-factor a past sketch and make it better.
       * Design a sketch that has lots of something (balls, sheep, eyes) using either arrays or arrays and objects.
       * IF you are already working with classes/objects and arrays:
          1. Re-organize / break-down your classes into the "smallest functional units" possible.
