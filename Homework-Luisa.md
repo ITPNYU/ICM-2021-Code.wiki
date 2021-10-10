@@ -6,7 +6,7 @@
   - [Week 2. Animation: Variables](#Week-2-Animation-Variables)
   - [Week 3. Interaction: Conditionals](#Week-3-Interaction-Conditionals)
   - [Week 4. Repetition: Loops](#Week-4-Repetition-Loops)
-  - [Week 5. Organization: Functions](#Week-5-Organiation-Functions)
+  - [Week 5. Organization: Functions](#Week-5-Organization-Functions)
 
 ## Homework Guidelines
 
