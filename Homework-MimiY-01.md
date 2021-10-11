@@ -39,7 +39,8 @@
    * Josephine Wang -- [Cook,Eat,Repeat](https://editor.p5js.org/josephinewang/sketches/xCZR45xAz)
    * Cat Dinh -- [sketch](https://editor.p5js.org/cdd8545/sketches/3JBVC1NH1)
    * Ruoxiao Sun -- [Week 5 HW sketch](https://editor.p5js.org/Mollysun99/sketches/8xbXCiV21), [Week 5 Blog](https://mangrove-ptarmigan-adb.notion.site/Week-5-Function-c096c591c6bf4b9e9ad87372907f4d2d)
-
+   * Oscar Durand -- [[Sketch]](https://editor.p5js.org/odurand13/sketches/zpf5KWSvJ) 
+[[Blog]](https://amazing-marimba-d5b.notion.site/Reorganizing-code-5a4b050f577345d0a618d1e4eeeca7c0)
 ***
 
 ## Week 4
