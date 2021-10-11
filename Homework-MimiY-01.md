@@ -38,6 +38,7 @@
    * vesper guo -- [vesper's blog](http://vesper-guo.com/2021/10/05/icm-week5/), [sketch](https://editor.p5js.org/vesperguo/sketches/Fz-6U0qQC) 
    * Josephine Wang -- [Cook,Eat,Repeat](https://editor.p5js.org/josephinewang/sketches/xCZR45xAz)
    * Cat Dinh -- [sketch](https://editor.p5js.org/cdd8545/sketches/3JBVC1NH1)
+   * Ruoxiao Sun -- [Week 5 HW sketch](https://editor.p5js.org/Mollysun99/sketches/8xbXCiV21), [Week 5 Blog]()
 
 ***
 
