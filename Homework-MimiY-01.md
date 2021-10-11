@@ -42,6 +42,7 @@
    * Oscar Durand -- [[Sketch]](https://editor.p5js.org/odurand13/sketches/zpf5KWSvJ) 
 [[Blog]](https://amazing-marimba-d5b.notion.site/Reorganizing-code-5a4b050f577345d0a618d1e4eeeca7c0)
    * Honglin Cai -- [sketch](https://editor.p5js.org/HonglinCai/sketches/CyvrGk4XK) [blog](https://honglincaiicm.blogspot.com/2021/10/week-5.html)
+   * Angel Mai -- [Week 5 - ICM](Link to Blog Post), [Sketch](https://editor.p5js.org/angelmai301/sketches/p4XhlfqmJ)
 ***
 
 ## Week 4
