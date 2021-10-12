@@ -220,7 +220,12 @@ A big part of learning at ITP is learning from each other. Share your work and i
 
 **Examples:**
 - [Week 5 syllabus resources](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/05_functions.md)
-- TBA
+- [Random name generator updated](https://editor.p5js.org/enickles/sketches/kfdgcK9We)
+- [Iterating through array values](https://editor.p5js.org/enickles/sketches/KOnDh96cM)
+- [The Great Balloon Race](https://editor.p5js.org/enickles/sketches/_NFv7fm6e)
+- [Refactored portrait](https://editor.p5js.org/enickles/sketches/56dv_1Yd2)
+- [RGB vs HSB vs HSL color modes](https://editor.p5js.org/enickles/sketches/3gwJkTOMk)
+- [HSB vs HSL color wheels](https://editor.p5js.org/enickles/sketches/Yig1zl6EK)
 
 **Homework assignment due Sunday, Oct 17, at 11:59pm:**
 - TEST YOURSELF • Complete the practice questions in [Week 5 Exercises](https://drive.google.com/drive/u/1/folders/1A9KlQlTVqH39NA6-7CAQOZaS0xMKnuAF).
