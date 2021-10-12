@@ -42,6 +42,7 @@ If you find yourself struggling, there are many forms of support at ITP:
 - [Need help asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
 
 # Class Outlines and Assignments
+All in-class notes are [here](https://docs.google.com/document/d/14j92cbKJuhFyXiNEZx6krtNJAlkc_vdnqU_n31f2zsc/edit#)
 ## Week 1. Introduction and Drawing
 
 * BEFORE CLASS:
