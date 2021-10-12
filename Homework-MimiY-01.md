@@ -45,7 +45,6 @@
    * Angel Mai -- [Week 5 - ICM](Link to Blog Post), [Sketch](https://editor.p5js.org/angelmai301/sketches/p4XhlfqmJ)
    * Yang Xu (Nunu) -- [Sketch](https://editor.p5js.org/nunuyangxu/sketches/r5wX9Di4H)
    * Shuchen Xu -- [Sketch](https://editor.p5js.org/sh00chen/sketches/vdK4wRmoY), [Blog](https://confused-bronze-9f9.notion.site/Week-5-Group-3f9a0113f87548698bc6c2aaa17aff5b)
-***
 
 ***
 
