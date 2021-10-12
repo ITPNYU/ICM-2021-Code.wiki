@@ -46,7 +46,6 @@
    * Yang Xu (Nunu) -- [Sketch](https://editor.p5js.org/nunuyangxu/sketches/abhuTpaOC)
    * Shuchen Xu -- [Sketch](https://editor.p5js.org/sh00chen/sketches/vdK4wRmoY), [Blog](https://confused-bronze-9f9.notion.site/Week-5-Group-3f9a0113f87548698bc6c2aaa17aff5b)
    * Coco Ma -- [Week 4 Sketch - My Ripped Jeans](https://editor.p5js.org/MidnightCo1/sketches/QMJDpGOxY),[Blog](https://wp.nyu.edu/tischschoolofthearts-cocom/2021/10/11/function/)
-
    * Tony Li -- [Week 5 Assignment](https://editor.p5js.org/tonyli/sketches/gWRkouNK1)
 
 ***
