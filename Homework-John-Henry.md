@@ -340,8 +340,12 @@ Array of object literal with properties x and y.
 - Method 1 • [Coding Train Video 8.1](https://thecodingtrain.com/Tutorials/8-html-css-dom/) on creating HTML elements on a webpage with HTML tags ~13min
 
 - Method 2 • [Videos 8.2 and 8.4](https://thecodingtrain.com/Tutorials/8-html-css-dom/) on creating HTML elements with p5 ~20min
-
+  - [More examples of creating HTML elements with p5](https://github.com/jht1493/ICM-2021-Code-Remix/blob/master/weeks/03_interaction.md#ex-35-revealing-the-invisible)
+  - [sketch - 3.5 circleX ui more](https://editor.p5js.org/jht1493/sketches/uGy4cEzbs)
+  -
+  
 - (OPTIONAL) [Videos 8.3 and 8.5-8.10](https://thecodingtrain.com/Tutorials/8-html-css-dom/) for more on HTML and CSS with p5 ~1hr 45min
+
 
 ---
 ---
