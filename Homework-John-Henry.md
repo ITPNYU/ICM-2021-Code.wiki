@@ -9,7 +9,7 @@ ICM Section 02 • Meeting Wednesday 6:40pm - 9:10pm ET in Room 410
 - [Week 3 Interaction: Conditionals](#-week-3-interaction-conditionals)
 - [Week 4 Repetition: Loops](#-week-4-repetition-loops)
 - [Week 5 Functions Objects Arrays](#-week-5-functions-objects-arrays)
-<!-- - [Week 6 More Functions Objects and Arrays](#-week-6-more-functions-objects-and-arrays) -->
+- [Week 6 Classes](#-week-6-classes)
 <!-- - [Week 7 The DOM](#-week-7-the-dom) -->
 
 <!-- 
@@ -269,7 +269,6 @@ Array of object literal with properties x and y.
   * [Optional re-mix exercises: object and arrays](https://github.com/jht1493/ICM-2021-Code-Remix/blob/master/weeks/06_objects.md#6-recap-explore-and-experiment---objects-and-arrays)
 
 ---
----
 
 ## ☆ Week 5 Functions Objects Arrays
 
@@ -287,7 +286,8 @@ Array of object literal with properties x and y.
 
 ### [Week 5 Slides](https://docs.google.com/presentation/d/17oKuNx4a4V9cnf8MqBTZZumGIBwizR3EkV2XUL_w__Q/edit#slide=id.p)
 
-**Homework assignment due Tuesday, Oct 13, at 11:59pm:**
+**Homework assignment due Tuesday, Oct 12, at 11:59pm:**
+**Correction was Oct 13**
 
 ### Exercises
 
@@ -312,6 +312,34 @@ Array of object literal with properties x and y.
 * [video - 7.7: Object Communication Part 2](https://thecodingtrain.com/beginners/p5js/7.7-object-communication-2.html) (~19 min)  
 
 * [video - 6.4: Adding JavaScript Files in p5.js Web Editor](https://thecodingtrain.com/beginners/p5js/6.4-files-web-editor.html) (~6 min)
+
+---
+---
+
+## ☆ Week 6 Classes
+
+**Resources:**
+- [Week 6 syllabus resources](https://github.com/jht1493/ICM-2021-Code-Remix/blob/master/weeks/06_objects.md)
+
+- [Sketches from class](https://editor.p5js.org/jht1493/sketches)
+
+### [Week 6 Slides](https://docs.google.com/presentation/d/1EffYkQPBzPgkyIElzcQViBZT4tw0AM0IKYQ1d5FiQ_E/edit#slide=id.p)
+
+**Homework assignment due Tuesday, Oct 19, at 11:59pm:**
+
+### Exercises
+
+- Complete the Practice questions and Creative exercise [in this Week 6 Exercises document](https://docs.google.com/document/d/1lCf0NF7x20j6qftxI9BL6Y1rNvTn2X8pz3WxA4hytOk/edit).
+
+- Submit links to post and sketches [in this form](https://forms.gle/rWdzzzH67NoGWAmm8).
+
+### (after exercises) Watch video tutorials
+
+- Method 1 • [Coding Train Video 8.1](https://thecodingtrain.com/Tutorials/8-html-css-dom/) on creating HTML elements on a webpage with HTML tags ~13min
+
+- Method 2 • [Videos 8.2 and 8.4](https://thecodingtrain.com/Tutorials/8-html-css-dom/) on creating HTML elements with p5 ~20min
+
+- (OPTIONAL) [Videos 8.3 and 8.5-8.10](https://thecodingtrain.com/Tutorials/8-html-css-dom/) for more on HTML and CSS with p5 ~1hr 45min
 
 ---
 ---
