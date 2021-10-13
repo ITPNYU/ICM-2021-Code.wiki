@@ -331,7 +331,7 @@ Array of object literal with properties x and y.
 
 ### Exercises
 
-- Complete the Practice questions and Creative exercise [in this Week 6 Exercises document](https://docs.google.com/document/d/1lCf0NF7x20j6qftxI9BL6Y1rNvTn2X8pz3WxA4hytOk/edit).
+- Complete the Practice questions and Creative exercise [in this Week 6 Exercises document](https://docs.google.com/document/d/1lCf0NF7x20j6qftxI9BL6Y1rNvTn2X8pz3WxA4hytOk/edit). Note the Creative exercise is a two week assignment.
 
 - Submit links to post and sketches [in this form](https://forms.gle/rWdzzzH67NoGWAmm8).
 
