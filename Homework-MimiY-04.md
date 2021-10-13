@@ -8,7 +8,7 @@
    * [Different ways to fill an array.](https://editor.p5js.org/mimi/sketches/M5j2eqMs3)
 
 * TEST YOURSELF
-   * Optional [Worksheet](https://docs.google.com/document/d/1NisDcJnKGH0L3rs3_ATCPeUoEheLI2N_NWGr8bzm9ag/edit?usp=sharing)
+   * Optional [Worksheet](https://docs.google.com/document/d/1NisDcJnKGH0L3rs3_ATCPeUoEheLI2N_NWGr8bzm9ag/edit?usp=sharing) - You can complete it for Week 8 if you'd like.
 
 * DO: 
    * Next week you will be presenting your own assignments. Duration: 5 minutes. Focus on what's happening in your sketch computationally. Write out what you're going to say and prepare any diagrams that will help you explain what's going on. [See my demo video](https://drive.google.com/file/d/1AmhHdLk39jlOHPu3ZlvCUivD9soA58tx/view?usp=sharing) (It is much longer than the time you will have!)
