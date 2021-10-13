@@ -321,6 +321,8 @@ Array of object literal with properties x and y.
 **Resources:**
 - [Week 6 syllabus resources](https://github.com/jht1493/ICM-2021-Code-Remix/blob/master/weeks/06_objects.md)
 
+- [many objects](https://github.com/jht1493/ICM-2021-Code-Remix/blob/master/weeks/06_objects.md#ex-61-many-objects)
+
 - [Sketches from class](https://editor.p5js.org/jht1493/sketches)
 
 ### [Week 6 Slides](https://docs.google.com/presentation/d/1EffYkQPBzPgkyIElzcQViBZT4tw0AM0IKYQ1d5FiQ_E/edit#slide=id.p)
