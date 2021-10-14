@@ -68,7 +68,7 @@ function draw() {
    * Sarah - [Week 6 blog post](https://wp.nyu.edu/tischschoolofthearts-sarahelix/week-6-icm-present-your-work/),[disco party](https://editor.p5js.org/sarahelix/sketches/KrzzfD1Yq)
    * Lifei -- [Blog](https://lifeiwang.com/introduction-to-computational-media/blog-post-week6), [WEEK 6](https://editor.p5js.org/lifeiwww/sketches/2n_kQUguC)
    * Sharan -- [Week 6 Blog](https://sharanmohanadoss.wordpress.com/blog/) [Collect the Ball Game](https://editor.p5js.org/sharandoss/sketches/OQ2Rc58hH)
-   *  -- [Addison Worthington] [DVD bounce](https://editor.p5js.org/AddisonWorthington/sketches/zp6FvJLsK) 
+   * Addison Worthington -- [DVD bounce](https://editor.p5js.org/AddisonWorthington/sketches/zp6FvJLsK) 
 ***
  
 
