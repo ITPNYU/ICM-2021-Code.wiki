@@ -68,9 +68,9 @@ function draw() {
    * Sarah - [Week 6 blog post](https://wp.nyu.edu/tischschoolofthearts-sarahelix/week-6-icm-present-your-work/),[disco party](https://editor.p5js.org/sarahelix/sketches/KrzzfD1Yq)
    * Lifei -- [Blog](https://lifeiwang.com/introduction-to-computational-media/blog-post-week6), [WEEK 6](https://editor.p5js.org/lifeiwww/sketches/2n_kQUguC)
    * Sharan -- [Week 6 Blog](https://sharanmohanadoss.wordpress.com/blog/) [Collect the Ball Game](https://editor.p5js.org/sharandoss/sketches/OQ2Rc58hH)
-   * Dorris -- [icm-w6](https://editor.p5js.org/ddong819/sketches/qmZfiqUHB)
-
 ***
+ *  -- [Addison Worthington] [DVD bounce](https://editor.p5js.org/AddisonWorthington/sketches/zp6FvJLsK) 
+
 
 ## Week 5
 * RESOURCES FROM CLASS:
@@ -127,6 +127,7 @@ function draw() {
    * Tuan -- [icm-w5](https://wp.nyu.edu/tuan/icm-w5/), [blue-polygons](https://editor.p5js.org/tuantinghuang/sketches/siuDGX99d) 
    * Lynn -- [icm-w5](https://editor.p5js.org/siyangBai/sketches/ptibaNzj4)
    * Addison -- [Scary Scopes and Objectionable Objects](https://itpandmeaddisonworthington.wordpress.com/2021/10/07/icm-week-5-scary-scopes-and-objectionable-objects/), [Bouncing DVD class](https://editor.p5js.org/AddisonWorthington/sketches/bi5V6yYhg)
+   * Dorris -- [icm-w5](https://editor.p5js.org/ddong819/sketches/qmZfiqUHB)
 
 ## Week 4
 * RESOURCES FROM CLASS:
