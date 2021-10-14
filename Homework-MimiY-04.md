@@ -62,7 +62,7 @@ function draw() {
    * Gabe -- [Week 6 Blog](https://wp.nyu.edu/gw_itp/icm-week-6-project-pigs-can-fly/), [Pigs CAN Fly (if abducted by aliens)](https://editor.p5js.org/gwarshaw/sketches/FVj2X0AkX)
    * Yiting -- [Blog](https://yz7720.wixsite.com/website/post/eternity-version-2-0), [ETERNITY Version 2.0](https://editor.p5js.org/yz7720/sketches/CDSXJPtOr)
    * Xuan -- [Blog](https://jh7679.wixsite.com/my-site/mid-term), [midterm project](https://editor.p5js.org/jh7679/sketches/VVRoKsRA4)
-   * Erin -- [Week 6 zooming faces](https://editor.p5js.org/Erintao/sketches/b63bi8tld)
+   * Erin -- [Week 6 zooming faces](https://editor.p5js.org/Erintao/sketches/b63bi8tld),[Week 6 zooming faces ver.1](https://editor.p5js.org/Erintao/sketches/PINrCWmoy)
    * Chengbo -- [Week 6 Blog](https://github.com/Cb2116/Fall-2021-ICM-Sec.4/wiki/Week-6-Blog), [Week 6 Design](https://editor.p5js.org/chengboxing/sketches/2bMUJ09q4)
    * Lynn -- [Blog](https://siyangbai.wixsite.com/website/icm-week-1-copy), [WEEK 6](https://editor.p5js.org/siyangBai/sketches/ti-5nGgDcu)
    * Sarah - [Week 6 blog post](https://wp.nyu.edu/tischschoolofthearts-sarahelix/week-6-icm-present-your-work/),[disco party](https://editor.p5js.org/sarahelix/sketches/KrzzfD1Yq)
