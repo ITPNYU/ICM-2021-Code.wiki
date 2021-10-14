@@ -67,6 +67,7 @@ function draw() {
    * Lynn -- [Blog](https://siyangbai.wixsite.com/website/icm-week-1-copy), [WEEK 6](https://editor.p5js.org/siyangBai/sketches/ti-5nGgDcu)
    * Sarah - [disco party](https://editor.p5js.org/sarahelix/sketches/KrzzfD1Yq)
    * Lifei -- [Blog](https://lifeiwang.com/introduction-to-computational-media/blog-post-week6), [WEEK 6](https://editor.p5js.org/lifeiwww/sketches/2n_kQUguC)
+   * Sharan -- [Week 6 Blog](https://sharanmohanadoss.wordpress.com/blog/) [Collect the Ball Game](https://editor.p5js.org/sharandoss/sketches/OQ2Rc58hH)
 ***
 
 ## Week 5
