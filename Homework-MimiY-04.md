@@ -69,6 +69,8 @@ function draw() {
    * Lifei -- [Blog](https://lifeiwang.com/introduction-to-computational-media/blog-post-week6), [WEEK 6](https://editor.p5js.org/lifeiwww/sketches/2n_kQUguC)
    * Sharan -- [Week 6 Blog](https://sharanmohanadoss.wordpress.com/blog/) [Collect the Ball Game](https://editor.p5js.org/sharandoss/sketches/OQ2Rc58hH)
    * Addison Worthington -- [DVD bounce](https://editor.p5js.org/AddisonWorthington/sketches/zp6FvJLsK) 
+   * Dorris -- [icm-w6](https://editor.p5js.org/ddong819/sketches/qmZfiqUHB)
+
 ***
  
 
