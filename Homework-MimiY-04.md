@@ -66,6 +66,7 @@ function draw() {
    * Chengbo -- [Week 6 Design](https://editor.p5js.org/chengboxing/sketches/2bMUJ09q4)
    * Lynn -- [Blog](https://siyangbai.wixsite.com/website/icm-week-1-copy), [WEEK 6](https://editor.p5js.org/siyangBai/sketches/Xk6VmH8hy)
    * Sarah - [disco party](https://editor.p5js.org/sarahelix/sketches/KrzzfD1Yq)
+   * Lifei -- [Blog](https://lifeiwang.com/introduction-to-computational-media/blog-post-week6), [WEEK 6](https://editor.p5js.org/lifeiwww/sketches/2n_kQUguC)
 ***
 
 ## Week 5
