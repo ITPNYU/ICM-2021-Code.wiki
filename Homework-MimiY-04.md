@@ -63,6 +63,7 @@ function draw() {
    * Yiting -- [Blog](https://yz7720.wixsite.com/website/post/eternity-version-2-0), [ETERNITY Version 2.0](https://editor.p5js.org/yz7720/sketches/CDSXJPtOr)
    * Xuan -- [Blog](https://jh7679.wixsite.com/my-site/mid-term), [midterm project](https://editor.p5js.org/jh7679/sketches/VVRoKsRA4)
    * Erin -- [Week 6 zooming faces](https://editor.p5js.org/Erintao/sketches/b63bi8tld)
+   * Chengbo -- [Week 6 Design](https://editor.p5js.org/chengboxing/sketches/2bMUJ09q4)
 
 ***
 
