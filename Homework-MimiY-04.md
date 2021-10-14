@@ -58,7 +58,7 @@ function draw() {
    * Persia -- [mideterm](https://editor.p5js.org/1375625397/sketches/gDKO8OdrW)
    * Sammy -- [Walking Through This Thing](https://sammy-ray-blog1.tumblr.com/post/664871246515879936/icm-midterm-week-6-skullduggery), [Skullduggery Midterm](https://editor.p5js.org/swankynels/sketches/oxD8WN9fW) -- Some Code is Beyond me, but I at least know what it is that's beyond me??
    * Tuan -- [icm-w6](https://wp.nyu.edu/tuan/icm-w6/), [6.00](https://editor.p5js.org/tuantinghuang/sketches/GfC41WWgk)
-   * Sophia -- [Week 6 Project](https://editor.p5js.org/sophiambaker/sketches/NZXQsjg5w), [Week 6 Blog](https://virtualsophia.cargo.site/ICM-week-6)
+   * Sophia -- [Wk6 Blog](https://virtualsophia.cargo.site/ICM-week-6) , [Wk6 Project](https://editor.p5js.org/sophiambaker/sketches/NZXQsjg5w)
 
 
 ***
