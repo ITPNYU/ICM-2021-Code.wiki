@@ -59,7 +59,7 @@ function draw() {
    * Sammy -- [Walking Through This Thing](https://sammy-ray-blog1.tumblr.com/post/664871246515879936/icm-midterm-week-6-skullduggery), [Skullduggery Midterm](https://editor.p5js.org/swankynels/sketches/oxD8WN9fW) -- Some Code is Beyond me, but I at least know what it is that's beyond me??
    * Tuan -- [icm-w6](https://wp.nyu.edu/tuan/icm-w6/), [6.00](https://editor.p5js.org/tuantinghuang/sketches/GfC41WWgk)
    * Sophia -- [Wk6 Blog](https://virtualsophia.cargo.site/ICM-week-6) , [Wk6 Project](https://editor.p5js.org/sophiambaker/sketches/NZXQsjg5w)
-* Gabe -- [Week 6 Blog](https://wp.nyu.edu/gw_itp/icm-week-6-project-pigs-can-fly/), [Pigs CAN Fly (if abducted by aliens)](https://editor.p5js.org/gwarshaw/sketches/FVj2X0AkX)
+   * Gabe -- [Week 6 Blog](https://wp.nyu.edu/gw_itp/icm-week-6-project-pigs-can-fly/), [Pigs CAN Fly (if abducted by aliens)](https://editor.p5js.org/gwarshaw/sketches/FVj2X0AkX)
 
 
 ***
