@@ -64,7 +64,7 @@ function draw() {
    * Xuan -- [Blog](https://jh7679.wixsite.com/my-site/mid-term), [midterm project](https://editor.p5js.org/jh7679/sketches/VVRoKsRA4)
    * Erin -- [Week 6 zooming faces](https://editor.p5js.org/Erintao/sketches/b63bi8tld)
    * Chengbo -- [Week 6 Design](https://editor.p5js.org/chengboxing/sketches/2bMUJ09q4)
-
+   * Lynn -- [Blog](https://siyangbai.wixsite.com/website/icm-week-1-copy), [WEEK 6](https://editor.p5js.org/siyangBai/sketches/Xk6VmH8hy)
 ***
 
 ## Week 5
