@@ -61,7 +61,7 @@ function draw() {
    * Sophia -- [Wk6 Blog](https://virtualsophia.cargo.site/ICM-week-6) , [Wk6 Project](https://editor.p5js.org/sophiambaker/sketches/NZXQsjg5w)
    * Gabe -- [Week 6 Blog](https://wp.nyu.edu/gw_itp/icm-week-6-project-pigs-can-fly/), [Pigs CAN Fly (if abducted by aliens)](https://editor.p5js.org/gwarshaw/sketches/FVj2X0AkX)
    * Yiting -- [Blog](https://yz7720.wixsite.com/website/post/eternity-version-2-0), [ETERNITY Version 2.0](https://editor.p5js.org/yz7720/sketches/CDSXJPtOr)
-
+   * Xuan -- [Blog](https://jh7679.wixsite.com/my-site/mid-term), [midterm project](https://editor.p5js.org/jh7679/sketches/VVRoKsRA4)
 
 ***
 
