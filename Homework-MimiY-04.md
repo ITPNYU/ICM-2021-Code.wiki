@@ -65,7 +65,7 @@ function draw() {
    * Erin -- [Week 6 zooming faces](https://editor.p5js.org/Erintao/sketches/b63bi8tld)
    * Chengbo -- [Week 6 Blog](https://github.com/Cb2116/Fall-2021-ICM-Sec.4/wiki/Week-6-Blog), [Week 6 Design](https://editor.p5js.org/chengboxing/sketches/2bMUJ09q4)
    * Lynn -- [Blog](https://siyangbai.wixsite.com/website/icm-week-1-copy), [WEEK 6](https://editor.p5js.org/siyangBai/sketches/ti-5nGgDcu)
-   * Sarah - [disco party](https://editor.p5js.org/sarahelix/sketches/KrzzfD1Yq)
+   * Sarah - [Week 6 blog post](https://wp.nyu.edu/tischschoolofthearts-sarahelix/week-6-icm-present-your-work/),[disco party](https://editor.p5js.org/sarahelix/sketches/KrzzfD1Yq)
    * Lifei -- [Blog](https://lifeiwang.com/introduction-to-computational-media/blog-post-week6), [WEEK 6](https://editor.p5js.org/lifeiwww/sketches/2n_kQUguC)
    * Sharan -- [Week 6 Blog](https://sharanmohanadoss.wordpress.com/blog/) [Collect the Ball Game](https://editor.p5js.org/sharandoss/sketches/OQ2Rc58hH)
 ***
