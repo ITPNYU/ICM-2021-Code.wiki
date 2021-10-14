@@ -285,12 +285,17 @@ functions, including rotation ~1hr
   - [Introduction to the DOM](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction)
   - [HTML Elements Reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Element) (a list of all possible tags)
   - [Intro to CSS](https://developer.mozilla.org/en-US/docs/Glossary/CSS)
-- p5 demos TBA
+- [Best Website Ever v1](https://editor.p5js.org/enickles/sketches/xepuLLuQM) (HTML elements added with tags)
+- [Best Website Ever v2](https://editor.p5js.org/enickles/sketches/Mo528psXY) (HTML elments added with JavaScript (p5))
+- [Best Website Ever v3](https://editor.p5js.org/enickles/sketches/o5bJq7fMq) (CSS separated into style.css)
+- DOM elements with p5:
+  - [Just a button](https://editor.p5js.org/enickles/sketches/eENJSaEfL)
+  - [Text input, button, slider](https://editor.p5js.org/enickles/sketches/Kj95opSR_)
 
 **Homework assignment due Wednesday, Oct 20, at 11:59pm:**
 - TEST YOURSELF • Complete the practice questions in [Week 7 Exercises](https://drive.google.com/drive/u/0/folders/1wGaH-vVyCOb7g1at6EEAXJnE08uL0jIQ).
 - POST • Write a short blog post reflecting on this week's practice questions and the topics from the first half of the semester:
-    - About what do you feel confident?
+    - What do you feel confident about?
     - What would you like to practice more?
     - Is there anything else that you would like to learn more about, including and beyond our weekly topics so far? 
     - Submit your post in [Week 7 Exercises](https://drive.google.com/drive/u/0/folders/1wGaH-vVyCOb7g1at6EEAXJnE08uL0jIQ).
