@@ -197,7 +197,7 @@ function draw() {
    *  Sharan - [Week 4 Blog ](https://sharanmohanadoss.wordpress.com/blog/) [Random Ball Colors ](https://editor.p5js.org/sharandoss/sketches/uuuToLRuM) 
    * Erin -- [Week 4 Blog](https://erintao.com/Week4), [Week 4 Design](https://editor.p5js.org/Erintao/sketches/GoLW-d012)
    * Siyang -- [Week 4 Blog](https://siyangbai.wixsite.com/website/icm-week-1-copy), [Night of Manhattan](https://editor.p5js.org/siyangBai/sketches/8BJ4hG6qQ)
-   * Addison -- [Week 4 Blog](https://itpandmeaddisonworthington.wordpress.com/2021/09/30/week-4-icm-checking-in-on-checkers/), -- Project WIP
+   * Addison -- [Week 4 Blog](https://itpandmeaddisonworthington.wordpress.com/2021/09/30/week-4-icm-checking-in-on-checkers/), -- [Drop Ball game (Sharan/Addison)](https://editor.p5js.org/AddisonWorthington/sketches/CWz5qrgJR)
 
 ***
 
@@ -241,9 +241,10 @@ function draw() {
  [Erin's portrait 3.0](https://editor.p5js.org/Erintao/sketches/8T5HCXsE_)
    * Erin -- [Week 3 Blog](https://erintao.com/Week3)- [catch the ball](https://editor.p5js.org/Erintao/sketches/6tanTqifr),[Erin's portrait 3.0](https://editor.p5js.org/Erintao/sketches/8T5HCXsE_)
    * Sammy -- [Bloggidy](https://sammy-ray-blog1.tumblr.com/post/663124861354393600/icm-week-3-collab-project-ft-gabe) - [And The Crowd Goes Wild w/ Gabe](https://editor.p5js.org/swankynels/sketches/j-wGjx9bK)
- * Addison -- [Week 3 Blog](https://itpandmeaddisonworthington.wordpress.com/2021/09/23/week-3-icm-no-ifs-nands-or-bools/), - No project to show this week.
+ * Addison -- [Week 3 Blog](https://itpandmeaddisonworthington.wordpress.com/2021/09/23/week-3-icm-no-ifs-nands-or-bools/), - [Drop Ball game (Sharan/Addison)](https://editor.p5js.org/AddisonWorthington/sketches/CWz5qrgJR).
  * Siyang -- [blog haven't finished yet][The Opposite action](https://editor.p5js.org/siyangBai/sketches/11b9T0C7B)
  * Sophia -- [Week 3 Blog](https://virtualsophia.cargo.site/ICM-Week-3) not finished, [Turn the light on](https://editor.p5js.org/lifeiwww/sketches/ydbMtDfuO)
+* Sharan -- [Drop Ball game (Sharan/Addison)](https://editor.p5js.org/AddisonWorthington/sketches/CWz5qrgJR).
 
 # Week 2
 
