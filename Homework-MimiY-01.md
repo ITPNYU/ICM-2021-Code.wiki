@@ -59,7 +59,7 @@ function draw() {
    * Cat Dinh - [Midterm](https://editor.p5js.org/cdd8545/sketches/3JBVC1NH1)
    * vesper guo - [midterm](https://editor.p5js.org/vesperguo/sketches/ky5cjjPBr), [blog](http://vesper-guo.com/2021/10/12/icm-week6/)
    * Oscar Durand [[Midterm]](https://editor.p5js.org/odurand13/sketches/bdKbxkZXD)[[Blog]](https://amazing-marimba-d5b.notion.site/Midterm-Watchful-Eye-b601c0facba248ae8e55597896168c8d)
-
+   * Yang Xu (Nunu) - [Midterm](https://editor.p5js.org/nunuyangxu/sketches/4dfIRZju6)
 
 ***
 
