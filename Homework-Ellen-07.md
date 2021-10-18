@@ -253,7 +253,17 @@ A big part of learning at ITP is learning from each other. Share your work and i
 **Examples:**
 - [Week 6 syllabus resources](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/06_objects.md)
 - 👉 [Week 6 remix of syllabus resources](https://github.com/jht1493/ICM-2021-Code-Remix/blob/master/weeks/06_objects.md) by John Henry  
-- p5 demos TBA
+- p5 demos:
+  - [Random name generator updated again!](https://editor.p5js.org/enickles/sketches/gmkzh7oKK)
+  - [1 balloon object](https://editor.p5js.org/enickles/sketches/AgDCe_uJSp)
+  - [77 balloon objects](https://editor.p5js.org/enickles/sketches/hWZl7UOOz)
+  - [Manually adding and auto-removing ring objects](https://editor.p5js.org/enickles/sketches/3iMx9tljC)
+  - [Manually adding and auto-removing balloon objects](https://editor.p5js.org/enickles/sketches/RIpzRW1rm)
+  - [Bouncing bar objects that cross paths](https://editor.p5js.org/enickles/sketches/zUdjnLYBX)
+- Additional resources:
+  - [Coding Train Video 7.8](https://www.youtube.com/watch?v=i2C1hrJMwz0&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) on adding images to objects 17min
+  - [Nature of Code Video 3.4: Polar Coordinates](https://thecodingtrain.com/learning/nature-of-code/) (don't worry about the vectors) ~17min 
+  - [Nature of Code Video 5.7: Path Following](https://thecodingtrain.com/learning/nature-of-code/) (This material is about mid-way through the Nature of Code course, and it would be useful to watch the preceding videos for context.) on ~16 min
 - Possible inspiration: [Arrels by Anna Carreras](https://feralfile.com/artworks/arrels-y0v?fromExhibition=social-codes-pcl) | [uneasy dream by Manolo Gamboa Naon](https://feralfile.com/artworks/uneasy-dream-asj?fromExhibition=social-codes-pcl) and [more work!](http://manoloide.com/) | [Cyber Forest by Lilian](https://showcase.p5js.org/#/2021-All/Cyber-Forest/) | [Delicate Boundaries by Chris Sugrue](https://csugrue.com/delicateboundaries/) |  [Keyfleas by Miles Hiroo Peyton](https://vimeo.com/151334392) | [Coding Train Coding Challenge #124: Flocking Simulation](https://www.youtube.com/watch?v=mhjuuHl6qHM) | [boxcard2d](https://www.youtube.com/watch?v=8z2eiV4Js24)
 
 **Homework assignment due Sunday, Oct 24, at 11:59pm:**
