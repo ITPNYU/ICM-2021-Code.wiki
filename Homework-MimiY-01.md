@@ -4,7 +4,7 @@
    - [createInput() and createButton()](https://editor.p5js.org/icm4.0/sketches/sYwIMMJmP)
 
 #### TEST YOURSELF
-   * [Complete worksheet](https://docs.google.com/document/d/1OEA4wfko5IXrecVuMgFVR0BKr60YxnYEnVxiez3yzqo/edit?usp=sharing) and also [complete last week's worksheet](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/06_objects.md) if you haven't already.
+   * [Complete worksheet](https://docs.google.com/document/d/1OEA4wfko5IXrecVuMgFVR0BKr60YxnYEnVxiez3yzqo/edit?usp=sharing) and also [complete last week's worksheet](https://docs.google.com/document/d/1hIxD_UMMO1BvqCe8dZG_z9EjYfCmKQENAmSn0bZwTKs/edit?usp=sharing) if you haven't already.
 
 #### ASK
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
