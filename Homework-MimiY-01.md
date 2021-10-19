@@ -66,6 +66,7 @@ function draw() {
    * Shuchen Xu -- [Wk6_Blog](https://confused-bronze-9f9.notion.site/Week-6-Project-5131bd7f5f4340ed82d724e1bbf28c32) , [Wk6_Project](https://editor.p5js.org/sh00chen/sketches/OXez_77GM)
 
    * Shanshan Bai --[cubelife](https://editor.p5js.org/baiss33/sketches/gLh5HklrY)
+   * Coco Ma -- [Week 6 - ICM](https://editor.p5js.org/MidnightCo1/sketches/B98Kth8qs)
 
 ***
 
