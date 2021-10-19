@@ -67,6 +67,7 @@ function draw() {
 
    * Shanshan Bai --[cubelife](https://editor.p5js.org/baiss33/sketches/gLh5HklrY)
    * Coco Ma -- [Week 6 - ICM](https://editor.p5js.org/MidnightCo1/sketches/B98Kth8qs)
+   * Nana Liao -- [ICM_Week_6](https://editor.p5js.org/cl4304/sketches/DHoKsafWR)
 
 ***
 
