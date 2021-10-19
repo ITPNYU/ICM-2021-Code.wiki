@@ -56,7 +56,7 @@ function draw() {
 * Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Josephine Wang -- [ICM Midterm Assignment Week 6](https://pw2257.wixsite.com/website/post/icm-midterm-assignment-week-6), [Trees](https://editor.p5js.org/josephinewang/sketches/QEVQYrPZK)
-   * Cat Dinh - [Midterm](https://editor.p5js.org/cdd8545/sketches/3JBVC1NH1)
+   * Cat Dinh - [Blog](https://necessary-bedbug-b49.notion.site/Midterm-7f165a6105a44763b897f6930dad1e1c),[Midterm](https://editor.p5js.org/cdd8545/sketches/3JBVC1NH1)
    * vesper guo - [midterm](https://editor.p5js.org/vesperguo/sketches/ky5cjjPBr), [blog](http://vesper-guo.com/2021/10/12/icm-week6/)
    * Oscar Durand [[Midterm]](https://editor.p5js.org/odurand13/sketches/bdKbxkZXD)[[Blog]](https://amazing-marimba-d5b.notion.site/Midterm-Watchful-Eye-b601c0facba248ae8e55597896168c8d)
    * Yang Xu (Nunu) - [Midterm](https://editor.p5js.org/nunuyangxu/sketches/Fx3oK3xqV), [blog](https://www.nunuxu.com/post/icm-midterm)
