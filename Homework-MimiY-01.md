@@ -60,7 +60,7 @@ function draw() {
    * vesper guo - [midterm](https://editor.p5js.org/vesperguo/sketches/ky5cjjPBr), [blog](http://vesper-guo.com/2021/10/12/icm-week6/)
    * Oscar Durand [[Midterm]](https://editor.p5js.org/odurand13/sketches/bdKbxkZXD)[[Blog]](https://amazing-marimba-d5b.notion.site/Midterm-Watchful-Eye-b601c0facba248ae8e55597896168c8d)
    * Yang Xu (Nunu) - [Midterm](https://editor.p5js.org/nunuyangxu/sketches/4dfIRZju6)
-   * Ruoxiao Sun - [Midterm](), [Midterm Blog]()
+   * Ruoxiao Sun - [Midterm Ink Painting](https://editor.p5js.org/Mollysun99/sketches/ZcdNjBa2T), [Midterm Blog]()
    * Honglin Cai- [midterm](https://editor.p5js.org/HonglinCai/sketches/Zwen44GzY), [Blog](https://honglincaiicm.blogspot.com/2021/10/week-6-presentation.html)
    * Angel Mai -- [Week 6 - ICM](https://angel-mai.com/2021/10/18/week-6-icm-midterm/), [Midterm Sketch](https://editor.p5js.org/angelmai301/sketches/KyRMhUnoB)
 
