@@ -61,7 +61,7 @@ function draw() {
    * Oscar Durand [[Midterm]](https://editor.p5js.org/odurand13/sketches/bdKbxkZXD)[[Blog]](https://amazing-marimba-d5b.notion.site/Midterm-Watchful-Eye-b601c0facba248ae8e55597896168c8d)
    * Yang Xu (Nunu) - [Midterm](https://editor.p5js.org/nunuyangxu/sketches/Fx3oK3xqV), [blog](https://www.nunuxu.com/post/icm-midterm)
    * Ruoxiao Sun - [Midterm Ink Painting](https://editor.p5js.org/Mollysun99/sketches/ZcdNjBa2T), [Midterm Blog](https://mangrove-ptarmigan-adb.notion.site/Week-6-Midterm-Presentation-6061b227884f45888bb9c5241afd45ac)
-   * Honglin Cai- [midterm](https://editor.p5js.org/HonglinCai/sketches/Zwen44GzY), [Blog](https://honglincaiicm.blogspot.com/2021/10/week-6-presentation.html)
+   * Honglin Cai- [midterm](https://editor.p5js.org/HonglinCai/sketches/Zwen44GzY), [test1](https://editor.p5js.org/HonglinCai/sketches/HndZk_BM2), [test2](https://editor.p5js.org/HonglinCai/sketches/Zwen44GzY)[Blog](https://honglincaiicm.blogspot.com/2021/10/week-6-presentation.html)
    * Angel Mai -- [Week 6 - ICM](https://angel-mai.com/2021/10/18/week-6-icm-midterm/), [Midterm Sketch](https://editor.p5js.org/angelmai301/sketches/KyRMhUnoB)
    * Shuchen Xu -- [Wk6_Blog](https://confused-bronze-9f9.notion.site/Week-6-Project-5131bd7f5f4340ed82d724e1bbf28c32) , [Wk6_Project](https://editor.p5js.org/sh00chen/sketches/OXez_77GM)
 
