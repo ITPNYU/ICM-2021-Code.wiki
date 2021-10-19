@@ -1,3 +1,24 @@
+## Week 7
+### RESOURCES FROM CLASS
+   - [The DOM](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/07_dom.md)
+   - [createInput() and createButton()](https://editor.p5js.org/icm4.0/sketches/sYwIMMJmP)
+
+#### TEST YOURSELF
+   * [Complete worksheet](https://docs.google.com/document/d/1OEA4wfko5IXrecVuMgFVR0BKr60YxnYEnVxiez3yzqo/edit?usp=sharing) and also [complete last week's worksheet](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/06_objects.md) if you haven't already.
+
+#### ASK
+   * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+
+#### Questions ([example questions](Example-Questions))
+   - Your questions here
+
+### READ / WATCH
+   - [Videos: Images/Video 11.1-11.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) - Focus on videos 11.1 and 11.3
+   - Chapter 7 in Getting Started with P5.js through Ex 7-9 | [Code](https://github.com/lmccart/gswp5.js-code/tree/master/07_Media)
+   - [Full Resources](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/01_pixels.md)
+
+***
+
 # Week 6
 * RESOURCES FROM CLASS
    * [Week 6 in the Syllabus](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/06_objects.md)
@@ -64,7 +85,6 @@ function draw() {
    * Honglin Cai- [midterm](https://editor.p5js.org/HonglinCai/sketches/Zwen44GzY), [test1](https://editor.p5js.org/HonglinCai/sketches/HndZk_BM2), [test2](https://editor.p5js.org/HonglinCai/sketches/Zwen44GzY)[Blog](https://honglincaiicm.blogspot.com/2021/10/week-6-presentation.html)
    * Angel Mai -- [Week 6 - ICM](https://angel-mai.com/2021/10/18/week-6-icm-midterm/), [Midterm Sketch](https://editor.p5js.org/angelmai301/sketches/KyRMhUnoB)
    * Shuchen Xu -- [Wk6_Blog](https://confused-bronze-9f9.notion.site/Week-6-Project-5131bd7f5f4340ed82d724e1bbf28c32) , [Wk6_Project](https://editor.p5js.org/sh00chen/sketches/OXez_77GM)
-
    * Shanshan Bai --[cubelife](https://editor.p5js.org/baiss33/sketches/gLh5HklrY)
    * Coco Ma -- [Week 6 - ICM](https://editor.p5js.org/MidnightCo1/sketches/B98Kth8qs)
    * Nana Liao -- [ICM_Week_6](https://editor.p5js.org/cl4304/sketches/DHoKsafWR)
