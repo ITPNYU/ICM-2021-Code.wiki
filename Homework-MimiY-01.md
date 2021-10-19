@@ -63,7 +63,7 @@ function draw() {
    * Ruoxiao Sun - [Midterm Ink Painting](https://editor.p5js.org/Mollysun99/sketches/ZcdNjBa2T), [Midterm Blog](https://mangrove-ptarmigan-adb.notion.site/Week-6-Midterm-Presentation-6061b227884f45888bb9c5241afd45ac)
    * Honglin Cai- [midterm](https://editor.p5js.org/HonglinCai/sketches/Zwen44GzY), [Blog](https://honglincaiicm.blogspot.com/2021/10/week-6-presentation.html)
    * Angel Mai -- [Week 6 - ICM](https://angel-mai.com/2021/10/18/week-6-icm-midterm/), [Midterm Sketch](https://editor.p5js.org/angelmai301/sketches/KyRMhUnoB)
-   * Shuchen Xu - [Project](https://editor.p5js.org/sh00chen/sketches/OXez_77GM)
+   * Shuchen Xu -- [Wk6_Project](https://editor.p5js.org/sh00chen/sketches/OXez_77GM)
 
 
 ***
