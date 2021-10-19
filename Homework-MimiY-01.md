@@ -62,6 +62,8 @@ function draw() {
    * Yang Xu (Nunu) - [Midterm](https://editor.p5js.org/nunuyangxu/sketches/4dfIRZju6)
    * Ruoxiao Sun - [Midterm](), [Midterm Blog]()
    * Honglin Cai- [midterm](https://editor.p5js.org/HonglinCai/sketches/Zwen44GzY), [Blog](https://honglincaiicm.blogspot.com/2021/10/week-6-presentation.html)
+   * Angel Mai -- [Week 6 - ICM](https://angel-mai.com/2021/10/18/week-6-icm-midterm/), [Midterm Sketch](https://editor.p5js.org/angelmai301/sketches/KyRMhUnoB)
+
 
 ***
 
