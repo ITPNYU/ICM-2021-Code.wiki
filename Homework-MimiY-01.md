@@ -61,6 +61,7 @@ function draw() {
    * Oscar Durand [[Midterm]](https://editor.p5js.org/odurand13/sketches/bdKbxkZXD)[[Blog]](https://amazing-marimba-d5b.notion.site/Midterm-Watchful-Eye-b601c0facba248ae8e55597896168c8d)
    * Yang Xu (Nunu) - [Midterm](https://editor.p5js.org/nunuyangxu/sketches/4dfIRZju6)
    * Ruoxiao Sun - [Midterm](), [Midterm Blog]()
+   * Honglin Cai- [midterm](https://editor.p5js.org/HonglinCai/sketches/Zwen44GzY), [Blog}. (https://www.blogger.com/u/2/blog/post/edit/6755774356347462674/188061782066352929)
 
 ***
 
