@@ -10,7 +10,7 @@ ICM Section 02 • Meeting Wednesday 6:40pm - 9:10pm ET in Room 410
 - [Week 4 Repetition: Loops](#-week-4-repetition-loops)
 - [Week 5 Functions Objects Arrays](#-week-5-functions-objects-arrays)
 - [Week 6 Classes](#-week-6-classes)
-<!-- - [Week 7 The DOM](#-week-7-the-dom) -->
+- [Week 7 The DOM and Review](#-week-7-the-dom-and-review)
 
 <!-- 
 https://docs.google.com/presentation/d/17oKuNx4a4V9cnf8MqBTZZumGIBwizR3EkV2XUL_w__Q/edit#slide=id.p
@@ -314,8 +314,6 @@ Array of object literal with properties x and y.
 * [video - 6.4: Adding JavaScript Files in p5.js Web Editor](https://thecodingtrain.com/beginners/p5js/6.4-files-web-editor.html) (~6 min)
 
 ---
----
-
 ## ☆ Week 6 Classes
 
 **Resources:**
@@ -345,6 +343,30 @@ Array of object literal with properties x and y.
   -
   
 - (OPTIONAL) [Videos 8.3 and 8.5-8.10](https://thecodingtrain.com/Tutorials/8-html-css-dom/) for more on HTML and CSS with p5 ~1hr 45min
+
+---
+---
+
+## ☆ Week 7 The DOM and Review
+
+**Resources:**
+- [Week 7 syllabus resources](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/07_dom.md)
+
+- [Sketches from class](https://editor.p5js.org/jht1493/sketches)
+
+### [Week 7 Slides](https://docs.google.com/presentation/d/1LOPQoYP8_JbbMCT5JS9Fn4SpA_2Oiag2ZHZ2l57RNWA/edit#slide=id.p)
+
+**Homework assignment due Tuesday, Oct 26, at 11:59pm:**
+
+### Exercises
+
+- Complete the Practice questions [in this Week 7 Exercises document](https://docs.google.com/document/d/11HIQH69v-oizzgc0XUbpwvlQDdwh0zgJjB70WAvu5ck/edit) 
+- Complete the Creative Exercise for the design you presented in class.
+
+
+- Submit links to post and sketches [in this form](https://forms.gle/rWdzzzH67NoGWAmm8).
+
+### (after exercises) Watch video tutorials
 
 
 ---
