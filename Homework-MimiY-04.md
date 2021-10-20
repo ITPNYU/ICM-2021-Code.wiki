@@ -151,7 +151,7 @@ function draw() {
    * Tuan -- [icm-w5](https://wp.nyu.edu/tuan/icm-w5/), [blue-polygons](https://editor.p5js.org/tuantinghuang/sketches/siuDGX99d) 
    * Lynn -- [icm-w5](https://editor.p5js.org/siyangBai/sketches/ptibaNzj4)
    * Addison -- [Scary Scopes and Objectionable Objects](https://itpandmeaddisonworthington.wordpress.com/2021/10/07/icm-week-5-scary-scopes-and-objectionable-objects/), [Bouncing DVD class](https://editor.p5js.org/AddisonWorthington/sketches/bi5V6yYhg)
-   * Dorris -- [icm-w5](https://editor.p5js.org/ddong819/sketches/qmZfiqUHB)
+  
 
 ## Week 4
 * RESOURCES FROM CLASS:
