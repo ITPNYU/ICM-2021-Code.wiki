@@ -366,8 +366,13 @@ Array of object literal with properties x and y.
 
 - Submit links to post and sketches [in this form](https://forms.gle/rWdzzzH67NoGWAmm8).
 
-### (after exercises) Watch video tutorials
+### (after exercises) Watch video tutorials (~40 min)
 
+- READ • Allison Parrish's [Media: Images](https://creative-coding.decontextualize.com/media/)
+- WATCH 
+  - [Coding Train Video on Uploading Media Files](https://www.youtube.com/watch?v=rO6M5hj0V-o) in the p5.js web editor
+  - [Video 7.8](https://www.youtube.com/watch?v=i2C1hrJMwz0&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) on adding images to objects
+  - [Video 11.3](https://www.youtube.com/watch?v=nMUMZ5YRxHI&list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig&index=4) on the pixel array 
 
 ---
 ---
