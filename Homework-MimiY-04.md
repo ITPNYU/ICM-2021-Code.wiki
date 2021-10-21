@@ -11,6 +11,9 @@
 
 #### Questions ([example questions](Example-Questions))
    - Your questions here
+   - Addison: Can you clarify the difference of "for (X of Y)" Vs the standard "for (let x = 0; x<= etc; x++)". I have been struggling with loops and getting weird results. 
+
+
 
 ### READ / WATCH
    - [Videos: Images/Video 11.1-11.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) - Focus on videos 11.1 and 11.3
