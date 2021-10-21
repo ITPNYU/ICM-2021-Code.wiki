@@ -372,7 +372,11 @@ Array of object literal with properties x and y.
 - WATCH 
   - [Coding Train Video on Uploading Media Files](https://www.youtube.com/watch?v=rO6M5hj0V-o) in the p5.js web editor
   - [Video 7.8](https://www.youtube.com/watch?v=i2C1hrJMwz0&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) on adding images to objects
-  - [Video 11.3](https://www.youtube.com/watch?v=nMUMZ5YRxHI&list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig&index=4) on the pixel array 
+  - [Video 11.3](https://www.youtube.com/watch?v=nMUMZ5YRxHI&list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig&index=4) on the pixel array [sketch](https://editor.p5js.org/jht1493/sketches/GiSAQWxq4)
 
+**Resources:**
+
+- [Week 8 syllabus resources](https://github.com/ITPNYU/ICM-2021-Media/blob/master/weeks/01_pixels.md)
+- [Week 8 scripts](https://editor.p5js.org/jht1493/collections/XKr_AXpaT)
 ---
 ---
