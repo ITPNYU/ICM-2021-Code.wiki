@@ -10,7 +10,7 @@
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
 
 #### Questions ([example questions](Example-Questions))
-   - Your questions here
+   - From Week 6: When using for (let each of array) or for (let other of array), how can we identify an item's index number? Do we have to use for (let i = 0; i < array.length; i++) to do so?
 
 ### READ / WATCH
    - [Videos: Images/Video 11.1-11.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) - Focus on videos 11.1 and 11.3
