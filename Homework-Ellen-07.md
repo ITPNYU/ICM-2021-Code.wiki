@@ -8,7 +8,7 @@ ICM Section 07 • Meeting Mondays 12:20PM - 2:50PM ET in Room 410
 - [Week 4 • Oct 4 • Arrays / Repetition with Loops and Over Time](https://github.com/ITPNYU/ICM-2021-Code/wiki/Homework-Ellen-07#week-4--oct-4--arrays--repetition-with-loops-and-over-time)
 - [Week 5 • Oct 12 (Tues) • Arrays / Organization with Functions](https://github.com/ITPNYU/ICM-2021-Code/wiki/Homework-Ellen-07#week-5--oct-12--arrays--organization-with-functions)
 - [Week 6 • Oct 18 • More Repetition with Classes](https://github.com/ITPNYU/ICM-2021-Code/wiki/Homework-Ellen-07#week-6--oct-18--more-repetition-with-classes)
-- Week 7 • Oct 25 • The DOM: HTML and CSS / Present Final Exercises
+- [Week 7 • Oct 25 • The DOM: HTML and CSS / Present Final Exercises]()
 
 ---
 
@@ -252,7 +252,7 @@ A big part of learning at ITP is learning from each other. Share your work and i
 
 **Examples:**
 - [Week 6 syllabus resources](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/06_objects.md)
-- 👉 [Week 6 remix of syllabus resources](https://github.com/jht1493/ICM-2021-Code-Remix/blob/master/weeks/06_objects.md) by John Henry  
+- [Week 6 remix of syllabus resources](https://github.com/jht1493/ICM-2021-Code-Remix/blob/master/weeks/06_objects.md) by John Henry  
 - p5 demos:
   - [Random name generator updated again!](https://editor.p5js.org/enickles/sketches/gmkzh7oKK)
   - [1 balloon object](https://editor.p5js.org/enickles/sketches/AgDCe_uJSp)
@@ -282,3 +282,36 @@ A big part of learning at ITP is learning from each other. Share your work and i
     - Method 1 • [Coding Train Video 8.1](https://thecodingtrain.com/Tutorials/8-html-css-dom/) on creating HTML elements on a webpage with HTML tags ~13min
     - Method 2 • [Videos 8.2 and 8.4](https://thecodingtrain.com/Tutorials/8-html-css-dom/) on creating HTML elements with p5 ~20min
     - (OPTIONAL) [Videos 8.3 and 8.5-8.10](https://thecodingtrain.com/Tutorials/8-html-css-dom/) for more on HTML and CSS with p5 ~1hr 45min
+
+## Week 7 • Oct 25 • The DOM: HTML and CSS  / Present Final Exercises
+**In class:**
+- Introduction to the Document Object Model (DOM)
+- Adding HTML elements, tags vs. p5
+- Styling HTML elements
+- Present final exercises
+
+**Examples:**
+- [Week 7 syllabus resources](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/07_dom.md)
+- MDN Web Docs: 
+  - [Introduction to the DOM](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction)
+  - [HTML Elements Reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Element) (a list of all possible tags)
+  - [Intro to CSS](https://developer.mozilla.org/en-US/docs/Glossary/CSS)
+- [Best Website Ever v1](https://editor.p5js.org/enickles/sketches/xepuLLuQM) (HTML elements added with tags)
+- [Best Website Ever v2](https://editor.p5js.org/enickles/sketches/Mo528psXY) (HTML elments added with JavaScript (p5))
+- [Best Website Ever v3](https://editor.p5js.org/enickles/sketches/o5bJq7fMq) (Styling separated into style.css)
+- DOM elements with p5 (links TBA):
+  - [Just a button]()
+  - [Text input, button, slider]()
+
+**Homework assignment due Sunday, Oct 31, at 11:59pm:**
+- TEST YOURSELF • Complete the practice questions in [Week 7 Exercises](https://drive.google.com/drive/u/1/folders/1A9KlQlTVqH39NA6-7CAQOZaS0xMKnuAF).
+- POST • Write a short blog post reflecting on this week's practice questions and the topics from the first half of the semester:
+    - What do you feel confident about?
+    - What would you like to practice more?
+    - Is there anything else that you would like to learn more about, including and beyond our weekly topics so far? 
+    - Submit your post in [Week 7 Exercises](https://drive.google.com/drive/u/1/folders/1A9KlQlTVqH39NA6-7CAQOZaS0xMKnuAF).
+- READ • Allison Parrish's [Media: Images](https://creative-coding.decontextualize.com/media/)
+- WATCH • [Coding Train Video on Uploading Media Files](https://www.youtube.com/watch?v=rO6M5hj0V-o) in the p5.js web editor, [Video 7.8](https://www.youtube.com/watch?v=i2C1hrJMwz0&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) on adding images to objects, and [Video 11.3](https://www.youtube.com/watch?v=nMUMZ5YRxHI&list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig&index=4) on the pixel array ~40 min
+
+***
+👉 Starting Week 8 (Nov 1) we'll use the [ICM-2021-Media Homework Ellen 07 Wiki](https://github.com/ITPNYU/ICM-2021-Media/wiki/Homework-Ellen-07)
