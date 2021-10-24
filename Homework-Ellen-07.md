@@ -8,7 +8,7 @@ ICM Section 07 • Meeting Mondays 12:20PM - 2:50PM ET in Room 410
 - [Week 4 • Oct 4 • Arrays / Repetition with Loops and Over Time](https://github.com/ITPNYU/ICM-2021-Code/wiki/Homework-Ellen-07#week-4--oct-4--arrays--repetition-with-loops-and-over-time)
 - [Week 5 • Oct 12 (Tues) • Arrays / Organization with Functions](https://github.com/ITPNYU/ICM-2021-Code/wiki/Homework-Ellen-07#week-5--oct-12--arrays--organization-with-functions)
 - [Week 6 • Oct 18 • More Repetition with Classes](https://github.com/ITPNYU/ICM-2021-Code/wiki/Homework-Ellen-07#week-6--oct-18--more-repetition-with-classes)
-- [Week 7 • Oct 25 • The DOM: HTML and CSS / Present Final Exercises]()
+- [Week 7 • Oct 25 • The DOM: HTML and CSS / Present Final Exercises](https://github.com/ITPNYU/ICM-2021-Code/wiki/Homework-Ellen-07#week-7--oct-25--the-dom-html-and-css---present-final-exercises)
 
 ---
 
