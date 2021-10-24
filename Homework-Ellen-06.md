@@ -287,7 +287,7 @@ functions, including rotation ~1hr
   - [Intro to CSS](https://developer.mozilla.org/en-US/docs/Glossary/CSS)
 - [Best Website Ever v1](https://editor.p5js.org/enickles/sketches/xepuLLuQM) (HTML elements added with tags)
 - [Best Website Ever v2](https://editor.p5js.org/enickles/sketches/Mo528psXY) (HTML elments added with JavaScript (p5))
-- [Best Website Ever v3](https://editor.p5js.org/enickles/sketches/o5bJq7fMq) (CSS separated into style.css)
+- [Best Website Ever v3](https://editor.p5js.org/enickles/sketches/o5bJq7fMq) (Styling separated into style.css)
 - DOM elements with p5:
   - [Just a button](https://editor.p5js.org/enickles/sketches/eENJSaEfL)
   - [Text input, button, slider](https://editor.p5js.org/enickles/sketches/Kj95opSR_)
