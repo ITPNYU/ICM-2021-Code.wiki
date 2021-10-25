@@ -300,8 +300,8 @@ A big part of learning at ITP is learning from each other. Share your work and i
 - [Best Website Ever v2](https://editor.p5js.org/enickles/sketches/Mo528psXY) (HTML elments added with JavaScript (p5))
 - [Best Website Ever v3](https://editor.p5js.org/enickles/sketches/o5bJq7fMq) (Styling separated into style.css)
 - DOM elements with p5 (links TBA):
-  - [Just a button]()
-  - [Text input, button, slider]()
+  - [Just a button](https://editor.p5js.org/enickles/sketches/tRE9B1Sv7/add-to-collection)
+  - [Text input, button, slider](https://editor.p5js.org/enickles/sketches/mOODcdDei)
 
 **Homework assignment due Sunday, Oct 31, at 11:59pm:**
 - TEST YOURSELF • Complete the practice questions in [Week 7 Exercises](https://drive.google.com/drive/u/1/folders/1A9KlQlTVqH39NA6-7CAQOZaS0xMKnuAF).
