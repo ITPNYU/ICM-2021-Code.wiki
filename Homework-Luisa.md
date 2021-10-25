@@ -8,6 +8,7 @@
   - [Week 4. Repetition: Loops](#Week-4-Repetition-Loops)
   - [Week 5. Organization: Functions](#Week-5-Organization-Functions)
   - [Week 6. More Repetition: Objects and Arrays](#Week-6-More-Repetition-Objects-and-Arrays)
+  - [Week 7. The DOM and Project Presentations](#Week-7-The-DOM-and-Project-Presentations)
 
 ## Homework Guidelines
 
@@ -194,3 +195,16 @@ function draw() {
 * Examples
    * [Video Examples](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/08)
    * [Getting Started with p5.js Chapters 13_05 + 13_06](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
+
+## Week 7. The DOM and Project Presentations
+* RESOURCES FROM CLASS
+   - [The DOM](https://github.com/ITPNYU/ICM-2021-Code/blob/master/weeks/07_dom.md)
+
+* TEST YOURSELF
+   * [Complete worksheet](https://docs.google.com/document/d/1ubS_T6Z5v1kwVGOeLor--q10GsOm84B7SBQhQ-c13o8/edit#heading=h.gjdgxs) and also [complete last week's worksheet](https://docs.google.com/document/d/1NNuEhYv-x3hPp-706Y5AOUDOA_HdA530UgaNx3pnjdc/edit) if you haven't already.
+
+* READ / WATCH
+   - [Videos: Images/Video 11.1-11.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) - Focus on videos 11.1 and 11.3
+   - Chapter 7 in Getting Started with P5.js through Ex 7-9 | [Code](https://github.com/lmccart/gswp5.js-code/tree/master/07_Media)
+   - [Full Resources](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/01_pixels.md)
+
