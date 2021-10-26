@@ -12,6 +12,7 @@
 #### Questions ([example questions](Example-Questions))
    - Josephine: (From Week 6) When using for (let each of array) or for (let other of array), how can we identify an item's index number? Do we have to use for (let i = 0; i < array.length; i++) to do so?
    - Cat: I am not sure why my first question code (grid that changes colors when clicked on) is not working properly 
+   - Vesper: how to manipulate the .js file on a webpage console? 
 
 ### READ / WATCH
    - [Videos: Images/Video 11.1-11.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) - Focus on videos 11.1 and 11.3
