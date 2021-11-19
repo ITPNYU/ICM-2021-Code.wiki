@@ -36,7 +36,7 @@ ICM Code is a seven-week course that meets once a week in person at the schedule
 
 This course embraces an active-learning approach with the belief that programming is best understood by doing. In keeping with this approach, class time will be structured as a workshop and seminar instead of a lecture, relying heavily on group discussion and participation. Weekly video tutorials to watch before class sessions will introduce fundamental coding concepts. During class, supplemental code examples will be presented and discussed before hands-on work together. Time will also be allotted to share our weekly assignments. Examples and assignments will iteratively build upon lessons learned in preceding classes.  
 
-Your are encouraged to reach out to me outside of class to ask questions, share ideas/feedback, and discuss topics in detail.
+You are encouraged to reach out to me outside of class to ask questions, share ideas/feedback, and discuss topics in detail.
 
 
 ### Homework Guidelines
