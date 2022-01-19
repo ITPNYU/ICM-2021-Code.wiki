@@ -242,7 +242,7 @@ A big part of learning at ITP is learning from each other. Share your work and i
 
 ## Week 6 • Oct 18 • More Repetition with Classes
 **In class:**
-- Update our random name generation (again!)
+- Update our random name generator (again!)
 - Share our homework
 - Introduction to classes to make objects
 - Using classes (and objects) with arrays and loops
